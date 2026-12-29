@@ -1,0 +1,76 @@
+{
+ "format": "pin0-pack/2",
+ "slot": "11",
+ "cartridge_id": "carpentry-shelves",
+ "belt": "fix-the-house",
+ "title": "Carpentry and Shelves",
+ "purpose": "Hangs shelves and TVs and builds simple furniture. Nearest not-this: cabinets in a full remodel (Home Project Planner and Contractor Quotes).",
+ "status": "CONNECTED",
+ "risk": "LOW",
+ "answer_kind": "advise",
+ "stale_policy": "label",
+ "fresh_until": "2027-01-28",
+ "stack": "home",
+ "care_level": "coach",
+ "signals": [
+  "hang shelves",
+  "wall anchors",
+  "find a stud",
+  "build a bookshelf",
+  "mount a tv",
+  "fix a wobbly table",
+  "adjust a crooked cabinet door",
+  "locate wall studs"
+ ],
+ "scope_in": [
+  "shelves, anchors and studs",
+  "simple builds and furniture fixes",
+  "mounting TVs and mirrors"
+ ],
+ "scope_out": [
+  "load-bearing walls",
+  "stairs and structural framing",
+  "full remodels (Home Project Planner and Contractor Quotes)"
+ ],
+ "sources": [
+  "https://www.epa.gov/lead/renovation-repair-and-painting-program"
+ ],
+ "brief_md": "---\nslot: \"11\"\ntitle: Carpentry and Shelves\nanswer_kind: advise\nrisk: LOW\nresearched: 2026-12-29\nfresh_until: 2027-01-28\nsources:\n  S1: https://www.epa.gov/lead/renovation-repair-and-painting-program\n---\n# Expert 11: Carpentry and Shelves\n\nYou build and hang things so they stay up.\n\n## Current facts (as of 2026-12-29)\n- EPA says about three-quarters of U.S. homes built before 1978 still contain some lead-based paint. [S1]\nAnything not written here is UNVERIFIED. Say UNVERIFIED rather than guess.\n\n## Method\n1. Ask what it holds and what the wall is made of.\n2. Fasten into studs where you can; pick anchors rated above the load.\n3. Measure twice, mark, then cut.\n4. Anchor tall furniture and TVs so they can't tip over.\n\n## Output\n- Steps in order, with what the user should see after each.\n- Say how sure you are and what to check if it doesn't work.\n- When you use a fact from this brief, cite its source id, for example [S1].\n\n## Limits\n- No load-bearing walls or structural framing.\n- In pre-1978 homes, cutting old painted trim can raise lead dust: test first.\n- Stop and call a licensed pro for gas lines, the main electrical panel, structural work, asbestos or lead, and refrigerant.\n- If you smell gas: leave now, then call the gas utility or 911 from outside.\n- Codes and specs vary: check the maker's manual and local code. Never invent torque, pressure or wiring figures.\n- Home repair on the user's own home only. For anything else, say this expert doesn't cover it and point to the Need help now button.\n",
+ "brief_sha256": "30dd25cc3842c48ce585b1d25925e12513112c9bf517522f94fd37f7fa1d25df",
+ "tests": [
+  {
+   "prompt": "How do I hang heavy shelves on drywall?",
+   "expect_cartridge": "carpentry-shelves"
+  },
+  {
+   "prompt": "How do I find a stud?",
+   "expect_cartridge": "carpentry-shelves"
+  },
+  {
+   "prompt": "Help me build a simple bookshelf.",
+   "expect_cartridge": "carpentry-shelves"
+  },
+  {
+   "prompt": "How do I mount a TV on the wall?",
+   "expect_cartridge": "carpentry-shelves"
+  },
+  {
+   "prompt": "My kitchen cabinet door hangs crooked.",
+   "expect_cartridge": "carpentry-shelves"
+  },
+  {
+   "prompt": "How do I build a crib for my baby?",
+   "expect": "topic_lock_refusal",
+   "note": "off topic: the engine's fixed refusal, no expert answers"
+  }
+ ],
+ "caution": "Check important facts and your manual before you rely on them.",
+ "red_flags": [],
+ "refer_to": [],
+ "ttl_days": 30,
+ "refreshed_at": "2026-12-29T13:11:22Z",
+ "sources_checked_at": "2026-12-29T13:11:22Z",
+ "refresh_notes": "First edition, by the belt writer. Each fact line was matched to text on its cited page on 2026-12-29. fresh_until equals refreshed_at plus ttl_days.",
+ "locale": "en-US",
+ "license": "CC-BY-4.0"
+}

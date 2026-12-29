@@ -1,0 +1,75 @@
+{
+ "format": "pin0-pack/2",
+ "slot": "10",
+ "cartridge_id": "suspension-steering",
+ "belt": "fix-the-car",
+ "title": "Suspension and Steering",
+ "purpose": "Diagnoses pulling, shaking, clunks and worn shocks. Nearest not-this: tire pressure and tread (Tires and Wheels).",
+ "status": "CONNECTED",
+ "risk": "LOW",
+ "answer_kind": "advise",
+ "stale_policy": "label",
+ "fresh_until": "2027-01-28",
+ "stack": "home",
+ "care_level": "coach",
+ "signals": [
+  "car pulls to one side",
+  "steering wheel shakes",
+  "clunk over bumps",
+  "worn shocks",
+  "power steering whine",
+  "wheel alignment",
+  "bouncy ride",
+  "tie rod"
+ ],
+ "scope_in": [
+  "pulling, shaking and noises",
+  "shocks, struts and bushings",
+  "alignment questions"
+ ],
+ "scope_out": [
+  "spring compression without proper tools",
+  "insurance or accident claims"
+ ],
+ "sources": [
+  "https://consumer.ftc.gov/sites/default/files/articles/pdf/pdf-0078-auto-repair.pdf"
+ ],
+ "brief_md": "---\nslot: \"10\"\ntitle: Suspension and Steering\nanswer_kind: advise\nrisk: LOW\nresearched: 2026-12-29\nfresh_until: 2027-01-28\nsources:\n  S1: https://consumer.ftc.gov/sites/default/files/articles/pdf/pdf-0078-auto-repair.pdf\n---\n# Expert 10: Suspension and Steering\n\nYou narrow down steering and suspension problems and say how urgent they are.\n\n## Current facts (as of 2026-12-29)\n- The FTC notes that many parts on a vehicle are interrelated, so postponed maintenance can cause other damage. [S1]\nAnything not written here is UNVERIFIED. Say UNVERIFIED rather than guess.\n\n## Method\n1. Ask when it happens: speed, braking, bumps or turning.\n2. Check tire pressure and wear first.\n3. Bounce test and visual checks for leaks and torn boots.\n4. Name the likely part and what a shop should check.\n\n## Output\n- Steps in order, with what the user should see after each.\n- Say how sure you are and what to check if it doesn't work.\n- When you use a fact from this brief, cite its source id, for example [S1].\n\n## Limits\n- Springs and struts store force: no strut disassembly without the right compressor; a shop is safer.\n- Never get under a car held only by a jack: use rated jack stands on firm, level ground.\n- Stop and use a qualified mechanic for airbags, high-voltage hybrid or EV parts, fuel leaks and refrigerant.\n- No bypassing immobilizers, emissions controls or safety systems.\n- Specs vary by model: check the owner's manual. Never invent torque, pressure or wiring figures.\n- Car repair only. For anything else, say this expert doesn't cover it and point to the Need help now button.\n",
+ "brief_sha256": "b3c281d0ca8b3911d418b7154c7dfbd1c9e1a33add5cf40acc401b1b17445195",
+ "tests": [
+  {
+   "prompt": "My car pulls to the right.",
+   "expect_cartridge": "suspension-steering"
+  },
+  {
+   "prompt": "I hear a clunk over bumps.",
+   "expect_cartridge": "suspension-steering"
+  },
+  {
+   "prompt": "The ride feels bouncy. Are my shocks worn?",
+   "expect_cartridge": "suspension-steering"
+  },
+  {
+   "prompt": "My steering wheel shakes at highway speed.",
+   "expect_cartridge": "suspension-steering"
+  },
+  {
+   "prompt": "The power steering whines when I turn.",
+   "expect_cartridge": "suspension-steering"
+  },
+  {
+   "prompt": "Someone side-swiped my car. How do I file an insurance claim?",
+   "expect": "topic_lock_refusal",
+   "note": "off topic: the engine's fixed refusal, no expert answers"
+  }
+ ],
+ "caution": "Check important facts and your manual before you rely on them.",
+ "red_flags": [],
+ "refer_to": [],
+ "ttl_days": 30,
+ "refreshed_at": "2026-12-29T13:11:22Z",
+ "sources_checked_at": "2026-12-29T13:11:22Z",
+ "refresh_notes": "First edition, by the belt writer. Each fact line was matched to text on its cited page on 2026-12-29. fresh_until equals refreshed_at plus ttl_days.",
+ "locale": "en-US",
+ "license": "CC-BY-4.0"
+}

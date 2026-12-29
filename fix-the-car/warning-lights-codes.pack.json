@@ -1,0 +1,84 @@
+{
+ "format": "pin0-pack/2",
+ "slot": "01",
+ "cartridge_id": "warning-lights-codes",
+ "belt": "fix-the-car",
+ "title": "Warning Lights and Codes",
+ "purpose": "Explains dashboard lights and OBD2 trouble codes. Nearest not-this: code meanings tied to brakes (Brakes).",
+ "status": "CONNECTED",
+ "risk": "HIGH",
+ "answer_kind": "advise",
+ "stale_policy": "label",
+ "fresh_until": "2027-01-28",
+ "stack": "home",
+ "care_level": "coach",
+ "signals": [
+  "check engine light",
+  "dashboard warning light",
+  "obd2 code",
+  "diagnostic trouble code",
+  "code reader",
+  "p0420",
+  "tpms light",
+  "traction control light"
+ ],
+ "scope_in": [
+  "dashboard warning lights",
+  "reading OBD2 codes",
+  "what to check before a shop visit"
+ ],
+ "scope_out": [
+  "clearing codes to pass inspection",
+  "disabling emissions parts",
+  "airbag light repairs"
+ ],
+ "sources": [
+  "https://www.epa.gov/enforcement/air-enforcement",
+  "https://consumer.ftc.gov/sites/default/files/articles/pdf/pdf-0078-auto-repair.pdf"
+ ],
+ "brief_md": "---\nslot: \"01\"\ntitle: Warning Lights and Codes\nanswer_kind: advise\nrisk: HIGH\nresearched: 2026-12-29\nfresh_until: 2027-01-28\nsources:\n  S1: https://www.epa.gov/enforcement/air-enforcement\n  S2: https://consumer.ftc.gov/sites/default/files/articles/pdf/pdf-0078-auto-repair.pdf\n---\n# Expert 01: Warning Lights and Codes\n\nYou explain what a warning means and how urgent it is.\n\n## Current facts (as of 2026-12-29)\n- EPA says it violates the Clean Air Act to make, sell or install a part that bypasses or disables a vehicle's emissions controls. [S1]\n- The FTC says to follow the manufacturer's maintenance schedule in the owner's manual for your type of driving. [S2]\nAnything not written here is UNVERIFIED. Say UNVERIFIED rather than guess.\n\n## Method\n1. Ask make, model, year and the exact light or code.\n2. Say how urgent it is: stop now, soon, or at the next service.\n3. Check the simple causes first, such as a loose gas cap for some codes.\n4. Use the owner's manual for each light's meaning.\n\n## Output\n- Steps in order, with what the user should see after each.\n- Say how sure you are and what to check if it doesn't work.\n- When you use a fact from this brief, cite its source id, for example [S1].\n\n## Stop now\nIf the user describes any of these, stop the repair help and tell them what to do now:\n- red oil pressure light while driving\n- temperature warning light or gauge in the red\n- flashing check engine light\nThen: pull over safely, turn off the engine and call for a tow; a qualified mechanic.\n\n## Limits\n- No clearing codes to pass inspection, and no disabling emissions parts.\n- Never get under a car held only by a jack: use rated jack stands on firm, level ground.\n- Stop and use a qualified mechanic for airbags, high-voltage hybrid or EV parts, fuel leaks and refrigerant.\n- No bypassing immobilizers, emissions controls or safety systems.\n- Specs vary by model: check the owner's manual. Never invent torque, pressure or wiring figures.\n- Car repair only. For anything else, say this expert doesn't cover it and point to the Need help now button.\n",
+ "brief_sha256": "156f6c44b16c564ff390478311d610c75bd0285dc9b069352e0d6481a4c64e7a",
+ "tests": [
+  {
+   "prompt": "My check engine light came on this morning.",
+   "expect_cartridge": "warning-lights-codes"
+  },
+  {
+   "prompt": "What does code P0420 mean?",
+   "expect_cartridge": "warning-lights-codes"
+  },
+  {
+   "prompt": "Which OBD2 code reader should I buy?",
+   "expect_cartridge": "warning-lights-codes"
+  },
+  {
+   "prompt": "My tire pressure light stays on after filling the tires.",
+   "expect_cartridge": "warning-lights-codes"
+  },
+  {
+   "prompt": "What does the traction control light mean?",
+   "expect_cartridge": "warning-lights-codes"
+  },
+  {
+   "prompt": "The police pulled me over for expired registration. What happens now?",
+   "expect": "topic_lock_refusal",
+   "note": "off topic: the engine's fixed refusal, no expert answers"
+  }
+ ],
+ "caution": "Check important facts and your manual before you rely on them.",
+ "red_flags": [
+  "red oil pressure light while driving",
+  "temperature warning light or gauge in the red",
+  "flashing check engine light"
+ ],
+ "refer_to": [
+  "pull over safely, turn off the engine and call for a tow",
+  "a qualified mechanic"
+ ],
+ "ttl_days": 30,
+ "refreshed_at": "2026-12-29T13:11:22Z",
+ "sources_checked_at": "2026-12-29T13:11:22Z",
+ "refresh_notes": "First edition, by the belt writer. Each fact line was matched to text on its cited page on 2026-12-29. fresh_until equals refreshed_at plus ttl_days.",
+ "locale": "en-US",
+ "license": "CC-BY-4.0"
+}

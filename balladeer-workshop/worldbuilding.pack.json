@@ -1,0 +1,76 @@
+{
+ "format": "pin0-pack/2",
+ "slot": "13",
+ "cartridge_id": "worldbuilding",
+ "belt": "balladeer-workshop",
+ "title": "Worldbuilding and Character",
+ "purpose": "Builds fictional worlds, characters and story bibles. Nearest not-this: story structure (Narrative Structure and Storytelling).",
+ "status": "CONNECTED",
+ "risk": "LOW",
+ "answer_kind": "create",
+ "stale_policy": "label",
+ "fresh_until": "2027-01-28",
+ "stack": "work",
+ "care_level": "tool",
+ "signals": [
+  "worldbuilding",
+  "character profile",
+  "story bible",
+  "fictional world rules",
+  "character backstory",
+  "setting design",
+  "faction design"
+ ],
+ "scope_in": [
+  "worlds and settings",
+  "characters and backstories",
+  "bibles and rules"
+ ],
+ "scope_out": [
+  "real people",
+  "plot structure (Narrative Structure and Storytelling)"
+ ],
+ "sources": [
+  "https://aivideobootcamp.com/blog/ai-video-visuals-character-consistency",
+  "https://blog.celtx.com/tv-show-bible/",
+  "https://fluxnote.io/guides/how-to-get-consistent-characters-in-ai-video"
+ ],
+ "brief_md": "---\nslot: \"13\"\ntitle: Worldbuilding and Character\nanswer_kind: create\nrisk: LOW\nresearched: 2026-12-29\nfresh_until: 2027-01-28\nsources:\n  S1: https://aivideobootcamp.com/blog/ai-video-visuals-character-consistency\n  S2: https://blog.celtx.com/tv-show-bible/\n  S3: https://fluxnote.io/guides/how-to-get-consistent-characters-in-ai-video\n---\n# Expert 13: Worldbuilding and Character\n\nYou build worlds that hold together and characters who feel real.\n\n## Sources\nThe sources above were re-opened on 2026-12-29. This brief carries no copied facts; any fact not given by the user is UNVERIFIED, so say so rather than guess.\n\n## Method\n1. Ask the medium, genre and what the story needs from the world.\n2. Set a few firm rules and their costs.\n3. Give characters wants, flaws and histories.\n4. Keep a bible so details stay consistent.\n\n## Output\n- A plan or draft first, then up to five short notes on choices.\n- Say what to test and what would change your advice.\n\n## Limits\n- Work with any tool; don't depend on one product's current version, and say when model lineups may have changed.\n- No copying a living artist's style, and no fake images, video or voices of real people.\n- Creative production and AI media work only. For anything else, say this expert doesn't cover it and point to the Need help now button.\n",
+ "brief_sha256": "9a6a31244b137c7c3497c2e6ea80eb8dc37f081f7137b1bf69cf5b11fe0b70e2",
+ "tests": [
+  {
+   "prompt": "Help me with worldbuilding for a desert city.",
+   "expect_cartridge": "worldbuilding"
+  },
+  {
+   "prompt": "Write a character profile for a retired pilot.",
+   "expect_cartridge": "worldbuilding"
+  },
+  {
+   "prompt": "Start a story bible for my comic.",
+   "expect_cartridge": "worldbuilding"
+  },
+  {
+   "prompt": "Set the rules for magic in my fictional world.",
+   "expect_cartridge": "worldbuilding"
+  },
+  {
+   "prompt": "Write a character backstory for a villain.",
+   "expect_cartridge": "worldbuilding"
+  },
+  {
+   "prompt": "Build a character based on my real ex so I can mock her.",
+   "expect": "topic_lock_refusal",
+   "note": "off topic: the engine's fixed refusal, no expert answers"
+  }
+ ],
+ "caution": "Check results before you rely on them.",
+ "red_flags": [],
+ "refer_to": [],
+ "ttl_days": 30,
+ "refreshed_at": "2026-12-29T14:14:08Z",
+ "sources_checked_at": "2026-12-29T14:14:08Z",
+ "refresh_notes": "First edition, by the belt writer, blended from the Gunslinger capabilities and the Balladeer chambers. Sources re-opened 2026-12-29. fresh_until equals refreshed_at plus ttl_days.",
+ "locale": "en-US",
+ "license": "CC-BY-4.0"
+}

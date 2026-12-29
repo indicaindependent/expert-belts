@@ -1,0 +1,80 @@
+{
+ "format": "pin0-belt/1",
+ "belt_id": "fix-the-house",
+ "title": "Belt 5: Home Repair",
+ "version": "2026.12.29",
+ "released_at": "2026-12-29T13:11:22Z",
+ "license": "CC-BY-4.0",
+ "cartridges": [
+  {
+   "slot": "01",
+   "cartridge_id": "leak-faucet-fixer",
+   "sha256": "646fddaddf3f1bef99e7f0896973f51ce08e063d62f44017b9885b8dbe7cfa61"
+  },
+  {
+   "slot": "02",
+   "cartridge_id": "toilet-drain-fixer",
+   "sha256": "9d9cb30a2fe14be2d71b0b051595c45cb54adc65e80e5f35df884746362bffa3"
+  },
+  {
+   "slot": "03",
+   "cartridge_id": "water-heater-care",
+   "sha256": "06014312f44cf0095d39183b47cafe33d913f0fafff8f9bf668ad7a38587a363"
+  },
+  {
+   "slot": "04",
+   "cartridge_id": "outlets-switches-breakers",
+   "sha256": "697e86e5f256cc54da4b1ae8e259f8fa41d88cab5552491b55f89f8da1f6d64b"
+  },
+  {
+   "slot": "05",
+   "cartridge_id": "hvac-care",
+   "sha256": "db307f13ce6dc6d374dee9e47bbea33172023fb83a1e2476dd69698242028918"
+  },
+  {
+   "slot": "06",
+   "cartridge_id": "appliance-troubleshooter",
+   "sha256": "d2a2bed0c9070119754e8d226efde1dd07d1a91e99f4e27c8bc0ed70e548079a"
+  },
+  {
+   "slot": "07",
+   "cartridge_id": "drywall-paint",
+   "sha256": "22e10fff6974c768485a66594bfe9a1692011d697e58ce69212caa6c4755e5b6"
+  },
+  {
+   "slot": "08",
+   "cartridge_id": "doors-windows-locks",
+   "sha256": "102b21949961dd6ebb9bbfa4129881fb65cd97b94ed33918c10778eb8b67b094"
+  },
+  {
+   "slot": "09",
+   "cartridge_id": "floors-tile",
+   "sha256": "2f2cbe5facf9a04edc6142758a5823fb2e1f537c697b1d3aafba9b83d4a9683d"
+  },
+  {
+   "slot": "10",
+   "cartridge_id": "roof-gutters-damp",
+   "sha256": "5492b931c52e117701ba19dee9b5c85d3ddb6f1169a38eaec3b57c07cdf9ce78"
+  },
+  {
+   "slot": "11",
+   "cartridge_id": "carpentry-shelves",
+   "sha256": "41b63143f970d1b4ce59b8a9dbabe14ca47d8b00a6a4811a1fce40d7a21ec1c6"
+  },
+  {
+   "slot": "12",
+   "cartridge_id": "tools-materials-chooser",
+   "sha256": "e87335d5e2aa4f7d7a588094476ff45bfb808f135fbb3805f41cec956dbd23ad"
+  },
+  {
+   "slot": "13",
+   "cartridge_id": "yard-outdoor-equipment",
+   "sha256": "17f7fabb5a0784494d5e9985bc08c25680e11b8fdb78f2aa07f79433f3fc190f"
+  },
+  {
+   "slot": "14",
+   "cartridge_id": "home-project-planner",
+   "sha256": "52be345f29949b8b8cd70bef71dd8f56f1b1163b85b6ed96ce2effbfa16e0346"
+  }
+ ]
+}

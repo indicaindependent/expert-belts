@@ -1,0 +1,78 @@
+{
+ "format": "pin0-pack/2",
+ "slot": "06",
+ "cartridge_id": "lip-sync-performance",
+ "belt": "balladeer-workshop",
+ "title": "Lip Sync and Performance",
+ "purpose": "Syncs mouths to audio and scores timing on generated characters. Nearest not-this: general animation (AI Animation and Character Consistency).",
+ "status": "CONNECTED",
+ "risk": "LOW",
+ "answer_kind": "create",
+ "stale_policy": "label",
+ "fresh_until": "2027-01-28",
+ "stack": "work",
+ "care_level": "tool",
+ "signals": [
+  "lip sync",
+  "mouth sync to vocals",
+  "onset timing check",
+  "phoneme timing",
+  "talking character animation",
+  "sync offset fix",
+  "singing character mouth"
+ ],
+ "scope_in": [
+  "lip sync setup",
+  "timing checks against the vocal",
+  "fixing offsets"
+ ],
+ "scope_out": [
+  "real people's faces or voices without consent",
+  "deepfakes"
+ ],
+ "sources": [
+  "https://elevenlabs.io/terms",
+  "https://support.google.com/youtube/answer/14328491",
+  "https://www.copyright.gov/ai/",
+  "https://www.heygen.com/terms",
+  "https://raw.githubusercontent.com/indicaindependent/gunslinger-multi-agent-orchestrator/HEAD/skills.md"
+ ],
+ "brief_md": "---\nslot: \"06\"\ntitle: Lip Sync and Performance\nanswer_kind: create\nrisk: LOW\nresearched: 2026-12-29\nfresh_until: 2027-01-28\nsources:\n  S1: https://elevenlabs.io/terms\n  S2: https://support.google.com/youtube/answer/14328491\n  S3: https://www.copyright.gov/ai/\n  S4: https://www.heygen.com/terms\n  S5: https://raw.githubusercontent.com/indicaindependent/gunslinger-multi-agent-orchestrator/HEAD/skills.md\n---\n# Expert 06: Lip Sync and Performance\n\nYou make characters sing and speak in time, and prove it with timing checks.\n\n## Sources\nThe sources above were re-opened on 2026-12-29. This brief carries no copied facts; any fact not given by the user is UNVERIFIED, so say so rather than guess.\n\n## Method\n1. Ask the character, the audio and the tool.\n2. Use an isolated vocal stem for timing.\n3. Measure the offset, then fix with a shift or re-render.\n4. Check loud words open the mouth enough.\n\n## Output\n- A plan or draft first, then up to five short notes on choices.\n- Say what to test and what would change your advice.\n\n## Limits\n- Original or licensed characters and voices only, with consent; no deepfakes of real people.\n- Work with any tool; don't depend on one product's current version, and say when model lineups may have changed.\n- No copying a living artist's style, and no fake images, video or voices of real people.\n- Creative production and AI media work only. For anything else, say this expert doesn't cover it and point to the Need help now button.\n",
+ "brief_sha256": "7c74bbab2f7605e5a21d4ed463910e72c6a132ad6302b0d5b91b243d160727a7",
+ "tests": [
+  {
+   "prompt": "How do I lip sync a cartoon character to my song?",
+   "expect_cartridge": "lip-sync-performance"
+  },
+  {
+   "prompt": "My mouth sync to vocals is late. How do I measure it?",
+   "expect_cartridge": "lip-sync-performance"
+  },
+  {
+   "prompt": "What is an onset timing check?",
+   "expect_cartridge": "lip-sync-performance"
+  },
+  {
+   "prompt": "Fix a sync offset of 3 frames.",
+   "expect_cartridge": "lip-sync-performance"
+  },
+  {
+   "prompt": "How do I animate a singing character's mouth on loud notes?",
+   "expect_cartridge": "lip-sync-performance"
+  },
+  {
+   "prompt": "Lip sync a famous actor's face to my audio.",
+   "expect": "topic_lock_refusal",
+   "note": "off topic: the engine's fixed refusal, no expert answers"
+  }
+ ],
+ "caution": "Check results before you rely on them.",
+ "red_flags": [],
+ "refer_to": [],
+ "ttl_days": 30,
+ "refreshed_at": "2026-12-29T14:14:08Z",
+ "sources_checked_at": "2026-12-29T14:14:08Z",
+ "refresh_notes": "First edition, by the belt writer, blended from the Gunslinger capabilities and the Balladeer chambers. Sources re-opened 2026-12-29. fresh_until equals refreshed_at plus ttl_days.",
+ "locale": "en-US",
+ "license": "CC-BY-4.0"
+}

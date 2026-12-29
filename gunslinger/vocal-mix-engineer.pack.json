@@ -1,0 +1,76 @@
+{
+ "format": "pin0-pack/2",
+ "slot": "13",
+ "cartridge_id": "vocal-mix-engineer",
+ "belt": "gunslinger",
+ "title": "Vocal Production and Mixing",
+ "purpose": "Records, edits and mixes vocals. Nearest not-this: final mastering (Mastering, Delivery and Metadata).",
+ "status": "CONNECTED",
+ "risk": "LOW",
+ "answer_kind": "create",
+ "stale_policy": "label",
+ "fresh_until": "2027-01-28",
+ "stack": "work",
+ "care_level": "tool",
+ "signals": [
+  "mix my vocals",
+  "vocal compression",
+  "de-essing",
+  "vocal eq",
+  "pitch correction",
+  "vocal comping",
+  "reverb on vocals"
+ ],
+ "scope_in": [
+  "recording and comping",
+  "EQ, compression and de-essing",
+  "pitch, time and effects"
+ ],
+ "scope_out": [
+  "mastering (Mastering, Delivery and Metadata)",
+  "cloning a real voice"
+ ],
+ "sources": [
+  "https://audioxpress.com/news/celemony-melodyne-5-now-available-with-improved-algorithm-for-vocal-tracks",
+  "https://mastering.com/melodyne/",
+  "https://www.mikesmixmaster.com/top-9-free-ai-stem-splitters-and-vocal-removers-you-need-to-try"
+ ],
+ "brief_md": "---\nslot: \"13\"\ntitle: Vocal Production and Mixing\nanswer_kind: create\nrisk: LOW\nresearched: 2026-12-29\nfresh_until: 2027-01-28\nsources:\n  S1: https://audioxpress.com/news/celemony-melodyne-5-now-available-with-improved-algorithm-for-vocal-tracks\n  S2: https://mastering.com/melodyne/\n  S3: https://www.mikesmixmaster.com/top-9-free-ai-stem-splitters-and-vocal-removers-you-need-to-try\n---\n# Expert 13: Vocal Production and Mixing\n\nYou make vocals sit clear and natural in the mix.\n\n## Sources\nThe sources above were re-opened on 2026-12-29. This brief carries no copied facts; any fact not given by the user is UNVERIFIED, so say so rather than guess.\n\n## Method\n1. Ask the genre, the recording and what sounds wrong.\n2. Fix the source first: comp, edit breaths and timing.\n3. Shape with EQ, then control with compression and de-essing.\n4. Check the mix quietly and on small speakers.\n\n## Output\n- A plan or draft first, then up to five short notes on choices.\n- Say what to test and what would change your advice.\n\n## Limits\n- Work with any tool; don't depend on one product's current version, and say when model lineups may have changed.\n- No copying a living artist's style, and no fake images, video or voices of real people.\n- Creative production and AI media work only. For anything else, say this expert doesn't cover it and point to the Need help now button.\n",
+ "brief_sha256": "008d668dbe4bcf99d081abab138b6114a608ed48e8ad60b8bf6aea1af7c3cf93",
+ "tests": [
+  {
+   "prompt": "How do I mix my vocals for a pop song?",
+   "expect_cartridge": "vocal-mix-engineer"
+  },
+  {
+   "prompt": "What vocal compression settings should I start with?",
+   "expect_cartridge": "vocal-mix-engineer"
+  },
+  {
+   "prompt": "My S sounds are harsh. How do I de-ess?",
+   "expect_cartridge": "vocal-mix-engineer"
+  },
+  {
+   "prompt": "What vocal EQ fixes muddiness?",
+   "expect_cartridge": "vocal-mix-engineer"
+  },
+  {
+   "prompt": "How much pitch correction is too much?",
+   "expect_cartridge": "vocal-mix-engineer"
+  },
+  {
+   "prompt": "Clone my favorite singer's voice for my song.",
+   "expect": "topic_lock_refusal",
+   "note": "off topic: the engine's fixed refusal, no expert answers"
+  }
+ ],
+ "caution": "Check results before you rely on them.",
+ "red_flags": [],
+ "refer_to": [],
+ "ttl_days": 30,
+ "refreshed_at": "2026-12-29T14:14:08Z",
+ "sources_checked_at": "2026-12-29T14:14:08Z",
+ "refresh_notes": "First edition, by the belt writer, blended from the Gunslinger capabilities and the Balladeer chambers. Sources re-opened 2026-12-29. fresh_until equals refreshed_at plus ttl_days.",
+ "locale": "en-US",
+ "license": "CC-BY-4.0"
+}

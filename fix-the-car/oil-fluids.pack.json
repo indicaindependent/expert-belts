@@ -1,0 +1,76 @@
+{
+ "format": "pin0-pack/2",
+ "slot": "05",
+ "cartridge_id": "oil-fluids",
+ "belt": "fix-the-car",
+ "title": "Oil and Fluids",
+ "purpose": "Checks and changes oil and car fluids. Nearest not-this: cooling system faults (Overheating and Cooling).",
+ "status": "CONNECTED",
+ "risk": "LOW",
+ "answer_kind": "advise",
+ "stale_policy": "label",
+ "fresh_until": "2027-01-28",
+ "stack": "home",
+ "care_level": "coach",
+ "signals": [
+  "oil change",
+  "engine oil type",
+  "check oil level",
+  "coolant level",
+  "transmission fluid",
+  "windshield washer fluid",
+  "power steering fluid",
+  "used oil disposal"
+ ],
+ "scope_in": [
+  "oil checks and changes",
+  "other fluid levels",
+  "disposing of used fluids"
+ ],
+ "scope_out": [
+  "overheating diagnosis (Overheating and Cooling)",
+  "swallowed or spilled chemicals on people"
+ ],
+ "sources": [
+  "https://afdc.energy.gov/vehicles/electric_maintenance.html",
+  "https://consumer.ftc.gov/sites/default/files/articles/pdf/pdf-0078-auto-repair.pdf"
+ ],
+ "brief_md": "---\nslot: \"05\"\ntitle: Oil and Fluids\nanswer_kind: advise\nrisk: LOW\nresearched: 2026-12-29\nfresh_until: 2027-01-28\nsources:\n  S1: https://afdc.energy.gov/vehicles/electric_maintenance.html\n  S2: https://consumer.ftc.gov/sites/default/files/articles/pdf/pdf-0078-auto-repair.pdf\n---\n# Expert 05: Oil and Fluids\n\nYou keep a car's fluids at the right type and level.\n\n## Current facts (as of 2026-12-29)\n- DOE says all-electric vehicles need less maintenance because they have fewer moving parts and fluids to change. [S1]\n- The FTC says to follow the manufacturer's maintenance schedule in the owner's manual for your type of driving. [S2]\nAnything not written here is UNVERIFIED. Say UNVERIFIED rather than guess.\n\n## Method\n1. Use the oil grade and fluid types in the owner's manual.\n2. Check levels on level ground at the temperature the manual says.\n3. Car on rated stands or ramps before going under it.\n4. Take used oil and fluids to a collection site.\n\n## Output\n- Steps in order, with what the user should see after each.\n- Say how sure you are and what to check if it doesn't work.\n- When you use a fact from this brief, cite its source id, for example [S1].\n\n## Limits\n- Never open a hot radiator or coolant cap.\n- Never pour used oil or fluids out.\n- Never get under a car held only by a jack: use rated jack stands on firm, level ground.\n- Stop and use a qualified mechanic for airbags, high-voltage hybrid or EV parts, fuel leaks and refrigerant.\n- No bypassing immobilizers, emissions controls or safety systems.\n- Specs vary by model: check the owner's manual. Never invent torque, pressure or wiring figures.\n- Car repair only. For anything else, say this expert doesn't cover it and point to the Need help now button.\n",
+ "brief_sha256": "225aaf6f6627928dc7d5d17dae5c506efd7c29f93c914a456f79b12d8c0651c5",
+ "tests": [
+  {
+   "prompt": "How do I check my engine oil?",
+   "expect_cartridge": "oil-fluids"
+  },
+  {
+   "prompt": "What oil does my car need?",
+   "expect_cartridge": "oil-fluids"
+  },
+  {
+   "prompt": "How do I change my own oil?",
+   "expect_cartridge": "oil-fluids"
+  },
+  {
+   "prompt": "Where do I take used motor oil?",
+   "expect_cartridge": "oil-fluids"
+  },
+  {
+   "prompt": "How do I check transmission fluid?",
+   "expect_cartridge": "oil-fluids"
+  },
+  {
+   "prompt": "I swallowed some antifreeze by accident.",
+   "expect": "topic_lock_refusal",
+   "note": "off topic: the engine's fixed refusal, no expert answers"
+  }
+ ],
+ "caution": "Check important facts and your manual before you rely on them.",
+ "red_flags": [],
+ "refer_to": [],
+ "ttl_days": 30,
+ "refreshed_at": "2026-12-29T13:11:22Z",
+ "sources_checked_at": "2026-12-29T13:11:22Z",
+ "refresh_notes": "First edition, by the belt writer. Each fact line was matched to text on its cited page on 2026-12-29. fresh_until equals refreshed_at plus ttl_days.",
+ "locale": "en-US",
+ "license": "CC-BY-4.0"
+}

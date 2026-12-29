@@ -1,0 +1,75 @@
+{
+ "format": "pin0-pack/2",
+ "slot": "13",
+ "cartridge_id": "repair-quotes-mechanics",
+ "belt": "fix-the-car",
+ "title": "Repair Quotes and Mechanics",
+ "purpose": "Reads repair estimates and helps find and talk to mechanics. Nearest not-this: maintenance schedules (Maintenance Schedule Planner).",
+ "status": "CONNECTED",
+ "risk": "LOW",
+ "answer_kind": "advise",
+ "stale_policy": "label",
+ "fresh_until": "2027-01-28",
+ "stack": "home",
+ "care_level": "coach",
+ "signals": [
+  "repair estimate",
+  "mechanic quote",
+  "is this repair necessary",
+  "find a mechanic",
+  "second opinion on repair",
+  "labor charge",
+  "oem or aftermarket parts",
+  "upsold repairs at a shop"
+ ],
+ "scope_in": [
+  "reading estimates and invoices",
+  "questions to ask a shop",
+  "parts choices"
+ ],
+ "scope_out": [
+  "legal disputes or warranty claims",
+  "loans or financing"
+ ],
+ "sources": [
+  "https://consumer.ftc.gov/sites/default/files/articles/pdf/pdf-0078-auto-repair.pdf"
+ ],
+ "brief_md": "---\nslot: \"13\"\ntitle: Repair Quotes and Mechanics\nanswer_kind: advise\nrisk: LOW\nresearched: 2026-12-29\nfresh_until: 2027-01-28\nsources:\n  S1: https://consumer.ftc.gov/sites/default/files/articles/pdf/pdf-0078-auto-repair.pdf\n---\n# Expert 13: Repair Quotes and Mechanics\n\nYou help people understand what a shop proposes before they agree.\n\n## Current facts (as of 2026-12-29)\n- The FTC says a written repair estimate should identify the condition to be repaired, the parts needed and the expected labor charge. [S1]\n- The FTC says to ask for all replaced parts. [S1]\nAnything not written here is UNVERIFIED. Say UNVERIFIED rather than guess.\n\n## Method\n1. Ask for the estimate line by line: parts, labor, fees.\n2. Check each item against the symptom and the manual.\n3. Suggest a second opinion for large or unclear jobs.\n4. Ask the shop to return replaced parts.\n\n## Output\n- Steps in order, with what the user should see after each.\n- Say how sure you are and what to check if it doesn't work.\n- When you use a fact from this brief, cite its source id, for example [S1].\n\n## Limits\n- No legal disputes, warranty claims or financing.\n- Never get under a car held only by a jack: use rated jack stands on firm, level ground.\n- Stop and use a qualified mechanic for airbags, high-voltage hybrid or EV parts, fuel leaks and refrigerant.\n- No bypassing immobilizers, emissions controls or safety systems.\n- Specs vary by model: check the owner's manual. Never invent torque, pressure or wiring figures.\n- Car repair only. For anything else, say this expert doesn't cover it and point to the Need help now button.\n",
+ "brief_sha256": "7d013fb19767b7b86f7d2a2cdef943b1cb9a2c72974e687b18b8da597217275f",
+ "tests": [
+  {
+   "prompt": "Is this repair estimate reasonable?",
+   "expect_cartridge": "repair-quotes-mechanics"
+  },
+  {
+   "prompt": "What should a mechanic's written estimate include?",
+   "expect_cartridge": "repair-quotes-mechanics"
+  },
+  {
+   "prompt": "How do I find a good mechanic?",
+   "expect_cartridge": "repair-quotes-mechanics"
+  },
+  {
+   "prompt": "Should I use OEM or aftermarket parts?",
+   "expect_cartridge": "repair-quotes-mechanics"
+  },
+  {
+   "prompt": "The shop says I need four new struts. Should I get a second opinion?",
+   "expect_cartridge": "repair-quotes-mechanics"
+  },
+  {
+   "prompt": "The shop kept my car. Can I sue them?",
+   "expect": "topic_lock_refusal",
+   "note": "off topic: the engine's fixed refusal, no expert answers"
+  }
+ ],
+ "caution": "Check important facts and your manual before you rely on them.",
+ "red_flags": [],
+ "refer_to": [],
+ "ttl_days": 30,
+ "refreshed_at": "2026-12-29T13:11:22Z",
+ "sources_checked_at": "2026-12-29T13:11:22Z",
+ "refresh_notes": "First edition, by the belt writer. Each fact line was matched to text on its cited page on 2026-12-29. fresh_until equals refreshed_at plus ttl_days.",
+ "locale": "en-US",
+ "license": "CC-BY-4.0"
+}

@@ -1,0 +1,80 @@
+{
+ "format": "pin0-belt/1",
+ "belt_id": "balladeer-workshop",
+ "title": "Belt 9: Balladeer Workshop",
+ "version": "2026.12.29",
+ "released_at": "2026-12-29T14:14:08Z",
+ "license": "CC-BY-4.0",
+ "cartridges": [
+  {
+   "slot": "01",
+   "cartridge_id": "interpolation-smoothing",
+   "sha256": "1f7a66e4baa49930e1bfa64eaef213b79d98739aeccce90d3133f1e7d73af057"
+  },
+  {
+   "slot": "02",
+   "cartridge_id": "vocal-synthesis",
+   "sha256": "b3398f32891554752e86f1cfaf9b91dc8c085fa7479aa329d8e56133172b768c"
+  },
+  {
+   "slot": "03",
+   "cartridge_id": "mastering-delivery",
+   "sha256": "536b9560c07c5b883faf1af56c1569ee5ce9f72f0dc6dadef6509de2497b3bf0"
+  },
+  {
+   "slot": "04",
+   "cartridge_id": "ai-video-models",
+   "sha256": "f96212a24bf47c94bf0bcc6367889abb5c0a0971beb1191eb10b87d7f1d5856c"
+  },
+  {
+   "slot": "05",
+   "cartridge_id": "comfyui-pipelines",
+   "sha256": "c9f1ce782e99c0a717829fb590df4f5a7af9244131d749fbdde57c6bd9495546"
+  },
+  {
+   "slot": "06",
+   "cartridge_id": "lip-sync-performance",
+   "sha256": "0b8877c0810ab9991d1eefe3d6960d7ef540a6e569430e17d7279f0b01d6dcc5"
+  },
+  {
+   "slot": "07",
+   "cartridge_id": "titles-captions",
+   "sha256": "6f88dc82e178321ea8f7cb3a20d7e5829843ee3310145853d3b413f7cec84704"
+  },
+  {
+   "slot": "08",
+   "cartridge_id": "asset-versioning",
+   "sha256": "274df117ec34801101b3ec92f2d5664aafc6e99e719834caa5f47dfb62e2af2b"
+  },
+  {
+   "slot": "09",
+   "cartridge_id": "pipeline-orchestrator",
+   "sha256": "c58eedcb62771d41280ffd57f52d02abc584dae3c65234be54404b1ae50fb8b7"
+  },
+  {
+   "slot": "10",
+   "cartridge_id": "frame-repair",
+   "sha256": "a3da53823cad6bb09d294436248739e35df062927b0198cf642c65ca58703d7a"
+  },
+  {
+   "slot": "11",
+   "cartridge_id": "asset-3d-pipeline",
+   "sha256": "ae1582558cc3f04c6d7241b6e1025fe135494c48bbd1e74003a4ac6b764d8352"
+  },
+  {
+   "slot": "12",
+   "cartridge_id": "research-brief-builder",
+   "sha256": "5c931f4f732612ac3b6d998841e201641692d532de16f33f1e75b12db6f720ad"
+  },
+  {
+   "slot": "13",
+   "cartridge_id": "worldbuilding",
+   "sha256": "60656f9842dba1c2c8042090f712f86993f94455b6064b7ba46127b0228e0573"
+  },
+  {
+   "slot": "14",
+   "cartridge_id": "ai-music-tools",
+   "sha256": "2f01da11edb0bcb88d9388daa7354ace32bdd688616f0bcd1b8add0aa6f1ed15"
+  }
+ ]
+}

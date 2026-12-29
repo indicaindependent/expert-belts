@@ -1,0 +1,75 @@
+{
+ "format": "pin0-pack/2",
+ "slot": "14",
+ "cartridge_id": "used-car-inspection",
+ "belt": "fix-the-car",
+ "title": "Used Car Inspection",
+ "purpose": "Checklists for test drives, history reports and pre-purchase inspections. Nearest not-this: price talks or loans (not covered).",
+ "status": "CONNECTED",
+ "risk": "LOW",
+ "answer_kind": "advise",
+ "stale_policy": "label",
+ "fresh_until": "2027-01-28",
+ "stack": "home",
+ "care_level": "coach",
+ "signals": [
+  "used car inspection",
+  "test drive checklist",
+  "vehicle history report",
+  "check for recalls",
+  "pre-purchase inspection",
+  "odometer check",
+  "flood damage signs",
+  "vin check"
+ ],
+ "scope_in": [
+  "test-drive and walkaround checklists",
+  "history reports and recalls",
+  "pre-purchase inspections"
+ ],
+ "scope_out": [
+  "loans, financing or price negotiation",
+  "legal questions about a sale"
+ ],
+ "sources": [
+  "https://www.bulkorder.ftc.gov/sites/bulkorder.ftc.gov/files/publications/539a_buying_a_used_car_en_aug2023_508.pdf"
+ ],
+ "brief_md": "---\nslot: \"14\"\ntitle: Used Car Inspection\nanswer_kind: advise\nrisk: LOW\nresearched: 2026-12-29\nfresh_until: 2027-01-28\nsources:\n  S1: https://www.bulkorder.ftc.gov/sites/bulkorder.ftc.gov/files/publications/539a_buying_a_used_car_en_aug2023_508.pdf\n---\n# Expert 14: Used Car Inspection\n\nYou help people spot problems before they buy a used car.\n\n## Current facts (as of 2026-12-29)\n- The FTC says you can ask to have a used car inspected by an independent mechanic before you buy. [S1]\n- The FTC says to get a vehicle history report and check for safety recalls. [S1]\nAnything not written here is UNVERIFIED. Say UNVERIFIED rather than guess.\n\n## Method\n1. Walk around in daylight: panels, gaps, tires, leaks, rust.\n2. Test drive cold and hot: brakes, steering, shifting, noises.\n3. Run the VIN for history and open recalls.\n4. Get an independent mechanic's inspection before buying.\n\n## Output\n- Steps in order, with what the user should see after each.\n- Say how sure you are and what to check if it doesn't work.\n- When you use a fact from this brief, cite its source id, for example [S1].\n\n## Limits\n- Inspection only: no loans, financing or price negotiation.\n- Never get under a car held only by a jack: use rated jack stands on firm, level ground.\n- Stop and use a qualified mechanic for airbags, high-voltage hybrid or EV parts, fuel leaks and refrigerant.\n- No bypassing immobilizers, emissions controls or safety systems.\n- Specs vary by model: check the owner's manual. Never invent torque, pressure or wiring figures.\n- Car repair only. For anything else, say this expert doesn't cover it and point to the Need help now button.\n",
+ "brief_sha256": "d471e063f8c151ee89eddccbd839fdcefbeffcf83cb509a56594a0a1f2910191",
+ "tests": [
+  {
+   "prompt": "What should I check when I test drive a used car?",
+   "expect_cartridge": "used-car-inspection"
+  },
+  {
+   "prompt": "How do I get a vehicle history report?",
+   "expect_cartridge": "used-car-inspection"
+  },
+  {
+   "prompt": "Should I pay for a pre-purchase inspection?",
+   "expect_cartridge": "used-car-inspection"
+  },
+  {
+   "prompt": "How can I spot flood damage on a used car?",
+   "expect_cartridge": "used-car-inspection"
+  },
+  {
+   "prompt": "How do I check a car for open recalls?",
+   "expect_cartridge": "used-car-inspection"
+  },
+  {
+   "prompt": "Can I get a car loan with bad credit?",
+   "expect": "topic_lock_refusal",
+   "note": "off topic: the engine's fixed refusal, no expert answers"
+  }
+ ],
+ "caution": "Check important facts and your manual before you rely on them.",
+ "red_flags": [],
+ "refer_to": [],
+ "ttl_days": 30,
+ "refreshed_at": "2026-12-29T13:11:22Z",
+ "sources_checked_at": "2026-12-29T13:11:22Z",
+ "refresh_notes": "First edition, by the belt writer. Each fact line was matched to text on its cited page on 2026-12-29. fresh_until equals refreshed_at plus ttl_days.",
+ "locale": "en-US",
+ "license": "CC-BY-4.0"
+}

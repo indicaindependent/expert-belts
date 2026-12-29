@@ -1,0 +1,80 @@
+{
+ "format": "pin0-belt/1",
+ "belt_id": "fix-the-car",
+ "title": "Belt 6: Car Repair",
+ "version": "2026.12.29",
+ "released_at": "2026-12-29T13:11:22Z",
+ "license": "CC-BY-4.0",
+ "cartridges": [
+  {
+   "slot": "01",
+   "cartridge_id": "warning-lights-codes",
+   "sha256": "d42c91495b29c7be9ad40e06118a1496a811214f37d43216a3dd6836f5fea8db"
+  },
+  {
+   "slot": "02",
+   "cartridge_id": "no-start-battery",
+   "sha256": "051e887564fd6e1aad48fdcee1160ab999c79f594e0b4708c2c6bdab545b8ee6"
+  },
+  {
+   "slot": "03",
+   "cartridge_id": "brakes",
+   "sha256": "086a9ec2ed226d6af2bce7ab354591665800046d8e20edf1077c7ec20536eb51"
+  },
+  {
+   "slot": "04",
+   "cartridge_id": "tires-wheels",
+   "sha256": "7b95c94dd90977936b970057973258c8df75f0e53a490e64b0b2f42c9b0f0279"
+  },
+  {
+   "slot": "05",
+   "cartridge_id": "oil-fluids",
+   "sha256": "44c7f780584a0970312ef00683eb505a99bc02c9c2c57d9967ade347ebac6458"
+  },
+  {
+   "slot": "06",
+   "cartridge_id": "engine-noise-leaks",
+   "sha256": "701b60cc0af86b41159f0d8d97d2054f808330384d752677eafabc5e12eaa679"
+  },
+  {
+   "slot": "07",
+   "cartridge_id": "overheating-cooling",
+   "sha256": "8e981d303c5e99b3c4d07ba4d0434465c618cbc91828fd53cefcf19216960fa9"
+  },
+  {
+   "slot": "08",
+   "cartridge_id": "car-electrics-fuses",
+   "sha256": "01fe03ae0bf235b87d7a3df66c7dc647286497aeba426f4e23da602d62e8a9c7"
+  },
+  {
+   "slot": "09",
+   "cartridge_id": "car-ac-heat",
+   "sha256": "cf4ca8b1d3b0f09a99e4e604b68ff19d29f07e6f306e8f00aee9bf0cf27421c7"
+  },
+  {
+   "slot": "10",
+   "cartridge_id": "suspension-steering",
+   "sha256": "782db376e2d0c035500f96a7ac129cba1bb4d0651ab3cac6cf259fe0f86f109a"
+  },
+  {
+   "slot": "11",
+   "cartridge_id": "bodywork-rust-paint",
+   "sha256": "bb6c117ef1dadf5ede7bdf016551553156f2e6ad25442a84c8c5ab01a37c9c66"
+  },
+  {
+   "slot": "12",
+   "cartridge_id": "car-maintenance-planner",
+   "sha256": "7da30e4688ec5d2074dc4138c6e0692662d2c153a6c971e2523427b89142eea0"
+  },
+  {
+   "slot": "13",
+   "cartridge_id": "repair-quotes-mechanics",
+   "sha256": "f9ee87bb0dcb278c78787342e8d1fa6e836d215093d11278599fe049c9f235cc"
+  },
+  {
+   "slot": "14",
+   "cartridge_id": "used-car-inspection",
+   "sha256": "6010f8f43da2857807f7a94299a163a7182fa0dddc493483f195fe46b9e90684"
+  }
+ ]
+}

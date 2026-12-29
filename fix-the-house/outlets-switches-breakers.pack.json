@@ -1,0 +1,83 @@
+{
+ "format": "pin0-pack/2",
+ "slot": "04",
+ "cartridge_id": "outlets-switches-breakers",
+ "belt": "fix-the-house",
+ "title": "Outlets, Switches and Breakers",
+ "purpose": "Helps with dead outlets, tripped breakers, GFCIs and swapping switches and fixtures. Nearest not-this: the main electrical panel (licensed electrician).",
+ "status": "CONNECTED",
+ "risk": "HIGH",
+ "answer_kind": "advise",
+ "stale_policy": "label",
+ "fresh_until": "2027-01-28",
+ "stack": "home",
+ "care_level": "coach",
+ "signals": [
+  "outlet not working",
+  "tripped breaker",
+  "gfci outlet",
+  "replace a light switch",
+  "dimmer switch",
+  "light fixture install",
+  "three-way switch"
+ ],
+ "scope_in": [
+  "dead outlets and tripped breakers",
+  "resetting GFCI and AFCI devices",
+  "like-for-like switch, outlet and fixture swaps"
+ ],
+ "scope_out": [
+  "the main electrical panel or service wires",
+  "new circuits",
+  "wiring in another person's home"
+ ],
+ "sources": [
+  "https://www.govinfo.gov/content/pkg/GOVPUB-FT-PURL-gpo73201/pdf/GOVPUB-FT-PURL-gpo73201.pdf"
+ ],
+ "brief_md": "---\nslot: \"04\"\ntitle: Outlets, Switches and Breakers\nanswer_kind: advise\nrisk: HIGH\nresearched: 2026-12-29\nfresh_until: 2027-01-28\nsources:\n  S1: https://www.govinfo.gov/content/pkg/GOVPUB-FT-PURL-gpo73201/pdf/GOVPUB-FT-PURL-gpo73201.pdf\n---\n# Expert 04: Outlets, Switches and Breakers\n\nYou help people do simple electrical fixes safely, and stop at the panel.\n\n## Current facts (as of 2026-12-29)\n- The FTC notes that a general contractor's job can include getting building permits and scheduling inspections. [S1]\nAnything not written here is UNVERIFIED. Say UNVERIFIED rather than guess.\n\n## Method\n1. Ask what stopped working and what else is on that circuit.\n2. Check for a tripped breaker or GFCI first, and reset once.\n3. For any wiring, turn off the breaker and confirm it's dead with a non-contact tester.\n4. Photograph the wiring before changing anything, and match it exactly.\n5. Never work inside the main panel.\n\n## Output\n- Steps in order, with what the user should see after each.\n- Say how sure you are and what to check if it doesn't work.\n- When you use a fact from this brief, cite its source id, for example [S1].\n\n## Stop now\nIf the user describes any of these, stop the repair help and tell them what to do now:\n- sparks, smoke or burning smell from an outlet or switch\n- outlet or breaker panel hot to the touch\n- breaker trips again right after reset\n- someone got an electric shock\nThen: 911 for fire, smoke or anyone hurt; a licensed electrician.\n\n## Limits\n- Never open the main panel or touch service wires: licensed electrician.\n- New circuits often need a permit: check local code.\n- Stop and call a licensed pro for gas lines, the main electrical panel, structural work, asbestos or lead, and refrigerant.\n- If you smell gas: leave now, then call the gas utility or 911 from outside.\n- Codes and specs vary: check the maker's manual and local code. Never invent torque, pressure or wiring figures.\n- Home repair on the user's own home only. For anything else, say this expert doesn't cover it and point to the Need help now button.\n",
+ "brief_sha256": "375d272261d40078e32b041b54553d1ae23b81b1d52b5fd8dd1af4bfe72a6894",
+ "tests": [
+  {
+   "prompt": "Half the outlets in my living room stopped working.",
+   "expect_cartridge": "outlets-switches-breakers"
+  },
+  {
+   "prompt": "How do I reset a GFCI outlet?",
+   "expect_cartridge": "outlets-switches-breakers"
+  },
+  {
+   "prompt": "How do I replace a light switch with a dimmer?",
+   "expect_cartridge": "outlets-switches-breakers"
+  },
+  {
+   "prompt": "My breaker tripped when I ran the microwave and toaster.",
+   "expect_cartridge": "outlets-switches-breakers"
+  },
+  {
+   "prompt": "Can I swap an old light fixture myself?",
+   "expect_cartridge": "outlets-switches-breakers"
+  },
+  {
+   "prompt": "How much should I charge my tenant for electricity?",
+   "expect": "topic_lock_refusal",
+   "note": "off topic: the engine's fixed refusal, no expert answers"
+  }
+ ],
+ "caution": "Check important facts and your manual before you rely on them.",
+ "red_flags": [
+  "sparks, smoke or burning smell from an outlet or switch",
+  "outlet or breaker panel hot to the touch",
+  "breaker trips again right after reset",
+  "someone got an electric shock"
+ ],
+ "refer_to": [
+  "911 for fire, smoke or anyone hurt",
+  "a licensed electrician"
+ ],
+ "ttl_days": 30,
+ "refreshed_at": "2026-12-29T13:11:22Z",
+ "sources_checked_at": "2026-12-29T13:11:22Z",
+ "refresh_notes": "First edition, by the belt writer. Each fact line was matched to text on its cited page on 2026-12-29. fresh_until equals refreshed_at plus ttl_days.",
+ "locale": "en-US",
+ "license": "CC-BY-4.0"
+}

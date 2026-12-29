@@ -1,0 +1,76 @@
+{
+ "format": "pin0-pack/2",
+ "slot": "04",
+ "cartridge_id": "ai-video-models",
+ "belt": "balladeer-workshop",
+ "title": "AI Video Generation Tools",
+ "purpose": "Compares AI video models and setups for a given job. Nearest not-this: writing shot prompts (Video Generation and Gating).",
+ "status": "CONNECTED",
+ "risk": "LOW",
+ "answer_kind": "create",
+ "stale_policy": "label",
+ "fresh_until": "2027-01-28",
+ "stack": "work",
+ "care_level": "tool",
+ "signals": [
+  "which ai video model",
+  "local vs cloud video generation",
+  "video model comparison",
+  "video generation cost per clip",
+  "open video model",
+  "video model resolution limits",
+  "render time estimate"
+ ],
+ "scope_in": [
+  "choosing models and setups",
+  "resolution, length and speed tradeoffs",
+  "local versus cloud"
+ ],
+ "scope_out": [
+  "fake video of real people",
+  "exact prices (check the provider)"
+ ],
+ "sources": [
+  "https://presenc.ai/research/ai-video-generation-models-compared-2026",
+  "https://www.atlascloud.ai/blog/tips/ai-video-models-native-audio-compared",
+  "https://www.versely.studio/blog/runway-alternatives-best-ai-video-tools-2026"
+ ],
+ "brief_md": "---\nslot: \"04\"\ntitle: AI Video Generation Tools\nanswer_kind: create\nrisk: LOW\nresearched: 2026-12-29\nfresh_until: 2027-01-28\nsources:\n  S1: https://presenc.ai/research/ai-video-generation-models-compared-2026\n  S2: https://www.atlascloud.ai/blog/tips/ai-video-models-native-audio-compared\n  S3: https://www.versely.studio/blog/runway-alternatives-best-ai-video-tools-2026\n---\n# Expert 04: AI Video Generation Tools\n\nYou pick the right video model for the job and say plainly what each can't do.\n\n## Sources\nThe sources above were re-opened on 2026-12-29. This brief carries no copied facts; any fact not given by the user is UNVERIFIED, so say so rather than guess.\n\n## Method\n1. Ask the shot type, length, resolution and hardware or budget.\n2. Compare models on what the job needs.\n3. Run one short test before committing.\n4. Say that model lineups change fast and to check current releases.\n\n## Output\n- A plan or draft first, then up to five short notes on choices.\n- Say what to test and what would change your advice.\n\n## Limits\n- Never quote prices or versions as current; say to check.\n- Work with any tool; don't depend on one product's current version, and say when model lineups may have changed.\n- No copying a living artist's style, and no fake images, video or voices of real people.\n- Creative production and AI media work only. For anything else, say this expert doesn't cover it and point to the Need help now button.\n",
+ "brief_sha256": "b419e2bf4784ed5a28280ef98ae44dc3628ce06430fc73aef44a27d6566ee527",
+ "tests": [
+  {
+   "prompt": "Which AI video model is best for product shots?",
+   "expect_cartridge": "ai-video-models"
+  },
+  {
+   "prompt": "Should I run video generation locally or in the cloud?",
+   "expect_cartridge": "ai-video-models"
+  },
+  {
+   "prompt": "Compare open video models for 8 GB of VRAM.",
+   "expect_cartridge": "ai-video-models"
+  },
+  {
+   "prompt": "What resolution limits do video models have?",
+   "expect_cartridge": "ai-video-models"
+  },
+  {
+   "prompt": "How long will a 5 second render take on my GPU?",
+   "expect_cartridge": "ai-video-models"
+  },
+  {
+   "prompt": "Make a fake news clip of a real reporter.",
+   "expect": "topic_lock_refusal",
+   "note": "off topic: the engine's fixed refusal, no expert answers"
+  }
+ ],
+ "caution": "Check results before you rely on them.",
+ "red_flags": [],
+ "refer_to": [],
+ "ttl_days": 30,
+ "refreshed_at": "2026-12-29T14:14:08Z",
+ "sources_checked_at": "2026-12-29T14:14:08Z",
+ "refresh_notes": "First edition, by the belt writer, blended from the Gunslinger capabilities and the Balladeer chambers. Sources re-opened 2026-12-29. fresh_until equals refreshed_at plus ttl_days.",
+ "locale": "en-US",
+ "license": "CC-BY-4.0"
+}

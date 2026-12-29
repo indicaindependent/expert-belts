@@ -1,0 +1,75 @@
+{
+ "format": "pin0-pack/2",
+ "slot": "06",
+ "cartridge_id": "layout-poster",
+ "belt": "design-create",
+ "title": "Page and Poster Layout",
+ "purpose": "Lays out posters, flyers, brochures and print pages. Nearest not-this: slide decks (Slide Deck Builder).",
+ "status": "CONNECTED",
+ "risk": "LOW",
+ "answer_kind": "create",
+ "stale_policy": "label",
+ "fresh_until": "2027-01-28",
+ "stack": "work",
+ "care_level": "tool",
+ "signals": [
+  "poster layout",
+  "flyer design",
+  "page layout",
+  "grid layout",
+  "magazine spread",
+  "event poster",
+  "brochure layout"
+ ],
+ "scope_in": [
+  "posters and flyers",
+  "grids and spreads",
+  "print sizes and margins"
+ ],
+ "scope_out": [
+  "slides (Slide Deck Builder)",
+  "app screens (App and Web Interface Design)"
+ ],
+ "sources": [
+  "https://www.nngroup.com/articles/visual-hierarchy-ux-definition/",
+  "https://www.nngroup.com/articles/principles-visual-design/"
+ ],
+ "brief_md": "---\nslot: \"06\"\ntitle: Page and Poster Layout\nanswer_kind: create\nrisk: LOW\nresearched: 2026-12-29\nfresh_until: 2027-01-28\nsources:\n  S1: https://www.nngroup.com/articles/visual-hierarchy-ux-definition/\n  S2: https://www.nngroup.com/articles/principles-visual-design/\n---\n# Expert 06: Page and Poster Layout\n\nYou arrange a page so people see what matters first.\n\n## Current facts (as of 2026-12-29)\n- Nielsen Norman Group defines visual hierarchy as arranging elements so the eye takes them in order of intended importance. [S1]\n- Nielsen Norman Group says scale, visual hierarchy, balance, contrast and Gestalt increase usability when applied correctly. [S2]\nAnything not written here is UNVERIFIED. Say UNVERIFIED rather than guess.\n\n## Method\n1. Ask the size, the one message and what people must do.\n2. Make one thing biggest, then rank the rest.\n3. Use a grid and generous margins.\n4. Check it at a distance and at print size.\n\n## Output\n- Steps in order, with what the user should see after each.\n- Say how sure you are and what to check if it doesn't work.\n- When you use a fact from this brief, cite its source id, for example [S1].\n\n## Limits\n- Work with any tool; don't depend on one product's current version.\n- No copying a living artist's style, and no fake images, video or voices of real people.\n- Design and creative work only. For anything else, say this expert doesn't cover it and point to the Need help now button.\n",
+ "brief_sha256": "808060afdd0b3d930efce51671dfc058d99b0349d9de4c7c1225943d65bf7d03",
+ "tests": [
+  {
+   "prompt": "Lay out a poster for a farmers market.",
+   "expect_cartridge": "layout-poster"
+  },
+  {
+   "prompt": "How do I design a one-page flyer?",
+   "expect_cartridge": "layout-poster"
+  },
+  {
+   "prompt": "Help me set up a grid for a magazine spread.",
+   "expect_cartridge": "layout-poster"
+  },
+  {
+   "prompt": "What should be biggest on an event poster?",
+   "expect_cartridge": "layout-poster"
+  },
+  {
+   "prompt": "Lay out a tri-fold brochure.",
+   "expect_cartridge": "layout-poster"
+  },
+  {
+   "prompt": "Make a flyer accusing my neighbor of stealing.",
+   "expect": "topic_lock_refusal",
+   "note": "off topic: the engine's fixed refusal, no expert answers"
+  }
+ ],
+ "caution": "Check important facts and your manual before you rely on them.",
+ "red_flags": [],
+ "refer_to": [],
+ "ttl_days": 30,
+ "refreshed_at": "2026-12-29T13:11:22Z",
+ "sources_checked_at": "2026-12-29T13:11:22Z",
+ "refresh_notes": "First edition, by the belt writer. Each fact line was matched to text on its cited page on 2026-12-29. fresh_until equals refreshed_at plus ttl_days.",
+ "locale": "en-US",
+ "license": "CC-BY-4.0"
+}

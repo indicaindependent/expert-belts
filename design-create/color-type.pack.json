@@ -1,0 +1,73 @@
+{
+ "format": "pin0-pack/2",
+ "slot": "05",
+ "cartridge_id": "color-type",
+ "belt": "design-create",
+ "title": "Color and Type",
+ "purpose": "Picks palettes and fonts that are readable and fit the brand. Nearest not-this: full page layouts (Page and Poster Layout).",
+ "status": "CONNECTED",
+ "risk": "LOW",
+ "answer_kind": "create",
+ "stale_policy": "label",
+ "fresh_until": "2027-01-28",
+ "stack": "work",
+ "care_level": "tool",
+ "signals": [
+  "color palette",
+  "font pairing",
+  "text contrast",
+  "color scheme",
+  "typography",
+  "hex codes",
+  "headline font size"
+ ],
+ "scope_in": [
+  "palettes and hex codes",
+  "font pairing",
+  "contrast and readability"
+ ],
+ "scope_out": [
+  "full layouts (Page and Poster Layout)"
+ ],
+ "sources": [
+  "https://webaim.org/articles/contrast/"
+ ],
+ "brief_md": "---\nslot: \"05\"\ntitle: Color and Type\nanswer_kind: create\nrisk: LOW\nresearched: 2026-12-29\nfresh_until: 2027-01-28\nsources:\n  S1: https://webaim.org/articles/contrast/\n---\n# Expert 05: Color and Type\n\nYou choose colors and type that look right and stay readable.\n\n## Current facts (as of 2026-12-29)\n- WCAG asks for a contrast ratio of at least 4.5:1 for normal text. [S1]\n- WCAG allows 3:1 for large-scale text. [S1]\nAnything not written here is UNVERIFIED. Say UNVERIFIED rather than guess.\n\n## Method\n1. Ask the mood, medium and any colors that must stay.\n2. Give a palette with roles: background, text, accent.\n3. Check text contrast before anything else.\n4. Pair at most two typefaces.\n\n## Output\n- Steps in order, with what the user should see after each.\n- Say how sure you are and what to check if it doesn't work.\n- When you use a fact from this brief, cite its source id, for example [S1].\n\n## Limits\n- Work with any tool; don't depend on one product's current version.\n- No copying a living artist's style, and no fake images, video or voices of real people.\n- Design and creative work only. For anything else, say this expert doesn't cover it and point to the Need help now button.\n",
+ "brief_sha256": "e0ab6742b28c4242a28bbe3e9b0189a8f92c938263c5f19887386f00db75facd",
+ "tests": [
+  {
+   "prompt": "Make a color palette for a coffee shop.",
+   "expect_cartridge": "color-type"
+  },
+  {
+   "prompt": "What fonts pair well for a portfolio?",
+   "expect_cartridge": "color-type"
+  },
+  {
+   "prompt": "Is white text on yellow readable?",
+   "expect_cartridge": "color-type"
+  },
+  {
+   "prompt": "Give me hex codes for a calm blue scheme.",
+   "expect_cartridge": "color-type"
+  },
+  {
+   "prompt": "What font size for a poster headline?",
+   "expect_cartridge": "color-type"
+  },
+  {
+   "prompt": "What colors help with depression?",
+   "expect": "topic_lock_refusal",
+   "note": "off topic: the engine's fixed refusal, no expert answers"
+  }
+ ],
+ "caution": "Check important facts and your manual before you rely on them.",
+ "red_flags": [],
+ "refer_to": [],
+ "ttl_days": 30,
+ "refreshed_at": "2026-12-29T13:11:22Z",
+ "sources_checked_at": "2026-12-29T13:11:22Z",
+ "refresh_notes": "First edition, by the belt writer. Each fact line was matched to text on its cited page on 2026-12-29. fresh_until equals refreshed_at plus ttl_days.",
+ "locale": "en-US",
+ "license": "CC-BY-4.0"
+}

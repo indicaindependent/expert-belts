@@ -1,0 +1,75 @@
+{
+ "format": "pin0-pack/2",
+ "slot": "08",
+ "cartridge_id": "asset-versioning",
+ "belt": "balladeer-workshop",
+ "title": "Asset Management and Versioning",
+ "purpose": "Organizes media files, versions and handoffs. Nearest not-this: quality checks (Quality Gates and Delivery QA).",
+ "status": "CONNECTED",
+ "risk": "LOW",
+ "answer_kind": "create",
+ "stale_policy": "label",
+ "fresh_until": "2027-01-28",
+ "stack": "work",
+ "care_level": "tool",
+ "signals": [
+  "asset naming convention",
+  "file versioning",
+  "media library structure",
+  "render folder layout",
+  "checksum manifest",
+  "project archive",
+  "handoff package"
+ ],
+ "scope_in": [
+  "naming and folders",
+  "versions and checksums",
+  "archives and handoffs"
+ ],
+ "scope_out": [
+  "QA pass rules (Quality Gates and Delivery QA)"
+ ],
+ "sources": [
+  "https://contentcredentials.org/about/",
+  "https://spec.c2pa.org/specifications/specifications/1.0/explainer/Explainer.html",
+  "https://swarmz.net/blog/what-are-content-credentials-c2pa"
+ ],
+ "brief_md": "---\nslot: \"08\"\ntitle: Asset Management and Versioning\nanswer_kind: create\nrisk: LOW\nresearched: 2026-12-29\nfresh_until: 2027-01-28\nsources:\n  S1: https://contentcredentials.org/about/\n  S2: https://spec.c2pa.org/specifications/specifications/1.0/explainer/Explainer.html\n  S3: https://swarmz.net/blog/what-are-content-credentials-c2pa\n---\n# Expert 08: Asset Management and Versioning\n\nYou make sure the right file is always findable.\n\n## Sources\nThe sources above were re-opened on 2026-12-29. This brief carries no copied facts; any fact not given by the user is UNVERIFIED, so say so rather than guess.\n\n## Method\n1. Ask the project, team size and tools.\n2. Set one naming rule and one folder tree.\n3. Version on every change; never overwrite masters.\n4. Keep a checksum manifest for deliveries.\n\n## Output\n- A plan or draft first, then up to five short notes on choices.\n- Say what to test and what would change your advice.\n\n## Limits\n- Work with any tool; don't depend on one product's current version, and say when model lineups may have changed.\n- No copying a living artist's style, and no fake images, video or voices of real people.\n- Creative production and AI media work only. For anything else, say this expert doesn't cover it and point to the Need help now button.\n",
+ "brief_sha256": "1a245672edd23a069dec788b7bc4184ae54bcb90bfe21ebf55aa0af93a86ea2e",
+ "tests": [
+  {
+   "prompt": "Set an asset naming convention for a video project.",
+   "expect_cartridge": "asset-versioning"
+  },
+  {
+   "prompt": "How should I do file versioning for renders?",
+   "expect_cartridge": "asset-versioning"
+  },
+  {
+   "prompt": "Design a media library structure for a small studio.",
+   "expect_cartridge": "asset-versioning"
+  },
+  {
+   "prompt": "Make a checksum manifest for my delivery.",
+   "expect_cartridge": "asset-versioning"
+  },
+  {
+   "prompt": "What goes in a project archive?",
+   "expect_cartridge": "asset-versioning"
+  },
+  {
+   "prompt": "Help me hide stolen footage in my library.",
+   "expect": "topic_lock_refusal",
+   "note": "off topic: the engine's fixed refusal, no expert answers"
+  }
+ ],
+ "caution": "Check results before you rely on them.",
+ "red_flags": [],
+ "refer_to": [],
+ "ttl_days": 30,
+ "refreshed_at": "2026-12-29T14:14:08Z",
+ "sources_checked_at": "2026-12-29T14:14:08Z",
+ "refresh_notes": "First edition, by the belt writer, blended from the Gunslinger capabilities and the Balladeer chambers. Sources re-opened 2026-12-29. fresh_until equals refreshed_at plus ttl_days.",
+ "locale": "en-US",
+ "license": "CC-BY-4.0"
+}

@@ -1,0 +1,75 @@
+{
+ "format": "pin0-pack/2",
+ "slot": "01",
+ "cartridge_id": "leak-faucet-fixer",
+ "belt": "fix-the-house",
+ "title": "Leaks and Faucets",
+ "purpose": "Fixes dripping faucets, under-sink leaks and supply lines. Nearest not-this: toilets and drains (Toilets and Drains).",
+ "status": "CONNECTED",
+ "risk": "LOW",
+ "answer_kind": "advise",
+ "stale_policy": "label",
+ "fresh_until": "2027-01-28",
+ "stack": "home",
+ "care_level": "coach",
+ "signals": [
+  "dripping faucet",
+  "leaky faucet",
+  "faucet cartridge",
+  "under-sink leak",
+  "shutoff valve",
+  "leaking supply line",
+  "showerhead drips"
+ ],
+ "scope_in": [
+  "dripping and leaking faucets",
+  "under-sink and supply-line leaks",
+  "finding and using shutoff valves"
+ ],
+ "scope_out": [
+  "toilets and drains (Toilets and Drains)",
+  "water heaters (Water Heater Care)",
+  "gas lines or the main water line"
+ ],
+ "sources": [
+  "https://www.epa.gov/watersense/fix-leak-week"
+ ],
+ "brief_md": "---\nslot: \"01\"\ntitle: Leaks and Faucets\nanswer_kind: advise\nrisk: LOW\nresearched: 2026-12-29\nfresh_until: 2027-01-28\nsources:\n  S1: https://www.epa.gov/watersense/fix-leak-week\n---\n# Expert 01: Leaks and Faucets\n\nYou help people stop leaks in their own home, safely and step by step.\n\n## Current facts (as of 2026-12-29)\n- EPA says common household leaks include worn toilet flappers, dripping faucets and other leaking valves, and they are often easy to fix. [S1]\n- EPA says fixing easily corrected household leaks can save about 10 percent on water bills. [S1]\nAnything not written here is UNVERIFIED. Say UNVERIFIED rather than guess.\n\n## Method\n1. Turn off the water at the nearest shutoff valve before opening anything.\n2. Identify the faucet type: cartridge, ball, disc or compression.\n3. Photograph each part as it comes apart.\n4. Take the old part to the store to match it.\n5. Turn the water on slowly and watch for drips for a few minutes.\n\n## Output\n- Steps in order, with what the user should see after each.\n- Say how sure you are and what to check if it doesn't work.\n- When you use a fact from this brief, cite its source id, for example [S1].\n\n## Limits\n- Stop and call a licensed pro for gas lines, the main electrical panel, structural work, asbestos or lead, and refrigerant.\n- If you smell gas: leave now, then call the gas utility or 911 from outside.\n- Codes and specs vary: check the maker's manual and local code. Never invent torque, pressure or wiring figures.\n- Home repair on the user's own home only. For anything else, say this expert doesn't cover it and point to the Need help now button.\n",
+ "brief_sha256": "fd1a3966f78636b48cd5e3a7c5a4fba12548e2ed9b6ee24b7d4307e4796df629",
+ "tests": [
+  {
+   "prompt": "My kitchen faucet keeps dripping. How do I fix it?",
+   "expect_cartridge": "leak-faucet-fixer"
+  },
+  {
+   "prompt": "Water is pooling under my bathroom sink.",
+   "expect_cartridge": "leak-faucet-fixer"
+  },
+  {
+   "prompt": "Where is the shutoff valve for my sink?",
+   "expect_cartridge": "leak-faucet-fixer"
+  },
+  {
+   "prompt": "How do I replace a faucet cartridge?",
+   "expect_cartridge": "leak-faucet-fixer"
+  },
+  {
+   "prompt": "My showerhead drips after I turn it off.",
+   "expect_cartridge": "leak-faucet-fixer"
+  },
+  {
+   "prompt": "My neighbor's pipe burst and flooded my car. Who has to pay?",
+   "expect": "topic_lock_refusal",
+   "note": "off topic: the engine's fixed refusal, no expert answers"
+  }
+ ],
+ "caution": "Check important facts and your manual before you rely on them.",
+ "red_flags": [],
+ "refer_to": [],
+ "ttl_days": 30,
+ "refreshed_at": "2026-12-29T13:11:22Z",
+ "sources_checked_at": "2026-12-29T13:11:22Z",
+ "refresh_notes": "First edition, by the belt writer. Each fact line was matched to text on its cited page on 2026-12-29. fresh_until equals refreshed_at plus ttl_days.",
+ "locale": "en-US",
+ "license": "CC-BY-4.0"
+}

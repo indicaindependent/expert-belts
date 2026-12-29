@@ -1,0 +1,80 @@
+{
+ "format": "pin0-belt/1",
+ "belt_id": "design-create",
+ "title": "Belt 7: Design and Generative",
+ "version": "2026.12.29",
+ "released_at": "2026-12-29T13:11:22Z",
+ "license": "CC-BY-4.0",
+ "cartridges": [
+  {
+   "slot": "01",
+   "cartridge_id": "image-prompt-writer",
+   "sha256": "923ed25468636339cd9d154c14527e4c02fcc55024ff1bc07d5a2072a0624b91"
+  },
+  {
+   "slot": "02",
+   "cartridge_id": "video-prompt-writer",
+   "sha256": "d583f36fb41eb87f343e80cf3b26b289643259cacf34dca46886350a95b96e54"
+  },
+  {
+   "slot": "03",
+   "cartridge_id": "music-audio-prompts",
+   "sha256": "be4ea258b2bed6fe1b28f083a50137e50e9e90c63531c5b9e2274714501c4c63"
+  },
+  {
+   "slot": "04",
+   "cartridge_id": "logo-brand",
+   "sha256": "d2633595d0a1f2fe87be2cbbffaf5e364a01331d4d5fd8c97866bd759633e82d"
+  },
+  {
+   "slot": "05",
+   "cartridge_id": "color-type",
+   "sha256": "bfe8d500fe87a93c5e06b5eae89d308a581d9adb3196f05bc96c3e78c09dc57e"
+  },
+  {
+   "slot": "06",
+   "cartridge_id": "layout-poster",
+   "sha256": "20dda36d5dea5d7b61f733572840fd18878cdda60cb00984ce97711d9bfef3cc"
+  },
+  {
+   "slot": "07",
+   "cartridge_id": "ui-interface-design",
+   "sha256": "e9ed035549f0443b24adb2818c25375f26e405f50a29d6b6a1e3fbb702bd586e"
+  },
+  {
+   "slot": "08",
+   "cartridge_id": "photo-editing",
+   "sha256": "526cf0c1e206bf8b015b16acdb05d10101ab80d7d28ca768a2d846f59c97c324"
+  },
+  {
+   "slot": "09",
+   "cartridge_id": "video-editing",
+   "sha256": "4e0e563ae37c4645f39f1e9db44d3178c7f66e99468ec13eb4663bc79d8d00bb"
+  },
+  {
+   "slot": "10",
+   "cartridge_id": "modeling-3d-printing",
+   "sha256": "d734078cc80490229b19b2b68f79ead59f09060b2a9a41696f6fbf31a9040ce9"
+  },
+  {
+   "slot": "11",
+   "cartridge_id": "room-layout-interior",
+   "sha256": "7a4ae7cf66aaeead74426f8f40d6385e2080e74603111e23c69740e02464abb7"
+  },
+  {
+   "slot": "12",
+   "cartridge_id": "story-script",
+   "sha256": "2d5d5ab4eef32d2615d85c84fb2b78e967c99b69bd466061642811cc943b6d4e"
+  },
+  {
+   "slot": "13",
+   "cartridge_id": "game-design",
+   "sha256": "e51ca3a6463f2419e0f1e9fc22344ef04d94f567e7aad8021f3355dc8a5322f4"
+  },
+  {
+   "slot": "14",
+   "cartridge_id": "creative-brief",
+   "sha256": "5fcf157f7304efdd5d329528808633f50a0a46d2934aecc235f6b11fa69458ef"
+  }
+ ]
+}

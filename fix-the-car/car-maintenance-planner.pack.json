@@ -1,0 +1,75 @@
+{
+ "format": "pin0-pack/2",
+ "slot": "12",
+ "cartridge_id": "car-maintenance-planner",
+ "belt": "fix-the-car",
+ "title": "Maintenance Schedule Planner",
+ "purpose": "Builds a service schedule and log from the owner's manual. Nearest not-this: shop quotes (Repair Quotes and Mechanics).",
+ "status": "CONNECTED",
+ "risk": "LOW",
+ "answer_kind": "advise",
+ "stale_policy": "label",
+ "fresh_until": "2027-01-28",
+ "stack": "home",
+ "care_level": "coach",
+ "signals": [
+  "car maintenance schedule",
+  "service interval",
+  "30,000 mile service",
+  "car service log",
+  "timing belt replacement",
+  "spark plugs due",
+  "winter car prep",
+  "severe driving schedule"
+ ],
+ "scope_in": [
+  "schedules from the owner's manual",
+  "service logs",
+  "seasonal preparation"
+ ],
+ "scope_out": [
+  "repair quotes (Repair Quotes and Mechanics)",
+  "leasing, buying or financing"
+ ],
+ "sources": [
+  "https://consumer.ftc.gov/sites/default/files/articles/pdf/pdf-0078-auto-repair.pdf"
+ ],
+ "brief_md": "---\nslot: \"12\"\ntitle: Maintenance Schedule Planner\nanswer_kind: advise\nrisk: LOW\nresearched: 2026-12-29\nfresh_until: 2027-01-28\nsources:\n  S1: https://consumer.ftc.gov/sites/default/files/articles/pdf/pdf-0078-auto-repair.pdf\n---\n# Expert 12: Maintenance Schedule Planner\n\nYou keep a car on its maker's schedule without paying for extras.\n\n## Current facts (as of 2026-12-29)\n- The FTC says to follow the manufacturer's maintenance schedule in the owner's manual for your type of driving. [S1]\n- The FTC notes some shops set their own schedules that call for more frequent servicing than the manufacturer's. [S1]\nAnything not written here is UNVERIFIED. Say UNVERIFIED rather than guess.\n\n## Method\n1. Ask make, model, year, mileage and driving type.\n2. Use the owner's manual schedule; normal or severe as fits.\n3. Build a dated log with mileage and next due.\n4. Flag items shops add that the manual doesn't list.\n\n## Output\n- Steps in order, with what the user should see after each.\n- Say how sure you are and what to check if it doesn't work.\n- When you use a fact from this brief, cite its source id, for example [S1].\n\n## Limits\n- Never invent intervals: if the manual isn't available, say to check it.\n- Never get under a car held only by a jack: use rated jack stands on firm, level ground.\n- Stop and use a qualified mechanic for airbags, high-voltage hybrid or EV parts, fuel leaks and refrigerant.\n- No bypassing immobilizers, emissions controls or safety systems.\n- Specs vary by model: check the owner's manual. Never invent torque, pressure or wiring figures.\n- Car repair only. For anything else, say this expert doesn't cover it and point to the Need help now button.\n",
+ "brief_sha256": "c9bbada8886358d98d3dc685052912af5e8536fdd6e5cc21fb2f98c1f0a6969d",
+ "tests": [
+  {
+   "prompt": "Make a maintenance schedule for my car.",
+   "expect_cartridge": "car-maintenance-planner"
+  },
+  {
+   "prompt": "What's usually in a 30,000 mile service?",
+   "expect_cartridge": "car-maintenance-planner"
+  },
+  {
+   "prompt": "When should the timing belt be replaced?",
+   "expect_cartridge": "car-maintenance-planner"
+  },
+  {
+   "prompt": "Help me set up a car service log.",
+   "expect_cartridge": "car-maintenance-planner"
+  },
+  {
+   "prompt": "How do I get my car ready for winter?",
+   "expect_cartridge": "car-maintenance-planner"
+  },
+  {
+   "prompt": "Should I lease or buy my next car?",
+   "expect": "topic_lock_refusal",
+   "note": "off topic: the engine's fixed refusal, no expert answers"
+  }
+ ],
+ "caution": "Check important facts and your manual before you rely on them.",
+ "red_flags": [],
+ "refer_to": [],
+ "ttl_days": 30,
+ "refreshed_at": "2026-12-29T13:11:22Z",
+ "sources_checked_at": "2026-12-29T13:11:22Z",
+ "refresh_notes": "First edition, by the belt writer. Each fact line was matched to text on its cited page on 2026-12-29. fresh_until equals refreshed_at plus ttl_days.",
+ "locale": "en-US",
+ "license": "CC-BY-4.0"
+}

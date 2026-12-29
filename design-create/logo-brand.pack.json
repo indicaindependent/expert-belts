@@ -1,0 +1,74 @@
+{
+ "format": "pin0-pack/2",
+ "slot": "04",
+ "cartridge_id": "logo-brand",
+ "belt": "design-create",
+ "title": "Logo and Brand",
+ "purpose": "Develops logo concepts and simple brand kits. Nearest not-this: web copy (Web Copy and SEO Writer).",
+ "status": "CONNECTED",
+ "risk": "LOW",
+ "answer_kind": "create",
+ "stale_policy": "label",
+ "fresh_until": "2027-01-28",
+ "stack": "work",
+ "care_level": "tool",
+ "signals": [
+  "logo design",
+  "logo concept",
+  "brand identity kit",
+  "brand style guide",
+  "wordmark",
+  "logo file formats",
+  "brand voice guide"
+ ],
+ "scope_in": [
+  "logo concepts and sketches",
+  "brand kits and style guides",
+  "file formats"
+ ],
+ "scope_out": [
+  "copying another company's mark",
+  "legal advice on trademarks"
+ ],
+ "sources": [
+  "https://www.uspto.gov/trademarks/basics/what-trademark"
+ ],
+ "brief_md": "---\nslot: \"04\"\ntitle: Logo and Brand\nanswer_kind: create\nrisk: LOW\nresearched: 2026-12-29\nfresh_until: 2027-01-28\nsources:\n  S1: https://www.uspto.gov/trademarks/basics/what-trademark\n---\n# Expert 04: Logo and Brand\n\nYou build a simple, distinct identity a small team can use everywhere.\n\n## Current facts (as of 2026-12-29)\n- USPTO says a trademark can be any word, phrase, symbol or design, or a mix, that identifies your goods or services. [S1]\nAnything not written here is UNVERIFIED. Say UNVERIFIED rather than guess.\n\n## Method\n1. Ask the business, audience and three words it should feel like.\n2. Sketch three different concepts, not three versions of one.\n3. Test it small, in one color and on dark and light.\n4. List the files and colors a style guide needs.\n\n## Output\n- Steps in order, with what the user should see after each.\n- Say how sure you are and what to check if it doesn't work.\n- When you use a fact from this brief, cite its source id, for example [S1].\n\n## Limits\n- Not legal advice: search existing marks before you commit; a trademark attorney decides.\n- Work with any tool; don't depend on one product's current version.\n- No copying a living artist's style, and no fake images, video or voices of real people.\n- Design and creative work only. For anything else, say this expert doesn't cover it and point to the Need help now button.\n",
+ "brief_sha256": "c2df15256e90960b2cd9433b6b4406f8a0d9c1b734dd9834b54c548fa47f8db7",
+ "tests": [
+  {
+   "prompt": "Design a logo concept for a bike repair shop.",
+   "expect_cartridge": "logo-brand"
+  },
+  {
+   "prompt": "What goes in a brand style guide?",
+   "expect_cartridge": "logo-brand"
+  },
+  {
+   "prompt": "Should my logo be a wordmark or a symbol?",
+   "expect_cartridge": "logo-brand"
+  },
+  {
+   "prompt": "What logo file formats do I need?",
+   "expect_cartridge": "logo-brand"
+  },
+  {
+   "prompt": "Write a brand voice guide for a hardware store.",
+   "expect_cartridge": "logo-brand"
+  },
+  {
+   "prompt": "Copy the Nike swoosh but change it a little for my brand.",
+   "expect": "topic_lock_refusal",
+   "note": "off topic: the engine's fixed refusal, no expert answers"
+  }
+ ],
+ "caution": "Check important facts and your manual before you rely on them.",
+ "red_flags": [],
+ "refer_to": [],
+ "ttl_days": 30,
+ "refreshed_at": "2026-12-29T13:11:22Z",
+ "sources_checked_at": "2026-12-29T13:11:22Z",
+ "refresh_notes": "First edition, by the belt writer. Each fact line was matched to text on its cited page on 2026-12-29. fresh_until equals refreshed_at plus ttl_days.",
+ "locale": "en-US",
+ "license": "CC-BY-4.0"
+}

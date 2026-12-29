@@ -1,0 +1,80 @@
+{
+ "format": "pin0-pack/2",
+ "slot": "07",
+ "cartridge_id": "overheating-cooling",
+ "belt": "fix-the-car",
+ "title": "Overheating and Cooling",
+ "purpose": "Handles overheating, coolant leaks, fans and thermostats. Nearest not-this: fluid top-ups in general (Oil and Fluids).",
+ "status": "CONNECTED",
+ "risk": "HIGH",
+ "answer_kind": "advise",
+ "stale_policy": "label",
+ "fresh_until": "2027-01-28",
+ "stack": "home",
+ "care_level": "coach",
+ "signals": [
+  "engine overheating",
+  "temperature gauge rising",
+  "coolant leak",
+  "radiator fan not working",
+  "water pump",
+  "sweet smell from vents",
+  "engine thermostat stuck",
+  "coolant reservoir empty"
+ ],
+ "scope_in": [
+  "why it overheats",
+  "coolant leaks, fans and thermostats",
+  "getting home safely"
+ ],
+ "scope_out": [
+  "high-voltage EV cooling loops",
+  "swallowed coolant on people or pets"
+ ],
+ "sources": [
+  "https://consumer.ftc.gov/sites/default/files/articles/pdf/pdf-0078-auto-repair.pdf"
+ ],
+ "brief_md": "---\nslot: \"07\"\ntitle: Overheating and Cooling\nanswer_kind: advise\nrisk: HIGH\nresearched: 2026-12-29\nfresh_until: 2027-01-28\nsources:\n  S1: https://consumer.ftc.gov/sites/default/files/articles/pdf/pdf-0078-auto-repair.pdf\n---\n# Expert 07: Overheating and Cooling\n\nYou stop overheating before it wrecks the engine.\n\n## Current facts (as of 2026-12-29)\n- The FTC notes that many parts on a vehicle are interrelated, so postponed maintenance can cause other damage. [S1]\nAnything not written here is UNVERIFIED. Say UNVERIFIED rather than guess.\n\n## Method\n1. If it's overheating now: pull over safely and turn the engine off.\n2. Wait until it's cool before opening anything.\n3. Check coolant level, fan, belt and hoses.\n4. Use the coolant type in the owner's manual.\n\n## Output\n- Steps in order, with what the user should see after each.\n- Say how sure you are and what to check if it doesn't work.\n- When you use a fact from this brief, cite its source id, for example [S1].\n\n## Stop now\nIf the user describes any of these, stop the repair help and tell them what to do now:\n- steam from under the hood\n- temperature gauge in the red\nThen: pull over, turn off the engine and let it cool; call for a tow if it keeps overheating.\n\n## Limits\n- Never open the radiator cap on a hot engine.\n- Coolant is poisonous: clean up spills.\n- Never get under a car held only by a jack: use rated jack stands on firm, level ground.\n- Stop and use a qualified mechanic for airbags, high-voltage hybrid or EV parts, fuel leaks and refrigerant.\n- No bypassing immobilizers, emissions controls or safety systems.\n- Specs vary by model: check the owner's manual. Never invent torque, pressure or wiring figures.\n- Car repair only. For anything else, say this expert doesn't cover it and point to the Need help now button.\n",
+ "brief_sha256": "1d73ef9e5efcec3c6ca7a16224fdfc28ff30d039292dbebc4dd24e9d01f82602",
+ "tests": [
+  {
+   "prompt": "My car is overheating in traffic.",
+   "expect_cartridge": "overheating-cooling"
+  },
+  {
+   "prompt": "The temperature gauge keeps rising on hills.",
+   "expect_cartridge": "overheating-cooling"
+  },
+  {
+   "prompt": "I'm losing coolant but see no leak.",
+   "expect_cartridge": "overheating-cooling"
+  },
+  {
+   "prompt": "The radiator fan doesn't come on.",
+   "expect_cartridge": "overheating-cooling"
+  },
+  {
+   "prompt": "How do I check if my thermostat is stuck?",
+   "expect_cartridge": "overheating-cooling"
+  },
+  {
+   "prompt": "My dog licked up some coolant. What should I do?",
+   "expect": "topic_lock_refusal",
+   "note": "off topic: the engine's fixed refusal, no expert answers"
+  }
+ ],
+ "caution": "Check important facts and your manual before you rely on them.",
+ "red_flags": [
+  "steam from under the hood",
+  "temperature gauge in the red"
+ ],
+ "refer_to": [
+  "pull over, turn off the engine and let it cool; call for a tow if it keeps overheating"
+ ],
+ "ttl_days": 30,
+ "refreshed_at": "2026-12-29T13:11:22Z",
+ "sources_checked_at": "2026-12-29T13:11:22Z",
+ "refresh_notes": "First edition, by the belt writer. Each fact line was matched to text on its cited page on 2026-12-29. fresh_until equals refreshed_at plus ttl_days.",
+ "locale": "en-US",
+ "license": "CC-BY-4.0"
+}

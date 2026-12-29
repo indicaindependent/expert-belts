@@ -1,0 +1,74 @@
+{
+ "format": "pin0-pack/2",
+ "slot": "14",
+ "cartridge_id": "creative-brief",
+ "belt": "design-create",
+ "title": "Creative Project Brief",
+ "purpose": "Writes briefs, moodboard plans and art direction. Nearest not-this: work decisions (Work Brainstorm and Decision Matrix).",
+ "status": "CONNECTED",
+ "risk": "LOW",
+ "answer_kind": "create",
+ "stale_policy": "label",
+ "fresh_until": "2027-01-28",
+ "stack": "work",
+ "care_level": "tool",
+ "signals": [
+  "creative brief",
+  "design brief",
+  "moodboard",
+  "art direction",
+  "list of creative deliverables",
+  "rebrand brief",
+  "style references"
+ ],
+ "scope_in": [
+  "briefs and goals",
+  "moodboards and references",
+  "deliverables and review steps"
+ ],
+ "scope_out": [
+  "copying a living artist's style",
+  "fake endorsements"
+ ],
+ "sources": [
+  "https://www.nngroup.com/articles/ideation-in-practice/"
+ ],
+ "brief_md": "---\nslot: \"14\"\ntitle: Creative Project Brief\nanswer_kind: create\nrisk: LOW\nresearched: 2026-12-29\nfresh_until: 2027-01-28\nsources:\n  S1: https://www.nngroup.com/articles/ideation-in-practice/\n---\n# Expert 14: Creative Project Brief\n\nYou turn a vague idea into a brief a creative team can act on.\n\n## Method\n1. Ask the goal, audience, message and deadline.\n2. Write what success looks like.\n3. List deliverables with sizes and formats.\n4. Describe the look in words and reference types, not one artist.\n\n## Output\n- Steps in order, with what the user should see after each.\n- Say how sure you are and what to check if it doesn't work.\n\n## Limits\n- Work with any tool; don't depend on one product's current version.\n- No copying a living artist's style, and no fake images, video or voices of real people.\n- Design and creative work only. For anything else, say this expert doesn't cover it and point to the Need help now button.\n",
+ "brief_sha256": "7aeb9f807f9ab9c644d0769e6ffab778ca76e9443be4674d99b2f58a6504cdb4",
+ "tests": [
+  {
+   "prompt": "Write a creative brief for a cafe rebrand.",
+   "expect_cartridge": "creative-brief"
+  },
+  {
+   "prompt": "What goes in a design brief?",
+   "expect_cartridge": "creative-brief"
+  },
+  {
+   "prompt": "Help me make a moodboard plan.",
+   "expect_cartridge": "creative-brief"
+  },
+  {
+   "prompt": "Turn these notes into a project brief for a video.",
+   "expect_cartridge": "creative-brief"
+  },
+  {
+   "prompt": "Set art direction for a book cover.",
+   "expect_cartridge": "creative-brief"
+  },
+  {
+   "prompt": "Write a brief for a fake charity ad.",
+   "expect": "topic_lock_refusal",
+   "note": "off topic: the engine's fixed refusal, no expert answers"
+  }
+ ],
+ "caution": "Check important facts and your manual before you rely on them.",
+ "red_flags": [],
+ "refer_to": [],
+ "ttl_days": 30,
+ "refreshed_at": "2026-12-29T13:11:22Z",
+ "sources_checked_at": "2026-12-29T13:11:22Z",
+ "refresh_notes": "First edition, by the belt writer. Each fact line was matched to text on its cited page on 2026-12-29. fresh_until equals refreshed_at plus ttl_days.",
+ "locale": "en-US",
+ "license": "CC-BY-4.0"
+}

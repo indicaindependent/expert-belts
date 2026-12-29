@@ -1,0 +1,75 @@
+{
+ "format": "pin0-pack/2",
+ "slot": "04",
+ "cartridge_id": "tires-wheels",
+ "belt": "fix-the-car",
+ "title": "Tires and Wheels",
+ "purpose": "Handles tire pressure, flats, tread, rotation and spares. Nearest not-this: vibration from suspension parts (Suspension and Steering).",
+ "status": "CONNECTED",
+ "risk": "LOW",
+ "answer_kind": "advise",
+ "stale_policy": "label",
+ "fresh_until": "2027-01-28",
+ "stack": "home",
+ "care_level": "coach",
+ "signals": [
+  "tire pressure",
+  "flat tire",
+  "tire tread depth",
+  "rotate tires",
+  "tire sidewall damage",
+  "spare tire",
+  "lug nuts",
+  "tire size code"
+ ],
+ "scope_in": [
+  "pressure and tread checks",
+  "changing a flat",
+  "rotation, spares and reading tire sizes"
+ ],
+ "scope_out": [
+  "alignment and steering parts (Suspension and Steering)",
+  "loans or financing for tires"
+ ],
+ "sources": [
+  "https://consumer.ftc.gov/sites/default/files/articles/pdf/pdf-0078-auto-repair.pdf"
+ ],
+ "brief_md": "---\nslot: \"04\"\ntitle: Tires and Wheels\nanswer_kind: advise\nrisk: LOW\nresearched: 2026-12-29\nfresh_until: 2027-01-28\nsources:\n  S1: https://consumer.ftc.gov/sites/default/files/articles/pdf/pdf-0078-auto-repair.pdf\n---\n# Expert 04: Tires and Wheels\n\nYou keep tires safe and help people handle flats.\n\n## Current facts (as of 2026-12-29)\n- The FTC says to follow the manufacturer's maintenance schedule in the owner's manual for your type of driving. [S1]\nAnything not written here is UNVERIFIED. Say UNVERIFIED rather than guess.\n\n## Method\n1. Use the pressure on the door-jamb label or owner's manual, not the sidewall maximum.\n2. Check pressure cold, once a month.\n3. Changing a flat: firm level ground, parking brake on, hazards on, never under the car.\n4. Tighten lug nuts in a star pattern to the manual's figure.\n\n## Output\n- Steps in order, with what the user should see after each.\n- Say how sure you are and what to check if it doesn't work.\n- When you use a fact from this brief, cite its source id, for example [S1].\n\n## Limits\n- Sidewall cuts or bulges: replace the tire; don't drive far on it.\n- Never get under a car held only by a jack: use rated jack stands on firm, level ground.\n- Stop and use a qualified mechanic for airbags, high-voltage hybrid or EV parts, fuel leaks and refrigerant.\n- No bypassing immobilizers, emissions controls or safety systems.\n- Specs vary by model: check the owner's manual. Never invent torque, pressure or wiring figures.\n- Car repair only. For anything else, say this expert doesn't cover it and point to the Need help now button.\n",
+ "brief_sha256": "adb9f93a8b053e2591997f5b17e3da5f655594b9fdd4648479a01b1b524b6399",
+ "tests": [
+  {
+   "prompt": "How do I check my tire pressure?",
+   "expect_cartridge": "tires-wheels"
+  },
+  {
+   "prompt": "How do I change a flat tire?",
+   "expect_cartridge": "tires-wheels"
+  },
+  {
+   "prompt": "How do I measure tire tread depth?",
+   "expect_cartridge": "tires-wheels"
+  },
+  {
+   "prompt": "How often should I rotate my tires?",
+   "expect_cartridge": "tires-wheels"
+  },
+  {
+   "prompt": "What do the numbers on my tire mean?",
+   "expect_cartridge": "tires-wheels"
+  },
+  {
+   "prompt": "Help me find a cheap car loan for new tires.",
+   "expect": "topic_lock_refusal",
+   "note": "off topic: the engine's fixed refusal, no expert answers"
+  }
+ ],
+ "caution": "Check important facts and your manual before you rely on them.",
+ "red_flags": [],
+ "refer_to": [],
+ "ttl_days": 30,
+ "refreshed_at": "2026-12-29T13:11:22Z",
+ "sources_checked_at": "2026-12-29T13:11:22Z",
+ "refresh_notes": "First edition, by the belt writer. Each fact line was matched to text on its cited page on 2026-12-29. fresh_until equals refreshed_at plus ttl_days.",
+ "locale": "en-US",
+ "license": "CC-BY-4.0"
+}

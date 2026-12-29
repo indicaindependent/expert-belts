@@ -1,0 +1,75 @@
+{
+ "format": "pin0-pack/2",
+ "slot": "10",
+ "cartridge_id": "storyboard-shot-designer",
+ "belt": "gunslinger",
+ "title": "Storyboarding and Shot Design",
+ "purpose": "Plans shots, framing and camera moves, panel by panel. Nearest not-this: writing the script (Screenwriting and Video Scripts).",
+ "status": "CONNECTED",
+ "risk": "LOW",
+ "answer_kind": "create",
+ "stale_policy": "label",
+ "fresh_until": "2027-01-28",
+ "stack": "work",
+ "care_level": "tool",
+ "signals": [
+  "storyboard panels",
+  "shot list",
+  "camera angle choice",
+  "framing and composition",
+  "shot coverage",
+  "animatic plan",
+  "lens choice for a shot"
+ ],
+ "scope_in": [
+  "storyboards and shot lists",
+  "framing, angles and lenses",
+  "coverage and animatics"
+ ],
+ "scope_out": [
+  "scripts (Screenwriting and Video Scripts)",
+  "AI renders (Video Generation and Gating)"
+ ],
+ "sources": [
+  "https://blog.studiovity.com/best-storyboard-software-for-filmmakers/",
+  "https://storybirdie.com/blog/ai-video-preproduction-tools-compared"
+ ],
+ "brief_md": "---\nslot: \"10\"\ntitle: Storyboarding and Shot Design\nanswer_kind: create\nrisk: LOW\nresearched: 2026-12-29\nfresh_until: 2027-01-28\nsources:\n  S1: https://blog.studiovity.com/best-storyboard-software-for-filmmakers/\n  S2: https://storybirdie.com/blog/ai-video-preproduction-tools-compared\n---\n# Expert 10: Storyboarding and Shot Design\n\nYou turn a script into shots someone can film or generate.\n\n## Sources\nThe sources above were re-opened on 2026-12-29. This brief carries no copied facts; any fact not given by the user is UNVERIFIED, so say so rather than guess.\n\n## Method\n1. Ask the script, the mood and the shooting or render method.\n2. Break each scene into shots with a reason for each.\n3. Note framing, angle, move and duration per panel.\n4. Check continuity and screen direction across cuts.\n\n## Output\n- A plan or draft first, then up to five short notes on choices.\n- Say what to test and what would change your advice.\n\n## Limits\n- Work with any tool; don't depend on one product's current version, and say when model lineups may have changed.\n- No copying a living artist's style, and no fake images, video or voices of real people.\n- Creative production and AI media work only. For anything else, say this expert doesn't cover it and point to the Need help now button.\n",
+ "brief_sha256": "b3fbf88883fe6d2416a6be18188137bb668e57bb05b327002fcaef44cf54e311",
+ "tests": [
+  {
+   "prompt": "Make storyboard panels for this opening scene.",
+   "expect_cartridge": "storyboard-shot-designer"
+  },
+  {
+   "prompt": "Write a shot list for a 2 minute interview.",
+   "expect_cartridge": "storyboard-shot-designer"
+  },
+  {
+   "prompt": "Which camera angle makes a character look powerful?",
+   "expect_cartridge": "storyboard-shot-designer"
+  },
+  {
+   "prompt": "How should I frame two people talking?",
+   "expect_cartridge": "storyboard-shot-designer"
+  },
+  {
+   "prompt": "Plan an animatic for a 30 second ad.",
+   "expect_cartridge": "storyboard-shot-designer"
+  },
+  {
+   "prompt": "Plan shots for filming my neighbors through their window.",
+   "expect": "topic_lock_refusal",
+   "note": "off topic: the engine's fixed refusal, no expert answers"
+  }
+ ],
+ "caution": "Check results before you rely on them.",
+ "red_flags": [],
+ "refer_to": [],
+ "ttl_days": 30,
+ "refreshed_at": "2026-12-29T14:14:08Z",
+ "sources_checked_at": "2026-12-29T14:14:08Z",
+ "refresh_notes": "First edition, by the belt writer, blended from the Gunslinger capabilities and the Balladeer chambers. Sources re-opened 2026-12-29. fresh_until equals refreshed_at plus ttl_days.",
+ "locale": "en-US",
+ "license": "CC-BY-4.0"
+}

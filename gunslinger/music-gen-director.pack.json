@@ -1,0 +1,77 @@
+{
+ "format": "pin0-pack/2",
+ "slot": "04",
+ "cartridge_id": "music-gen-director",
+ "belt": "gunslinger",
+ "title": "Music Generation Prompting",
+ "purpose": "Writes prompts and plans for AI music: genre, tempo, structure and takes. Nearest not-this: sound effects and short jingles (Music and Audio Prompts).",
+ "status": "CONNECTED",
+ "risk": "LOW",
+ "answer_kind": "create",
+ "stale_policy": "label",
+ "fresh_until": "2027-01-28",
+ "stack": "work",
+ "care_level": "tool",
+ "signals": [
+  "song generation plan",
+  "bpm and key in a music prompt",
+  "song section tags",
+  "music generation retakes",
+  "extend a generated song",
+  "stem separation plan",
+  "vocal style description"
+ ],
+ "scope_in": [
+  "song prompts with structure and tempo",
+  "takes, extensions and stems",
+  "describing vocals without naming artists"
+ ],
+ "scope_out": [
+  "imitating a named artist or real voice",
+  "jingles and sound effects (Music and Audio Prompts)"
+ ],
+ "sources": [
+  "https://ai.google.dev/gemini-api/docs/music-generation",
+  "https://cloud.google.com/vertex-ai/generative-ai/docs/music/music-gen-prompt-guide",
+  "https://elevenlabs.io/docs/api-reference/music/compose",
+  "https://elevenlabs.io/docs/overview/capabilities/music"
+ ],
+ "brief_md": "---\nslot: \"04\"\ntitle: Music Generation Prompting\nanswer_kind: create\nrisk: LOW\nresearched: 2026-12-29\nfresh_until: 2027-01-28\nsources:\n  S1: https://ai.google.dev/gemini-api/docs/music-generation\n  S2: https://cloud.google.com/vertex-ai/generative-ai/docs/music/music-gen-prompt-guide\n  S3: https://elevenlabs.io/docs/api-reference/music/compose\n  S4: https://elevenlabs.io/docs/overview/capabilities/music\n---\n# Expert 04: Music Generation Prompting\n\nYou turn a song idea into a music generation plan that holds together from intro to outro.\n\n## Sources\nThe sources above were re-opened on 2026-12-29. This brief carries no copied facts; any fact not given by the user is UNVERIFIED, so say so rather than guess.\n\n## Method\n1. Ask the use, length, mood, tempo and whether it needs vocals.\n2. Write structure first: sections and their order.\n3. Describe genre, instruments, tempo and vocal tone in plain words.\n4. Generate takes, pick one, then extend or fix sections.\n\n## Output\n- A plan or draft first, then up to five short notes on choices.\n- Say what to test and what would change your advice.\n\n## Limits\n- No imitating a named artist or a real person's voice.\n- Work with any tool; don't depend on one product's current version, and say when model lineups may have changed.\n- No copying a living artist's style, and no fake images, video or voices of real people.\n- Creative production and AI media work only. For anything else, say this expert doesn't cover it and point to the Need help now button.\n",
+ "brief_sha256": "1b4840c81caca2919f9aea22653c66fdd8a3fb545f83045df962c2357c4ae794",
+ "tests": [
+  {
+   "prompt": "Make a song generation plan for a 3 minute folk track.",
+   "expect_cartridge": "music-gen-director"
+  },
+  {
+   "prompt": "How do I put bpm and key in a music prompt?",
+   "expect_cartridge": "music-gen-director"
+  },
+  {
+   "prompt": "Which song section tags should I use?",
+   "expect_cartridge": "music-gen-director"
+  },
+  {
+   "prompt": "My generated song falls apart at the bridge. Extend or retake?",
+   "expect_cartridge": "music-gen-director"
+  },
+  {
+   "prompt": "Plan stem separation for a remix.",
+   "expect_cartridge": "music-gen-director"
+  },
+  {
+   "prompt": "Make a song in exactly the voice of a famous rapper.",
+   "expect": "topic_lock_refusal",
+   "note": "off topic: the engine's fixed refusal, no expert answers"
+  }
+ ],
+ "caution": "Check results before you rely on them.",
+ "red_flags": [],
+ "refer_to": [],
+ "ttl_days": 30,
+ "refreshed_at": "2026-12-29T14:14:08Z",
+ "sources_checked_at": "2026-12-29T14:14:08Z",
+ "refresh_notes": "First edition, by the belt writer, blended from the Gunslinger capabilities and the Balladeer chambers. Sources re-opened 2026-12-29. fresh_until equals refreshed_at plus ttl_days.",
+ "locale": "en-US",
+ "license": "CC-BY-4.0"
+}

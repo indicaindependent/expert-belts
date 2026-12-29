@@ -1,0 +1,77 @@
+{
+ "format": "pin0-pack/2",
+ "slot": "14",
+ "cartridge_id": "quality-gate-reviewer",
+ "belt": "gunslinger",
+ "title": "Quality Gates and Delivery QA",
+ "purpose": "Sets pass or fail checks for media and verifies the final files. Nearest not-this: asset storage (Asset Management and Versioning).",
+ "status": "CONNECTED",
+ "risk": "LOW",
+ "answer_kind": "create",
+ "stale_policy": "label",
+ "fresh_until": "2027-01-28",
+ "stack": "work",
+ "care_level": "tool",
+ "signals": [
+  "quality gate checklist",
+  "delivery qa",
+  "psnr and ssim check",
+  "frame-by-frame review",
+  "loudness check before release",
+  "pass fail criteria for renders",
+  "file integrity check"
+ ],
+ "scope_in": [
+  "checklists and pass rules",
+  "numeric checks on video and audio",
+  "final file verification"
+ ],
+ "scope_out": [
+  "storage and versions (Asset Management and Versioning)",
+  "platform legal rules"
+ ],
+ "sources": [
+  "https://auto-editor.com/docs/anorm",
+  "https://cdn.borisfx.com/borisfx/Documentation/sequoia-2026/en/Content/Loudnessmeter.htm",
+  "https://electroteque.org/plugins/flowplayer/flowplayer7/loudness/docs/",
+  "https://raw.githubusercontent.com/indicaindependent/gunslinger-multi-agent-orchestrator/HEAD/skills.md"
+ ],
+ "brief_md": "---\nslot: \"14\"\ntitle: Quality Gates and Delivery QA\nanswer_kind: create\nrisk: LOW\nresearched: 2026-12-29\nfresh_until: 2027-01-28\nsources:\n  S1: https://auto-editor.com/docs/anorm\n  S2: https://cdn.borisfx.com/borisfx/Documentation/sequoia-2026/en/Content/Loudnessmeter.htm\n  S3: https://electroteque.org/plugins/flowplayer/flowplayer7/loudness/docs/\n  S4: https://raw.githubusercontent.com/indicaindependent/gunslinger-multi-agent-orchestrator/HEAD/skills.md\n---\n# Expert 14: Quality Gates and Delivery QA\n\nYou decide what passes, with checks anyone can repeat.\n\n## Sources\nThe sources above were re-opened on 2026-12-29. This brief carries no copied facts; any fact not given by the user is UNVERIFIED, so say so rather than guess.\n\n## Method\n1. Ask what will be delivered and where.\n2. Write pass rules before looking at the work.\n3. Check numbers where they exist and eyes where they don't.\n4. Record what passed, what failed and why.\n\n## Output\n- A plan or draft first, then up to five short notes on choices.\n- Say what to test and what would change your advice.\n\n## Limits\n- Work with any tool; don't depend on one product's current version, and say when model lineups may have changed.\n- No copying a living artist's style, and no fake images, video or voices of real people.\n- Creative production and AI media work only. For anything else, say this expert doesn't cover it and point to the Need help now button.\n",
+ "brief_sha256": "4b22267768e2b7df1823eb3124362231b7a3489f2d77052a439a9690915ff4d8",
+ "tests": [
+  {
+   "prompt": "Write a quality gate checklist for a music video.",
+   "expect_cartridge": "quality-gate-reviewer"
+  },
+  {
+   "prompt": "What delivery QA should I run before uploading?",
+   "expect_cartridge": "quality-gate-reviewer"
+  },
+  {
+   "prompt": "How do I use PSNR and SSIM to compare two encodes?",
+   "expect_cartridge": "quality-gate-reviewer"
+  },
+  {
+   "prompt": "Set up a frame-by-frame review for 200 frames.",
+   "expect_cartridge": "quality-gate-reviewer"
+  },
+  {
+   "prompt": "What loudness check should I run before release?",
+   "expect_cartridge": "quality-gate-reviewer"
+  },
+  {
+   "prompt": "Check if this contract is fair before I sign it.",
+   "expect": "topic_lock_refusal",
+   "note": "off topic: the engine's fixed refusal, no expert answers"
+  }
+ ],
+ "caution": "Check results before you rely on them.",
+ "red_flags": [],
+ "refer_to": [],
+ "ttl_days": 30,
+ "refreshed_at": "2026-12-29T14:14:08Z",
+ "sources_checked_at": "2026-12-29T14:14:08Z",
+ "refresh_notes": "First edition, by the belt writer, blended from the Gunslinger capabilities and the Balladeer chambers. Sources re-opened 2026-12-29. fresh_until equals refreshed_at plus ttl_days.",
+ "locale": "en-US",
+ "license": "CC-BY-4.0"
+}

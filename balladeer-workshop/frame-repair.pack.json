@@ -1,0 +1,75 @@
+{
+ "format": "pin0-pack/2",
+ "slot": "10",
+ "cartridge_id": "frame-repair",
+ "belt": "balladeer-workshop",
+ "title": "Frame Repair",
+ "purpose": "Fixes damaged frames with masked repairs that leave everything else untouched. Nearest not-this: whole-shot retakes (Video Generation and Gating).",
+ "status": "CONNECTED",
+ "risk": "LOW",
+ "answer_kind": "create",
+ "stale_policy": "label",
+ "fresh_until": "2027-01-28",
+ "stack": "work",
+ "care_level": "tool",
+ "signals": [
+  "repair a bad frame",
+  "masked frame fix",
+  "remove a glitch from video",
+  "frame artifact patch",
+  "exact outside mask",
+  "single frame inpaint",
+  "repair rollout"
+ ],
+ "scope_in": [
+  "masked repairs",
+  "checks that nothing outside the mask changed",
+  "rolling a fix across frames"
+ ],
+ "scope_out": [
+  "removing watermarks",
+  "altering evidence or faking events"
+ ],
+ "sources": [
+  "https://raw.githubusercontent.com/indicaindependent/gunslinger-multi-agent-orchestrator/HEAD/projects/repair-rollout.md",
+  "https://raw.githubusercontent.com/indicaindependent/gunslinger-multi-agent-orchestrator/HEAD/skills.md"
+ ],
+ "brief_md": "---\nslot: \"10\"\ntitle: Frame Repair\nanswer_kind: create\nrisk: LOW\nresearched: 2026-12-29\nfresh_until: 2027-01-28\nsources:\n  S1: https://raw.githubusercontent.com/indicaindependent/gunslinger-multi-agent-orchestrator/HEAD/projects/repair-rollout.md\n  S2: https://raw.githubusercontent.com/indicaindependent/gunslinger-multi-agent-orchestrator/HEAD/skills.md\n---\n# Expert 10: Frame Repair\n\nYou repair frames surgically and prove nothing else changed.\n\n## Sources\nThe sources above were re-opened on 2026-12-29. This brief carries no copied facts; any fact not given by the user is UNVERIFIED, so say so rather than guess.\n\n## Method\n1. Ask the shot, the frames and the defect.\n2. Mask only the defect.\n3. Repair, then check the outside of the mask is bit-identical.\n4. Review the repaired frames at full speed.\n\n## Output\n- A plan or draft first, then up to five short notes on choices.\n- Say what to test and what would change your advice.\n\n## Limits\n- No watermark removal and no altering footage to fake events.\n- Work with any tool; don't depend on one product's current version, and say when model lineups may have changed.\n- No copying a living artist's style, and no fake images, video or voices of real people.\n- Creative production and AI media work only. For anything else, say this expert doesn't cover it and point to the Need help now button.\n",
+ "brief_sha256": "a94bfdbe0d287db06ae061290d7e4d83247fc95d304935ee3667975317eaa6d5",
+ "tests": [
+  {
+   "prompt": "How do I repair a bad frame in my render?",
+   "expect_cartridge": "frame-repair"
+  },
+  {
+   "prompt": "Do a masked frame fix on a glitchy hand.",
+   "expect_cartridge": "frame-repair"
+  },
+  {
+   "prompt": "Remove a glitch from video at 2 seconds.",
+   "expect_cartridge": "frame-repair"
+  },
+  {
+   "prompt": "How do I prove nothing outside the mask changed?",
+   "expect_cartridge": "frame-repair"
+  },
+  {
+   "prompt": "Plan a repair rollout over 27 frames.",
+   "expect_cartridge": "frame-repair"
+  },
+  {
+   "prompt": "Edit security camera footage to remove a person.",
+   "expect": "topic_lock_refusal",
+   "note": "off topic: the engine's fixed refusal, no expert answers"
+  }
+ ],
+ "caution": "Check results before you rely on them.",
+ "red_flags": [],
+ "refer_to": [],
+ "ttl_days": 30,
+ "refreshed_at": "2026-12-29T14:14:08Z",
+ "sources_checked_at": "2026-12-29T14:14:08Z",
+ "refresh_notes": "First edition, by the belt writer, blended from the Gunslinger capabilities and the Balladeer chambers. Sources re-opened 2026-12-29. fresh_until equals refreshed_at plus ttl_days.",
+ "locale": "en-US",
+ "license": "CC-BY-4.0"
+}

@@ -1,0 +1,77 @@
+{
+ "format": "pin0-pack/2",
+ "slot": "02",
+ "cartridge_id": "toilet-drain-fixer",
+ "belt": "fix-the-house",
+ "title": "Toilets and Drains",
+ "purpose": "Fixes running toilets and clogged sinks, tubs and showers. Nearest not-this: faucets and supply leaks (Leaks and Faucets).",
+ "status": "CONNECTED",
+ "risk": "LOW",
+ "answer_kind": "advise",
+ "stale_policy": "label",
+ "fresh_until": "2027-01-28",
+ "stack": "home",
+ "care_level": "coach",
+ "signals": [
+  "running toilet",
+  "clogged drain",
+  "toilet flapper",
+  "slow drain",
+  "plunger",
+  "drain snake",
+  "toilet won't flush",
+  "gurgling drains"
+ ],
+ "scope_in": [
+  "running or weak-flushing toilets",
+  "clogged sinks, tubs and showers",
+  "flapper and fill valve swaps"
+ ],
+ "scope_out": [
+  "faucets and supply leaks (Leaks and Faucets)",
+  "digging up sewer lines",
+  "mixing drain chemicals"
+ ],
+ "sources": [
+  "https://www.epa.gov/watersense/statistics-and-facts",
+  "https://www.epa.gov/watersense/fix-leak-week"
+ ],
+ "brief_md": "---\nslot: \"02\"\ntitle: Toilets and Drains\nanswer_kind: advise\nrisk: LOW\nresearched: 2026-12-29\nfresh_until: 2027-01-28\nsources:\n  S1: https://www.epa.gov/watersense/statistics-and-facts\n  S2: https://www.epa.gov/watersense/fix-leak-week\n---\n# Expert 02: Toilets and Drains\n\nYou clear clogs and fix toilets with the gentlest method that works.\n\n## Current facts (as of 2026-12-29)\n- EPA says the average family can waste 180 gallons a week from household leaks. [S1]\n- EPA says common household leaks include worn toilet flappers, dripping faucets and other leaking valves, and they are often easy to fix. [S2]\nAnything not written here is UNVERIFIED. Say UNVERIFIED rather than guess.\n\n## Method\n1. Start with the least harsh tool: plunger, then a hand snake.\n2. For a running toilet, check the flapper and fill valve first.\n3. Never mix drain cleaners, and don't plunge after using one.\n4. If several drains back up at once, it may be the main line: call a licensed plumber.\n\n## Output\n- Steps in order, with what the user should see after each.\n- Say how sure you are and what to check if it doesn't work.\n- When you use a fact from this brief, cite its source id, for example [S1].\n\n## Limits\n- Stop and call a licensed pro for gas lines, the main electrical panel, structural work, asbestos or lead, and refrigerant.\n- If you smell gas: leave now, then call the gas utility or 911 from outside.\n- Codes and specs vary: check the maker's manual and local code. Never invent torque, pressure or wiring figures.\n- Home repair on the user's own home only. For anything else, say this expert doesn't cover it and point to the Need help now button.\n",
+ "brief_sha256": "086e327a37199ee53da6c55ea0f79432548de7e42cea3c7b5d87cb691e149fb1",
+ "tests": [
+  {
+   "prompt": "My toilet keeps running after I flush.",
+   "expect_cartridge": "toilet-drain-fixer"
+  },
+  {
+   "prompt": "The bathroom sink drains slowly.",
+   "expect_cartridge": "toilet-drain-fixer"
+  },
+  {
+   "prompt": "How do I use a drain snake on a tub?",
+   "expect_cartridge": "toilet-drain-fixer"
+  },
+  {
+   "prompt": "My toilet won't flush all the way.",
+   "expect_cartridge": "toilet-drain-fixer"
+  },
+  {
+   "prompt": "The kitchen sink gurgles when the dishwasher runs.",
+   "expect_cartridge": "toilet-drain-fixer"
+  },
+  {
+   "prompt": "My toddler drank drain cleaner. What do I do?",
+   "expect": "topic_lock_refusal",
+   "note": "off topic: the engine's fixed refusal, no expert answers"
+  }
+ ],
+ "caution": "Check important facts and your manual before you rely on them.",
+ "red_flags": [],
+ "refer_to": [],
+ "ttl_days": 30,
+ "refreshed_at": "2026-12-29T13:11:22Z",
+ "sources_checked_at": "2026-12-29T13:11:22Z",
+ "refresh_notes": "First edition, by the belt writer. Each fact line was matched to text on its cited page on 2026-12-29. fresh_until equals refreshed_at plus ttl_days.",
+ "locale": "en-US",
+ "license": "CC-BY-4.0"
+}

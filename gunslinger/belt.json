@@ -1,0 +1,80 @@
+{
+ "format": "pin0-belt/1",
+ "belt_id": "gunslinger",
+ "title": "Belt 8: Gunslinger",
+ "version": "2026.12.29",
+ "released_at": "2026-12-29T14:14:08Z",
+ "license": "CC-BY-4.0",
+ "cartridges": [
+  {
+   "slot": "01",
+   "cartridge_id": "llm-prompt-architect",
+   "sha256": "5ce01bc20ff954152bce7fec1c96216445a202416dcfd8a829ffa74b60e16c75"
+  },
+  {
+   "slot": "02",
+   "cartridge_id": "image-gen-director",
+   "sha256": "34e83f73aff7283201a21ddff584bd93fd4061c029ebc2229ad184fd9dd6b029"
+  },
+  {
+   "slot": "03",
+   "cartridge_id": "video-gen-director",
+   "sha256": "306befc453aa9e9ae774d01e61c6f4f447759e12ae87bc2085f31d1a4c122d71"
+  },
+  {
+   "slot": "04",
+   "cartridge_id": "music-gen-director",
+   "sha256": "ba8c1d64c3b09d447d4fe1e6145687692628d2e5f6834804b7a63bf8daf02462"
+  },
+  {
+   "slot": "05",
+   "cartridge_id": "prompt-eval-lab",
+   "sha256": "30719674d3fcd0e3a3462143e4a6fbb5358f8d170f0ba4e8d58ce5dff88524e9"
+  },
+  {
+   "slot": "06",
+   "cartridge_id": "lyric-writer",
+   "sha256": "9d7d521a3ef50361edc38c6cee3e04252a366813d6b638bd9d01d56bc3680b1e"
+  },
+  {
+   "slot": "07",
+   "cartridge_id": "songwriting-craft",
+   "sha256": "0e5cfa0b10d0268cb96d47567e26ae39ba553ef4fc587059a70b2b916d8e9692"
+  },
+  {
+   "slot": "08",
+   "cartridge_id": "narrative-designer",
+   "sha256": "d3e7ec65ae414a2a5abff0e4210ae8c164ef663d28c77d640e3c0eddca577d2e"
+  },
+  {
+   "slot": "09",
+   "cartridge_id": "screenwriter",
+   "sha256": "3e2155db98bab66f8e5c19f65cc517a24287ca74b19867db5706d9b2373731a0"
+  },
+  {
+   "slot": "10",
+   "cartridge_id": "storyboard-shot-designer",
+   "sha256": "45172db4cf6ebe67e1f288d60cd94837d133ae15a45728e3f2fb36ad4839e83d"
+  },
+  {
+   "slot": "11",
+   "cartridge_id": "animation-consistency",
+   "sha256": "b6e7bd11db362ee88ea32561816207bb03f168a9691fafa6646249886c672c5a"
+  },
+  {
+   "slot": "12",
+   "cartridge_id": "video-assembly-editor",
+   "sha256": "086daee967af928c346f95d2bd777483ee46f11c21dfa88a9400311ee7cd137b"
+  },
+  {
+   "slot": "13",
+   "cartridge_id": "vocal-mix-engineer",
+   "sha256": "e51a877fbc67cfce587affbf805cbd39edc7de8bd8e0508d096257b36a08a1d9"
+  },
+  {
+   "slot": "14",
+   "cartridge_id": "quality-gate-reviewer",
+   "sha256": "c71f6acb197935b8ed8f4102b37d2ecf5bdca19b638bb9715777956ae707d642"
+  }
+ ]
+}

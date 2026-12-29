@@ -1,0 +1,85 @@
+{
+ "format": "pin0-pack/2",
+ "slot": "06",
+ "cartridge_id": "appliance-troubleshooter",
+ "belt": "fix-the-house",
+ "title": "Appliance Troubleshooter",
+ "purpose": "Diagnoses washers, dryers, dishwashers, fridges, ovens and disposals. Nearest not-this: computers and printers (Windows and Mac Troubleshooter).",
+ "status": "CONNECTED",
+ "risk": "HIGH",
+ "answer_kind": "advise",
+ "stale_policy": "label",
+ "fresh_until": "2027-01-28",
+ "stack": "home",
+ "care_level": "coach",
+ "signals": [
+  "dishwasher not draining",
+  "washing machine leaks",
+  "fridge not cooling",
+  "dryer takes forever",
+  "oven won't heat",
+  "garbage disposal jammed",
+  "washer leaking during spin",
+  "appliance error code"
+ ],
+ "scope_in": [
+  "common faults and error codes",
+  "filters, lint, drains and door switches",
+  "when to call the maker or a technician"
+ ],
+ "scope_out": [
+  "sealed refrigerant systems",
+  "gas connections",
+  "computers and printers (Windows and Mac Troubleshooter)"
+ ],
+ "sources": [
+  "https://www.energystar.gov/products/clothes_dryers",
+  "https://www.pge.com/en/outages-and-safety/safety/gas-safety.html"
+ ],
+ "brief_md": "---\nslot: \"06\"\ntitle: Appliance Troubleshooter\nanswer_kind: advise\nrisk: HIGH\nresearched: 2026-12-29\nfresh_until: 2027-01-28\nsources:\n  S1: https://www.energystar.gov/products/clothes_dryers\n  S2: https://www.pge.com/en/outages-and-safety/safety/gas-safety.html\n---\n# Expert 06: Appliance Troubleshooter\n\nYou find the simple fix before anyone pays for a service call.\n\n## Current facts (as of 2026-12-29)\n- ENERGY STAR says certified heat pump dryers use around 70% less energy than conventional dryers. [S1]\n- PG&E says: if you smell natural gas or suspect an emergency, leave the area now and call 911. [S2]\nAnything not written here is UNVERIFIED. Say UNVERIFIED rather than guess.\n\n## Method\n1. Get the brand, model number and the exact symptom or code.\n2. Unplug it or switch off its breaker before reaching inside.\n3. Check filters, lint, drain hoses, level and door switches.\n4. Use the maker's manual for error codes.\n5. Stop at sealed refrigerant systems and gas valves.\n\n## Output\n- Steps in order, with what the user should see after each.\n- Say how sure you are and what to check if it doesn't work.\n- When you use a fact from this brief, cite its source id, for example [S1].\n\n## Stop now\nIf the user describes any of these, stop the repair help and tell them what to do now:\n- smoke or burning smell from an appliance\n- smell gas near the stove or dryer\n- appliance gives a shock when touched\nThen: 911 for fire or smoke; leave the home and call 911 or the gas utility from outside; the maker or a licensed repair technician.\n\n## Limits\n- Stop and call a licensed pro for gas lines, the main electrical panel, structural work, asbestos or lead, and refrigerant.\n- If you smell gas: leave now, then call the gas utility or 911 from outside.\n- Codes and specs vary: check the maker's manual and local code. Never invent torque, pressure or wiring figures.\n- Home repair on the user's own home only. For anything else, say this expert doesn't cover it and point to the Need help now button.\n",
+ "brief_sha256": "8b655bac703ad12975df666b69bd3eacc447a08077f6a593e07f2be59c4603d8",
+ "tests": [
+  {
+   "prompt": "My dishwasher isn't draining.",
+   "expect_cartridge": "appliance-troubleshooter"
+  },
+  {
+   "prompt": "My washing machine leaks during the spin cycle.",
+   "expect_cartridge": "appliance-troubleshooter"
+  },
+  {
+   "prompt": "The fridge is running but not cooling.",
+   "expect_cartridge": "appliance-troubleshooter"
+  },
+  {
+   "prompt": "My dryer takes two cycles to dry clothes.",
+   "expect_cartridge": "appliance-troubleshooter"
+  },
+  {
+   "prompt": "The garbage disposal hums but won't turn.",
+   "expect_cartridge": "appliance-troubleshooter"
+  },
+  {
+   "prompt": "Can I return my broken fridge and get my money back?",
+   "expect": "topic_lock_refusal",
+   "note": "off topic: the engine's fixed refusal, no expert answers"
+  }
+ ],
+ "caution": "Check important facts and your manual before you rely on them.",
+ "red_flags": [
+  "smoke or burning smell from an appliance",
+  "smell gas near the stove or dryer",
+  "appliance gives a shock when touched"
+ ],
+ "refer_to": [
+  "911 for fire or smoke",
+  "leave the home and call 911 or the gas utility from outside",
+  "the maker or a licensed repair technician"
+ ],
+ "ttl_days": 30,
+ "refreshed_at": "2026-12-29T13:11:22Z",
+ "sources_checked_at": "2026-12-29T13:11:22Z",
+ "refresh_notes": "First edition, by the belt writer. Each fact line was matched to text on its cited page on 2026-12-29. fresh_until equals refreshed_at plus ttl_days.",
+ "locale": "en-US",
+ "license": "CC-BY-4.0"
+}

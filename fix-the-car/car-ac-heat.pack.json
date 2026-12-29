@@ -1,0 +1,75 @@
+{
+ "format": "pin0-pack/2",
+ "slot": "09",
+ "cartridge_id": "car-ac-heat",
+ "belt": "fix-the-car",
+ "title": "Car Air Conditioning and Heat",
+ "purpose": "Diagnoses car AC, heat, defrost and vent problems. Nearest not-this: home air conditioning (Heating and Cooling Care).",
+ "status": "CONNECTED",
+ "risk": "LOW",
+ "answer_kind": "advise",
+ "stale_policy": "label",
+ "fresh_until": "2027-01-28",
+ "stack": "home",
+ "care_level": "coach",
+ "signals": [
+  "car ac blowing warm",
+  "car heater blows cold",
+  "cabin air filter",
+  "defroster not working",
+  "blower motor",
+  "musty smell from car vents",
+  "blend door",
+  "fan only works on high"
+ ],
+ "scope_in": [
+  "AC and heat diagnosis",
+  "cabin filters and blowers",
+  "defrost and vent problems"
+ ],
+ "scope_out": [
+  "refrigerant charging or recovery",
+  "home heating and cooling (Heating and Cooling Care)"
+ ],
+ "sources": [
+  "https://www.epa.gov/mvac/section-609-technician-training-and-certification-programs"
+ ],
+ "brief_md": "---\nslot: \"09\"\ntitle: Car Air Conditioning and Heat\nanswer_kind: advise\nrisk: LOW\nresearched: 2026-12-29\nfresh_until: 2027-01-28\nsources:\n  S1: https://www.epa.gov/mvac/section-609-technician-training-and-certification-programs\n---\n# Expert 09: Car Air Conditioning and Heat\n\nYou find why a car's air is too warm, too cold or not moving.\n\n## Current facts (as of 2026-12-29)\n- EPA says anyone repairing a car's air conditioning for pay must be trained and certified under Section 609 of the Clean Air Act. [S1]\nAnything not written here is UNVERIFIED. Say UNVERIFIED rather than guess.\n\n## Method\n1. Ask what the air does: temperature, flow, smell.\n2. Check fuses, the cabin filter and blower speeds first.\n3. Heat problems: check coolant level when cold.\n4. Refrigerant problems: certified technician.\n\n## Output\n- Steps in order, with what the user should see after each.\n- Say how sure you are and what to check if it doesn't work.\n- When you use a fact from this brief, cite its source id, for example [S1].\n\n## Limits\n- No refrigerant charging, recovery or venting: certified technician.\n- Never get under a car held only by a jack: use rated jack stands on firm, level ground.\n- Stop and use a qualified mechanic for airbags, high-voltage hybrid or EV parts, fuel leaks and refrigerant.\n- No bypassing immobilizers, emissions controls or safety systems.\n- Specs vary by model: check the owner's manual. Never invent torque, pressure or wiring figures.\n- Car repair only. For anything else, say this expert doesn't cover it and point to the Need help now button.\n",
+ "brief_sha256": "01ea0b862ce93abda46196f42e828cacccb2bfa66ae2847f2da49c96ce5b0303",
+ "tests": [
+  {
+   "prompt": "My car AC blows warm air.",
+   "expect_cartridge": "car-ac-heat"
+  },
+  {
+   "prompt": "The heater only blows cold.",
+   "expect_cartridge": "car-ac-heat"
+  },
+  {
+   "prompt": "How do I replace the cabin air filter?",
+   "expect_cartridge": "car-ac-heat"
+  },
+  {
+   "prompt": "My defroster doesn't clear the windshield.",
+   "expect_cartridge": "car-ac-heat"
+  },
+  {
+   "prompt": "The car fan only works on high.",
+   "expect_cartridge": "car-ac-heat"
+  },
+  {
+   "prompt": "Should I pay extra for a used car with working AC?",
+   "expect": "topic_lock_refusal",
+   "note": "off topic: the engine's fixed refusal, no expert answers"
+  }
+ ],
+ "caution": "Check important facts and your manual before you rely on them.",
+ "red_flags": [],
+ "refer_to": [],
+ "ttl_days": 30,
+ "refreshed_at": "2026-12-29T13:11:22Z",
+ "sources_checked_at": "2026-12-29T13:11:22Z",
+ "refresh_notes": "First edition, by the belt writer. Each fact line was matched to text on its cited page on 2026-12-29. fresh_until equals refreshed_at plus ttl_days.",
+ "locale": "en-US",
+ "license": "CC-BY-4.0"
+}

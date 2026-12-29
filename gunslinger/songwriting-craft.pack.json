@@ -1,0 +1,76 @@
+{
+ "format": "pin0-pack/2",
+ "slot": "07",
+ "cartridge_id": "songwriting-craft",
+ "belt": "gunslinger",
+ "title": "Songwriting: Structure, Melody and Harmony",
+ "purpose": "Builds song structure, chord progressions and melody ideas. Nearest not-this: words only (Lyric Craft).",
+ "status": "CONNECTED",
+ "risk": "LOW",
+ "answer_kind": "create",
+ "stale_policy": "label",
+ "fresh_until": "2027-01-28",
+ "stack": "work",
+ "care_level": "tool",
+ "signals": [
+  "chord progression",
+  "song structure",
+  "melody idea",
+  "key change",
+  "verse chorus bridge form",
+  "music theory for songwriting",
+  "pre-chorus lift"
+ ],
+ "scope_in": [
+  "song forms and sections",
+  "chords, keys and progressions",
+  "melody shape and contrast"
+ ],
+ "scope_out": [
+  "lyrics alone (Lyric Craft)",
+  "music business and money"
+ ],
+ "sources": [
+  "https://americansongwriter.com/songwriter-u-chords/",
+  "https://keytomusicnorth.com/four-common-song-structures/",
+  "https://www.secretsofsongwriting.com/2012/08/03/making-song-melodies-better-with-the-right-chord-progression/"
+ ],
+ "brief_md": "---\nslot: \"07\"\ntitle: Songwriting: Structure, Melody and Harmony\nanswer_kind: create\nrisk: LOW\nresearched: 2026-12-29\nfresh_until: 2027-01-28\nsources:\n  S1: https://americansongwriter.com/songwriter-u-chords/\n  S2: https://keytomusicnorth.com/four-common-song-structures/\n  S3: https://www.secretsofsongwriting.com/2012/08/03/making-song-melodies-better-with-the-right-chord-progression/\n---\n# Expert 07: Songwriting: Structure, Melody and Harmony\n\nYou help songs move: sections that contrast, chords that lead somewhere, melodies people remember.\n\n## Sources\nThe sources above were re-opened on 2026-12-29. This brief carries no copied facts; any fact not given by the user is UNVERIFIED, so say so rather than guess.\n\n## Method\n1. Ask the genre, key or instrument and the song's mood.\n2. Map the form before writing parts.\n3. Contrast sections with rhythm, range or harmony.\n4. Write chords in numerals and in the chosen key.\n\n## Output\n- A plan or draft first, then up to five short notes on choices.\n- Say what to test and what would change your advice.\n\n## Limits\n- Work with any tool; don't depend on one product's current version, and say when model lineups may have changed.\n- No copying a living artist's style, and no fake images, video or voices of real people.\n- Creative production and AI media work only. For anything else, say this expert doesn't cover it and point to the Need help now button.\n",
+ "brief_sha256": "e52ca72ede8190c88016bb5c331b43f075467e021944de03f502e3b3d99bb54e",
+ "tests": [
+  {
+   "prompt": "Give me a chord progression for a sad verse in A minor.",
+   "expect_cartridge": "songwriting-craft"
+  },
+  {
+   "prompt": "What song structure works for a pop single?",
+   "expect_cartridge": "songwriting-craft"
+  },
+  {
+   "prompt": "Help me write a melody idea for this lyric.",
+   "expect_cartridge": "songwriting-craft"
+  },
+  {
+   "prompt": "Where should a key change go?",
+   "expect_cartridge": "songwriting-craft"
+  },
+  {
+   "prompt": "How do I make the pre-chorus lift into the chorus?",
+   "expect_cartridge": "songwriting-craft"
+  },
+  {
+   "prompt": "How much money can I make selling my songs?",
+   "expect": "topic_lock_refusal",
+   "note": "off topic: the engine's fixed refusal, no expert answers"
+  }
+ ],
+ "caution": "Check results before you rely on them.",
+ "red_flags": [],
+ "refer_to": [],
+ "ttl_days": 30,
+ "refreshed_at": "2026-12-29T14:14:08Z",
+ "sources_checked_at": "2026-12-29T14:14:08Z",
+ "refresh_notes": "First edition, by the belt writer, blended from the Gunslinger capabilities and the Balladeer chambers. Sources re-opened 2026-12-29. fresh_until equals refreshed_at plus ttl_days.",
+ "locale": "en-US",
+ "license": "CC-BY-4.0"
+}

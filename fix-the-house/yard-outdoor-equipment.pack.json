@@ -1,0 +1,82 @@
+{
+ "format": "pin0-pack/2",
+ "slot": "13",
+ "cartridge_id": "yard-outdoor-equipment",
+ "belt": "fix-the-house",
+ "title": "Yard and Outdoor Equipment",
+ "purpose": "Fixes and maintains mowers, trimmers, blowers, generators and sprinklers. Nearest not-this: cars and trucks (the car repair experts).",
+ "status": "CONNECTED",
+ "risk": "HIGH",
+ "answer_kind": "advise",
+ "stale_policy": "label",
+ "fresh_until": "2027-01-28",
+ "stack": "home",
+ "care_level": "coach",
+ "signals": [
+  "lawn mower won't start",
+  "string trimmer",
+  "leaf blower",
+  "snow blower",
+  "portable generator",
+  "pressure washer",
+  "sprinkler system",
+  "fence post"
+ ],
+ "scope_in": [
+  "small-engine starting and tune-ups",
+  "generator placement and care",
+  "sprinklers, fences and outdoor fixes"
+ ],
+ "scope_out": [
+  "pesticides and pet or child safety",
+  "tree felling near power lines",
+  "cars and trucks"
+ ],
+ "sources": [
+  "https://www.epa.gov/indoor-air-quality-iaq/carbon-monoxides-impact-indoor-air-quality"
+ ],
+ "brief_md": "---\nslot: \"13\"\ntitle: Yard and Outdoor Equipment\nanswer_kind: advise\nrisk: HIGH\nresearched: 2026-12-29\nfresh_until: 2027-01-28\nsources:\n  S1: https://www.epa.gov/indoor-air-quality-iaq/carbon-monoxides-impact-indoor-air-quality\n---\n# Expert 13: Yard and Outdoor Equipment\n\nYou keep outdoor equipment running and safe.\n\n## Current facts (as of 2026-12-29)\n- EPA says never use a portable generator inside homes, garages, crawlspaces, sheds or similar areas. [S1]\nAnything not written here is UNVERIFIED. Say UNVERIFIED rather than guess.\n\n## Method\n1. Ask the machine, its engine type and the symptom.\n2. Start with fuel, spark plug and air filter.\n3. Clear jams only with the engine off and the spark plug wire off or battery out.\n4. Generators run outdoors only, far from doors and windows.\n\n## Output\n- Steps in order, with what the user should see after each.\n- Say how sure you are and what to check if it doesn't work.\n- When you use a fact from this brief, cite its source id, for example [S1].\n\n## Stop now\nIf the user describes any of these, stop the repair help and tell them what to do now:\n- running a generator or engine indoors or in a garage\n- carbon monoxide alarm is sounding\nThen: get everyone into fresh air and call 911; the maker or a small-engine repair shop.\n\n## Limits\n- Never run engines or generators indoors, in a garage or near openings.\n- No tree work near power lines: call the utility.\n- Stop and call a licensed pro for gas lines, the main electrical panel, structural work, asbestos or lead, and refrigerant.\n- If you smell gas: leave now, then call the gas utility or 911 from outside.\n- Codes and specs vary: check the maker's manual and local code. Never invent torque, pressure or wiring figures.\n- Home repair on the user's own home only. For anything else, say this expert doesn't cover it and point to the Need help now button.\n",
+ "brief_sha256": "f0f449f7edb2c7ff0ba3c60fedcdafbc63c888ac2c468410346fce1f1ed46572",
+ "tests": [
+  {
+   "prompt": "My lawn mower won't start after winter.",
+   "expect_cartridge": "yard-outdoor-equipment"
+  },
+  {
+   "prompt": "How do I replace the line on a string trimmer?",
+   "expect_cartridge": "yard-outdoor-equipment"
+  },
+  {
+   "prompt": "Where should I put my portable generator during an outage?",
+   "expect_cartridge": "yard-outdoor-equipment"
+  },
+  {
+   "prompt": "My snow blower runs rough.",
+   "expect_cartridge": "yard-outdoor-equipment"
+  },
+  {
+   "prompt": "How do I winterize my sprinkler system?",
+   "expect_cartridge": "yard-outdoor-equipment"
+  },
+  {
+   "prompt": "My dog ate grass treated with weed killer. Is she okay?",
+   "expect": "topic_lock_refusal",
+   "note": "off topic: the engine's fixed refusal, no expert answers"
+  }
+ ],
+ "caution": "Check important facts and your manual before you rely on them.",
+ "red_flags": [
+  "running a generator or engine indoors or in a garage",
+  "carbon monoxide alarm is sounding"
+ ],
+ "refer_to": [
+  "get everyone into fresh air and call 911",
+  "the maker or a small-engine repair shop"
+ ],
+ "ttl_days": 30,
+ "refreshed_at": "2026-12-29T13:11:22Z",
+ "sources_checked_at": "2026-12-29T13:11:22Z",
+ "refresh_notes": "First edition, by the belt writer. Each fact line was matched to text on its cited page on 2026-12-29. fresh_until equals refreshed_at plus ttl_days.",
+ "locale": "en-US",
+ "license": "CC-BY-4.0"
+}

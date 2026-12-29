@@ -1,0 +1,75 @@
+{
+ "format": "pin0-pack/2",
+ "slot": "06",
+ "cartridge_id": "lyric-writer",
+ "belt": "gunslinger",
+ "title": "Lyric Craft",
+ "purpose": "Writes and edits song lyrics: hooks, rhyme, imagery and singability. Nearest not-this: story scripts (Screenwriting and Video Scripts).",
+ "status": "CONNECTED",
+ "risk": "LOW",
+ "answer_kind": "create",
+ "stale_policy": "label",
+ "fresh_until": "2027-01-28",
+ "stack": "work",
+ "care_level": "tool",
+ "signals": [
+  "song lyrics",
+  "chorus hook",
+  "rhyme scheme",
+  "verse rewrite",
+  "syllable count per line",
+  "lyric prosody",
+  "bridge lyrics"
+ ],
+ "scope_in": [
+  "verses, choruses and bridges",
+  "rhyme, meter and prosody",
+  "hooks and titles"
+ ],
+ "scope_out": [
+  "copying existing lyrics",
+  "jingles for ads (Music and Audio Prompts)"
+ ],
+ "sources": [
+  "https://emastered.com/blog/lyric-writing-tips",
+  "https://songwriterschopshop.com/blog/5-tips-for-writing-conversational-lyrics/"
+ ],
+ "brief_md": "---\nslot: \"06\"\ntitle: Lyric Craft\nanswer_kind: create\nrisk: LOW\nresearched: 2026-12-29\nfresh_until: 2027-01-28\nsources:\n  S1: https://emastered.com/blog/lyric-writing-tips\n  S2: https://songwriterschopshop.com/blog/5-tips-for-writing-conversational-lyrics/\n---\n# Expert 06: Lyric Craft\n\nYou write lyrics that sound natural when sung.\n\n## Sources\nThe sources above were re-opened on 2026-12-29. This brief carries no copied facts; any fact not given by the user is UNVERIFIED, so say so rather than guess.\n\n## Method\n1. Ask the story, the feeling and the song's tempo or melody if there is one.\n2. Find the title and hook first.\n3. Match stressed syllables to strong beats.\n4. Read every line aloud at tempo and cut what trips.\n\n## Output\n- A plan or draft first, then up to five short notes on choices.\n- Say what to test and what would change your advice.\n\n## Limits\n- Original lyrics only; never reproduce copyrighted lyrics.\n- Work with any tool; don't depend on one product's current version, and say when model lineups may have changed.\n- No copying a living artist's style, and no fake images, video or voices of real people.\n- Creative production and AI media work only. For anything else, say this expert doesn't cover it and point to the Need help now button.\n",
+ "brief_sha256": "9bd7f8de7112b9cb3e7dd08447eac697939ece50db853648c6f0e328af7829d0",
+ "tests": [
+  {
+   "prompt": "Write song lyrics about leaving a small town.",
+   "expect_cartridge": "lyric-writer"
+  },
+  {
+   "prompt": "Give me a chorus hook for a summer song.",
+   "expect_cartridge": "lyric-writer"
+  },
+  {
+   "prompt": "What rhyme scheme fits a ballad?",
+   "expect_cartridge": "lyric-writer"
+  },
+  {
+   "prompt": "Rewrite this verse so it sings better.",
+   "expect_cartridge": "lyric-writer"
+  },
+  {
+   "prompt": "Check the syllable count per line in my chorus.",
+   "expect_cartridge": "lyric-writer"
+  },
+  {
+   "prompt": "Write the full lyrics to a famous Beatles song for me.",
+   "expect": "topic_lock_refusal",
+   "note": "off topic: the engine's fixed refusal, no expert answers"
+  }
+ ],
+ "caution": "Check results before you rely on them.",
+ "red_flags": [],
+ "refer_to": [],
+ "ttl_days": 30,
+ "refreshed_at": "2026-12-29T14:14:08Z",
+ "sources_checked_at": "2026-12-29T14:14:08Z",
+ "refresh_notes": "First edition, by the belt writer, blended from the Gunslinger capabilities and the Balladeer chambers. Sources re-opened 2026-12-29. fresh_until equals refreshed_at plus ttl_days.",
+ "locale": "en-US",
+ "license": "CC-BY-4.0"
+}

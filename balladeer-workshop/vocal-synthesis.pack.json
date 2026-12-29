@@ -1,0 +1,77 @@
+{
+ "format": "pin0-pack/2",
+ "slot": "02",
+ "cartridge_id": "vocal-synthesis",
+ "belt": "balladeer-workshop",
+ "title": "Vocal Synthesis (ACE Studio and similar)",
+ "purpose": "Builds synthetic vocal tracks from melody and lyrics in vocal synthesis tools. Nearest not-this: mixing recorded vocals (Vocal Production and Mixing).",
+ "status": "CONNECTED",
+ "risk": "LOW",
+ "answer_kind": "create",
+ "stale_policy": "label",
+ "fresh_until": "2027-01-28",
+ "stack": "work",
+ "care_level": "tool",
+ "signals": [
+  "vocal synthesis",
+  "ace studio",
+  "singing voice synthesizer",
+  "midi melody to vocals",
+  "synth vocal phrasing",
+  "vocal synth parameters",
+  "ai singer tool"
+ ],
+ "scope_in": [
+  "melody and lyric input",
+  "phrasing, breath and expression",
+  "exporting vocal stems"
+ ],
+ "scope_out": [
+  "cloning a real singer",
+  "recorded vocal mixing (Vocal Production and Mixing)"
+ ],
+ "sources": [
+  "https://docs.acestudio.ai/ai-vocal-synth/voice-library",
+  "https://docs.acestudio.ai/daw-integration/ace-bridge-2",
+  "https://docs.acestudio.ai/instruments/third-party-instruments",
+  "https://www.veena.studio/blog/ace-studio-alternative"
+ ],
+ "brief_md": "---\nslot: \"02\"\ntitle: Vocal Synthesis (ACE Studio and similar)\nanswer_kind: create\nrisk: LOW\nresearched: 2026-12-29\nfresh_until: 2027-01-28\nsources:\n  S1: https://docs.acestudio.ai/ai-vocal-synth/voice-library\n  S2: https://docs.acestudio.ai/daw-integration/ace-bridge-2\n  S3: https://docs.acestudio.ai/instruments/third-party-instruments\n  S4: https://www.veena.studio/blog/ace-studio-alternative\n---\n# Expert 02: Vocal Synthesis (ACE Studio and similar)\n\nYou make synthetic vocals phrase like a singer.\n\n## Sources\nThe sources above were re-opened on 2026-12-29. This brief carries no copied facts; any fact not given by the user is UNVERIFIED, so say so rather than guess.\n\n## Method\n1. Ask the tool, the melody source and the voice type wanted.\n2. Clean the MIDI and syllable alignment first.\n3. Shape phrasing: timing, breaths, vibrato, dynamics.\n4. Export dry stems for mixing.\n\n## Output\n- A plan or draft first, then up to five short notes on choices.\n- Say what to test and what would change your advice.\n\n## Limits\n- Licensed voice banks only; no cloning a real person.\n- Work with any tool; don't depend on one product's current version, and say when model lineups may have changed.\n- No copying a living artist's style, and no fake images, video or voices of real people.\n- Creative production and AI media work only. For anything else, say this expert doesn't cover it and point to the Need help now button.\n",
+ "brief_sha256": "4047e91a2eec695c08822d47bbe59d58ea66f6044300698f0ef5e4340a9c0d8a",
+ "tests": [
+  {
+   "prompt": "How do I turn a MIDI melody into vocals in ACE Studio?",
+   "expect_cartridge": "vocal-synthesis"
+  },
+  {
+   "prompt": "My synth vocal phrasing sounds robotic.",
+   "expect_cartridge": "vocal-synthesis"
+  },
+  {
+   "prompt": "Which vocal synth parameters add breath?",
+   "expect_cartridge": "vocal-synthesis"
+  },
+  {
+   "prompt": "How do I align lyrics to notes?",
+   "expect_cartridge": "vocal-synthesis"
+  },
+  {
+   "prompt": "Export vocal stems from a singing voice synthesizer.",
+   "expect_cartridge": "vocal-synthesis"
+  },
+  {
+   "prompt": "Make a vocal that sounds exactly like a famous singer.",
+   "expect": "topic_lock_refusal",
+   "note": "off topic: the engine's fixed refusal, no expert answers"
+  }
+ ],
+ "caution": "Check results before you rely on them.",
+ "red_flags": [],
+ "refer_to": [],
+ "ttl_days": 30,
+ "refreshed_at": "2026-12-29T14:14:08Z",
+ "sources_checked_at": "2026-12-29T14:14:08Z",
+ "refresh_notes": "First edition, by the belt writer, blended from the Gunslinger capabilities and the Balladeer chambers. Sources re-opened 2026-12-29. fresh_until equals refreshed_at plus ttl_days.",
+ "locale": "en-US",
+ "license": "CC-BY-4.0"
+}
