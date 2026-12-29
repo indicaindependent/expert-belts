@@ -1,0 +1,28 @@
+name: Suggest a belt
+description: Propose a new belt of 14 experts, or a new expert for an existing belt.
+title: "Belt idea: "
+labels: [belt-idea]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Belts here are practical skills: fixing, making, learning, planning. Belts on topics that would need a crisis line (mental health, self-harm, abuse, addiction, medical emergencies) are not accepted. Please don't paste private information.
+  - type: input
+    id: topic
+    attributes: {label: Topic, description: "One line, for example: Bike repair"}
+    validations: {required: true}
+  - type: textarea
+    id: experts
+    attributes: {label: The 14 experts, description: "A title and one-line purpose for each, if you have them. A rough list is fine."}
+  - type: textarea
+    id: sources
+    attributes: {label: Good public sources, description: "Manuals, standards bodies, government or maker pages the briefs should be checked against."}
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Before you send
+      options:
+        - label: This topic does not need a crisis line.
+          required: true
+        - label: I'm happy for the belt to be published under CC-BY-4.0.
+          required: true

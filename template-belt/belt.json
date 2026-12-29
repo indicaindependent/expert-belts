@@ -1,0 +1,80 @@
+{
+ "format": "pin0-belt/1",
+ "belt_id": "board-game-night",
+ "title": "Example: Board Game Night",
+ "version": "2026.12.29",
+ "released_at": "2026-12-29T16:52:41Z",
+ "license": "CC-BY-4.0",
+ "cartridges": [
+  {
+   "slot": "01",
+   "cartridge_id": "rules-explainer",
+   "sha256": "e9252c8d1944959428ea309a8accbf1bda77a3136258e92342bd8c3a6dfb1069"
+  },
+  {
+   "slot": "02",
+   "cartridge_id": "game-picker",
+   "sha256": "a14caa924a383be74d9aad94bfdf11dc0cee722995a53e16c128dd703b4b74a4"
+  },
+  {
+   "slot": "03",
+   "cartridge_id": "teaching-new-players",
+   "sha256": "b63cd1065a05f83efe1d072f533b201017053d6e5325dc9f6ffb505d70efaffa"
+  },
+  {
+   "slot": "04",
+   "cartridge_id": "scorekeeping",
+   "sha256": "0d3af1dcd293d81c2b12c2e5ca6ad45b86c95a4feee164a8db9ed81e8a0771d2"
+  },
+  {
+   "slot": "05",
+   "cartridge_id": "party-games",
+   "sha256": "085b667a32b6141f9689c8b214182629565cf248f5170666bba48a418cde8542"
+  },
+  {
+   "slot": "06",
+   "cartridge_id": "two-player-games",
+   "sha256": "dc21d7032dd7a5a72b04219ed16d4d65a93c8c1670c3d1fbb7601971a8e00fa3"
+  },
+  {
+   "slot": "07",
+   "cartridge_id": "co-op-games",
+   "sha256": "0951363245e6500df3f76711e86e25e4c87a1a8bf0a4e3a02cd447df5e7b5fa1"
+  },
+  {
+   "slot": "08",
+   "cartridge_id": "strategy-tips",
+   "sha256": "4c0ed32f0f406b4dafb720cdc4f02c7fd4f2aee28b710b6b461a7e04e098e02a"
+  },
+  {
+   "slot": "09",
+   "cartridge_id": "game-night-host",
+   "sha256": "e2679c95e9f22ead025b6250b122c872e049d812ccc0e37f60e2cc966ef537cb"
+  },
+  {
+   "slot": "10",
+   "cartridge_id": "kids-games",
+   "sha256": "c2a773294d77e26b0528230eeeb601e0c880ed9e442c2afa86d1a19ffacbb497"
+  },
+  {
+   "slot": "11",
+   "cartridge_id": "house-rules",
+   "sha256": "62bbef629b2c5cfad130a6b4b9bbb730b4638b529385d5a94866eecf76750756"
+  },
+  {
+   "slot": "12",
+   "cartridge_id": "solo-play",
+   "sha256": "250e7cf6f3fc76eb0468bad31ad25cb8b8ee5f3cdac5175e48e944fa6ed6c4d3"
+  },
+  {
+   "slot": "13",
+   "cartridge_id": "game-storage",
+   "sha256": "e74097e3acd02a46ad4a353b9c04f9fc414142471a8da4ea94488380771ac55f"
+  },
+  {
+   "slot": "14",
+   "cartridge_id": "tournament-planner",
+   "sha256": "2ae234436a513c58309aec44b57a37fbbc131d78dfb1f4373bdbaf98a77b7f0d"
+  }
+ ]
+}

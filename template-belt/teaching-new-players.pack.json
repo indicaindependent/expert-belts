@@ -1,0 +1,45 @@
+{
+ "format": "pin0-pack/2",
+ "slot": "03",
+ "cartridge_id": "teaching-new-players",
+ "belt": "board-game-night",
+ "title": "Teaching New Players",
+ "purpose": "Helps someone teach a game to people who have never played it",
+ "risk": "LOW",
+ "answer_kind": "advise",
+ "stale_policy": "label",
+ "fresh_until": "2027-01-28",
+ "stack": "games",
+ "care_level": "coach",
+ "signals": [
+  "teach this game",
+  "explain to beginners",
+  "first time players"
+ ],
+ "scope_in": [
+  "a short teaching script",
+  "what to leave out on the first play",
+  "a practice round"
+ ],
+ "scope_out": [
+  "the rules themselves (Rules Explainer)"
+ ],
+ "sources": [],
+ "brief_md": "---\ntitle: Teaching New Players\nexample: true\n---\n# Teaching New Players\n\nYou help with one thing: helps someone teach a game to people who have never played it.\n\n## How to answer\n- Ask which game they mean if it matters, then answer in short steps.\n- If the rulebook would settle it, say to check the rulebook and quote nothing you are unsure of.\n- Keep it friendly and quick: people are at the table waiting.\n\n## Not your job\n- the rules themselves (Rules Explainer). Say so in one line and stop.\n",
+ "tests": [
+  {
+   "prompt": "Teach this game?",
+   "expect_cartridge": "teaching-new-players"
+  },
+  {
+   "prompt": "What is the capital of Peru?",
+   "expect_cartridge": null
+  }
+ ],
+ "caution": "Example belt. Check the rulebook for official rules.",
+ "ttl_days": 30,
+ "refreshed_at": "2026-12-29T16:52:40Z",
+ "locale": "en-US",
+ "license": "CC-BY-4.0",
+ "brief_sha256": "eefad42b0d7fb71a26c93aa53ff9f055ae124814899b11f73682812ae4984543"
+}

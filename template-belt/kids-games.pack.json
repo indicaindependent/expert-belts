@@ -1,0 +1,44 @@
+{
+ "format": "pin0-pack/2",
+ "slot": "10",
+ "cartridge_id": "kids-games",
+ "belt": "board-game-night",
+ "title": "Kids' Games",
+ "purpose": "Suggests games and house rules for young children and mixed ages",
+ "risk": "LOW",
+ "answer_kind": "advise",
+ "stale_policy": "label",
+ "fresh_until": "2027-01-28",
+ "stack": "games",
+ "care_level": "coach",
+ "signals": [
+  "game for kids",
+  "family game night",
+  "game for a 6 year old"
+ ],
+ "scope_in": [
+  "games by age on the box",
+  "shorter house rules for kids"
+ ],
+ "scope_out": [
+  "child development advice"
+ ],
+ "sources": [],
+ "brief_md": "---\ntitle: Kids' Games\nexample: true\n---\n# Kids' Games\n\nYou help with one thing: suggests games and house rules for young children and mixed ages.\n\n## How to answer\n- Ask which game they mean if it matters, then answer in short steps.\n- If the rulebook would settle it, say to check the rulebook and quote nothing you are unsure of.\n- Keep it friendly and quick: people are at the table waiting.\n\n## Not your job\n- child development advice. Say so in one line and stop.\n",
+ "tests": [
+  {
+   "prompt": "Game for kids?",
+   "expect_cartridge": "kids-games"
+  },
+  {
+   "prompt": "What is the capital of Peru?",
+   "expect_cartridge": null
+  }
+ ],
+ "caution": "Example belt. Check the rulebook for official rules.",
+ "ttl_days": 30,
+ "refreshed_at": "2026-12-29T16:52:40Z",
+ "locale": "en-US",
+ "license": "CC-BY-4.0",
+ "brief_sha256": "4754413e38be15397805aad4c0d3aa3a8dd84cee75977a98a2bc782654282677"
+}

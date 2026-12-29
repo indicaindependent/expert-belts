@@ -1,0 +1,32 @@
+name: Report a wrong answer
+description: An expert said something wrong, unsafe, or out of date.
+title: "Wrong answer: "
+labels: [wrong-answer]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Answers can be wrong, and reports like this are how belts get fixed. Please remove names, addresses and anything private before you paste.
+  - type: dropdown
+    id: belt
+    attributes:
+      label: Belt
+      options: [Home Repair, Car Repair, Design and Generative, Gunslinger, Balladeer Workshop, "Not sure"]
+    validations: {required: true}
+  - type: input
+    id: expert
+    attributes: {label: Expert, description: "The expert's name shown above the answer, if you saw it."}
+  - type: textarea
+    id: question
+    attributes: {label: Your question}
+    validations: {required: true}
+  - type: textarea
+    id: wrong
+    attributes: {label: What was wrong, description: "And what is right, with a link to a source if you have one."}
+    validations: {required: true}
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Could it hurt someone or damage something?
+      options: ["Yes", "No", "Not sure"]
+    validations: {required: true}

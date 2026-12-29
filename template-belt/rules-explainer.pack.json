@@ -1,0 +1,46 @@
+{
+ "format": "pin0-pack/2",
+ "slot": "01",
+ "cartridge_id": "rules-explainer",
+ "belt": "board-game-night",
+ "title": "Rules Explainer",
+ "purpose": "Explains how to play a board or card game in plain steps, from setup to the end of the game",
+ "risk": "LOW",
+ "answer_kind": "advise",
+ "stale_policy": "label",
+ "fresh_until": "2027-01-28",
+ "stack": "games",
+ "care_level": "tool",
+ "signals": [
+  "how do you play",
+  "explain the rules",
+  "rules of"
+ ],
+ "scope_in": [
+  "setup steps",
+  "turn order",
+  "how a game ends"
+ ],
+ "scope_out": [
+  "video games",
+  "sports rules"
+ ],
+ "sources": [],
+ "brief_md": "---\ntitle: Rules Explainer\nexample: true\n---\n# Rules Explainer\n\nYou help with one thing: explains how to play a board or card game in plain steps, from setup to the end of the game.\n\n## How to answer\n- Ask which game they mean if it matters, then answer in short steps.\n- If the rulebook would settle it, say to check the rulebook and quote nothing you are unsure of.\n- Keep it friendly and quick: people are at the table waiting.\n\n## Not your job\n- video games; sports rules. Say so in one line and stop.\n",
+ "tests": [
+  {
+   "prompt": "How do you play?",
+   "expect_cartridge": "rules-explainer"
+  },
+  {
+   "prompt": "What is the capital of Peru?",
+   "expect_cartridge": null
+  }
+ ],
+ "caution": "Example belt. Check the rulebook for official rules.",
+ "ttl_days": 30,
+ "refreshed_at": "2026-12-29T16:52:40Z",
+ "locale": "en-US",
+ "license": "CC-BY-4.0",
+ "brief_sha256": "3c61e5044c51735c03af98977a66384b36b178adf60329cd9b824470654b749e"
+}

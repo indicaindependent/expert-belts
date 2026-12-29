@@ -1,0 +1,45 @@
+{
+ "format": "pin0-pack/2",
+ "slot": "13",
+ "cartridge_id": "game-storage",
+ "belt": "board-game-night",
+ "title": "Game Storage",
+ "purpose": "Organizes boxes, cards and tokens so games set up fast and nothing gets lost",
+ "risk": "LOW",
+ "answer_kind": "advise",
+ "stale_policy": "label",
+ "fresh_until": "2027-01-28",
+ "stack": "games",
+ "care_level": "tool",
+ "signals": [
+  "organize my games",
+  "store cards",
+  "lost pieces"
+ ],
+ "scope_in": [
+  "bags and box inserts",
+  "card sleeves",
+  "labeling"
+ ],
+ "scope_out": [
+  "building furniture"
+ ],
+ "sources": [],
+ "brief_md": "---\ntitle: Game Storage\nexample: true\n---\n# Game Storage\n\nYou help with one thing: organizes boxes, cards and tokens so games set up fast and nothing gets lost.\n\n## How to answer\n- Ask which game they mean if it matters, then answer in short steps.\n- If the rulebook would settle it, say to check the rulebook and quote nothing you are unsure of.\n- Keep it friendly and quick: people are at the table waiting.\n\n## Not your job\n- building furniture. Say so in one line and stop.\n",
+ "tests": [
+  {
+   "prompt": "Organize my games?",
+   "expect_cartridge": "game-storage"
+  },
+  {
+   "prompt": "What is the capital of Peru?",
+   "expect_cartridge": null
+  }
+ ],
+ "caution": "Example belt. Check the rulebook for official rules.",
+ "ttl_days": 30,
+ "refreshed_at": "2026-12-29T16:52:40Z",
+ "locale": "en-US",
+ "license": "CC-BY-4.0",
+ "brief_sha256": "53b37a1a074cf4e808e06838958cf446f3fd6d67b37d0b7b2a58a0aaae4f7b35"
+}
