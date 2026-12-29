@@ -2,7 +2,7 @@
  "format": "pin0-belt/1",
  "belt_id": "fix-the-house",
  "title": "Belt 5: Home Repair",
- "version": "2026.12.29",
+ "version": "2026.12.29.1",
  "released_at": "2026-12-29T13:11:22Z",
  "license": "CC-BY-4.0",
  "cartridges": [
@@ -69,7 +69,7 @@
   {
    "slot": "13",
    "cartridge_id": "yard-outdoor-equipment",
-   "sha256": "17f7fabb5a0784494d5e9985bc08c25680e11b8fdb78f2aa07f79433f3fc190f"
+   "sha256": "2d5cedfa419e9ce391d56b9f0c0abe70842740d47786b0dba43c5124038b0bc9"
   },
   {
    "slot": "14",
