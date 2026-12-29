@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Check a belt the same way PHD Gatlin 0.3.0 does before you add it.
+"""Check a belt the same way PHD Gatlin (0.3.0 and 0.4.0) does before you add it.
 
 Usage:
   python3 tools/check_belt.py my-belt/            a belt folder (belt.json + 14 .pack.json files)
-  python3 tools/check_belt.py my-belt.zip         a zip, checked like Belts > Add belts checks it
+  python3 tools/check_belt.py my-belt.zip         a zip, checked like Add belts checks it
   python3 tools/check_belt.py a/ b/ c.zip         several at once (also checks that no expert ID is used twice)
 
 Exit code 0 = every belt passed. 1 = at least one problem. Standard Python 3 only.

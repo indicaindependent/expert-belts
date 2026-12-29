@@ -12,5 +12,7 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
       - name: Every belt passes the app's rules
         run: python3 tools/check_belt.py fix-the-house fix-the-car design-create gunslinger balladeer-workshop template-belt
+      - name: Twelve broken belts are refused, the template passes
+        run: python3 tests/broken_belts.py
       - name: Every file matches SHA256SUMS
         run: sha256sum -c --quiet SHA256SUMS

@@ -1,6 +1,6 @@
 # Build your own belt
 
-This guide takes you from an empty folder to a belt loaded in PHD Gatlin. Every rule here is read from PHD Gatlin's own loader and zip checker (version 0.3.0), and `tools/check_belt.py` applies the same rules, so if the checker passes, the app will load it.
+This guide takes you from an empty folder to a belt loaded in PHD Gatlin. Every rule here is read from PHD Gatlin's own loader and zip checker (versions 0.3.0 and 0.4.0), and `tools/check_belt.py` applies the same rules, so if the checker passes, the app will load it.
 
 You need Python 3 and a text editor. Nothing to install.
 
@@ -30,7 +30,9 @@ cp template-belt/*.pack.json my-belt/
 
 **2. Pick a subject and plan 14 experts.** One narrow job each. Write them down as a list of titles before you write any briefs. If two experts would answer the same question, merge them or split the subject differently: overlap is the main cause of the wrong expert answering.
 
-> **Give all 14 experts new IDs before you add your belt.** PHD Gatlin 0.3.0 accepts a belt that reuses an expert ID from another added belt (including the example), but then it cannot load belts and **will not start** again. To recover: close PHD Gatlin, delete your new belt's folder in `%LOCALAPPDATA%\PHD Gatlin\belts\`, and open it again. `make_belt.py` refuses IDs used by any belt in this repo. For belts from elsewhere, check them together first: `python3 tools/check_belt.py other-belt.zip dist/my-belt.zip`.
+> **Give all 14 experts new IDs before you add your belt.** Every expert ID must be unique across all the belts you add, including the example. PHD Gatlin 0.4.0 refuses a clash and adds nothing, with a message like "my-belt: expert id 'rules-explainer' is already used by the belt 'board-game-night'. Give every expert its own id. Nothing was added."
+>
+> PHD Gatlin 0.3.0 accepts the clash, but then it cannot load belts and **will not start** again. To recover in 0.3.0: close PHD Gatlin, delete your new belt's folder in `%LOCALAPPDATA%\PHD Gatlin\belts\`, and open it again. `make_belt.py` refuses IDs used by any belt in this repo. For belts from elsewhere, check them together first: `python3 tools/check_belt.py other-belt.zip dist/my-belt.zip`.
 
 **3. Rename each pack file to your expert's ID** and set the same ID inside it. IDs use lowercase letters, digits and dashes, like `leak-faucet-fixer`. The file `leak-faucet-fixer.pack.json` must contain `"cartridge_id": "leak-faucet-fixer"`.
 
@@ -50,7 +52,7 @@ The first time, give `--id` and `--title`. After that, `python3 tools/make_belt.
 python3 tools/check_belt.py dist/my-belt.zip
 ```
 
-**7. Add it.** In PHD Gatlin: **Belts**, then **Add belts**, choose `dist/my-belt.zip`. Don't unzip it.
+**7. Add it.** In PHD Gatlin, click **Add belts** in the drum on the left (in 0.3.0: **Belts**, then **Add belts**) and choose `dist/my-belt.zip`. Don't unzip it.
 
 **8. Try it.** Ask one question per expert, using words a real person would use. If the wrong expert answers, see [Writing purpose lines and signals](#writing-purpose-lines-and-signals).
 
@@ -117,14 +119,14 @@ The expert still answers either way. To keep a belt fresh, re-check the facts, u
 
 ## Writing purpose lines and signals
 
-PHD Gatlin decides which expert answers in this order (read from its router):
+PHD Gatlin 0.4.0 decides which expert answers in this order (read from its router):
 
 1. **Exact phrase.** If exactly one expert has a `signals` or `scope_in` phrase that appears in the question as whole words (any capitals), that expert answers.
-2. **Closest meaning.** Otherwise it compares the question's meaning with each expert's `title`, `purpose`, `signals` and `scope_in`. A clear winner scoring at least 0.20 answers.
-3. **Close call.** If the top two are within 0.035, or more than one expert had a phrase match, the model reads the best four, including each one's `scope_out`, and picks one, two or none.
-4. **No fit.** PHD Gatlin answers in general.
+2. **Closest meaning.** Otherwise it compares the question's meaning with each expert's `title`, `purpose`, `signals` and `scope_in`. A clear winner scoring at least 0.34 answers (0.20 in 0.3.0).
+3. **Close call.** If the best scores at least 0.34 but the top two are within 0.035, or more than one expert had a phrase match, the model reads the best four, including each one's `scope_out`, and picks one, two or none.
+4. **No fit.** If nothing scores 0.34 and no phrase matched, or the model picks none, PHD Gatlin answers in general.
 
-A short follow-up (12 words or fewer, within 10 minutes) stays with the same expert unless it contains another expert's phrase.
+A short follow-up (12 words or fewer, within 10 minutes) stays with the same expert unless it contains another expert's phrase. In 0.4.0 it also moves on when another expert clearly fits it better, so a new subject gets a new expert.
 
 So:
 
@@ -146,7 +148,7 @@ So:
 
 ## Zip rules
 
-`Belts > Add belts` checks the zip before adding anything. If any check fails, nothing from that zip is added.
+**Add belts** checks the zip before adding anything. If any check fails, nothing from that zip is added.
 
 | Limit | Message you'll see |
 |---|---|
@@ -177,7 +179,7 @@ Each line is the exact message from PHD Gatlin (the folder or file name in front
 | Wrong pack format | "unknown format 'pin0-pack/3'" |
 | Wrong belt format | "belt.json is not pin0-belt/1" |
 | Capitals or spaces in the belt ID | "belt id 'My Belt' is not a plain name" |
-| The same expert ID used in two added belts | "the same cartridge is loaded twice". In 0.3.0 the app then will not start: see the warning above |
+| The same expert ID used in two added belts | 0.4.0: "... is already used by the belt ... Nothing was added." 0.3.0: "the same cartridge is loaded twice", and the app then will not start (see the warning above) |
 | Zipped with a hidden file like `.DS_Store` | "The zip has an unsafe path, so nothing was added." |
 
 Two mistakes the app only notices later, which `check_belt.py` catches now: `signals`, `scope_in` or `scope_out` written as one string instead of a list (it breaks expert picking), and `belt.json` with non-ASCII characters (it can fail on Windows).
@@ -188,4 +190,4 @@ Two mistakes the app only notices later, which `check_belt.py` catches now: `sig
 python3 tools/check_belt.py fix-the-house fix-the-car my-belt/
 ```
 
-This also catches an expert ID used in two belts. PHD Gatlin 0.3.0 does not catch that when you add a belt, and will not start afterwards (see the warning above).
+This also catches an expert ID used in two belts. PHD Gatlin 0.4.0 refuses it when you add the second belt; 0.3.0 doesn't catch it and will not start afterwards (see the warning above).

@@ -89,13 +89,13 @@ def main():
         same = sorted(mine & {f[: -len(".pack.json")] for f in os.listdir(other) if f.endswith(".pack.json")})
         if other_id != belt_id and same:
             sys.exit(f"FAIL: expert ID(s) {', '.join(same[:3])} are already used by the belt in {d}/. Give every expert a new ID: "
-                     "PHD Gatlin 0.3.0 will not start if two added belts share one.")
+                     "PHD Gatlin 0.4.0 refuses a belt that reuses one, and 0.3.0 will not start.")
     out = build_zip(folder, belt_id, os.path.join(a.out, belt_id + ".zip"))
     try: cb.check_zip(out, lambda m: None)
     except cb.Problem as e: sys.exit(f"FAIL (zip): {e}")
     b = open(out, "rb").read()
     print(f"PASS: {out}  {len(b):,} bytes  sha256 {hashlib.sha256(b).hexdigest()}")
-    print("Add it in PHD Gatlin: Belts > Add belts, then choose this .zip (do not unzip it).")
+    print("Add it in PHD Gatlin: click Add belts in the drum on the left, then choose this .zip (do not unzip it).")
 
 
 if __name__ == "__main__":
