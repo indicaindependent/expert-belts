@@ -6,7 +6,7 @@ Ready-made experts for **PHD Gatlin**, an offline local AI tool that runs on you
 
 **Answers can be wrong, and they are not professional advice.** The home and car experts say when to stop and call a licensed professional. Check anything important against your manual, local code or a qualified person.
 
-The PHD Gatlin installer is coming with its next release. These belts are ready for it now.
+Get the PHD Gatlin installer from its [releases page](https://github.com/indicaindependent/phd-gatlin/releases/latest).
 
 ## What's a belt?
 
