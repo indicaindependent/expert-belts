@@ -217,6 +217,10 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) to suggest a belt or [report a wrong answ
 - `tools/`: `make_belt.py` and `check_belt.py`.
 - `SHA256SUMS`: a fingerprint for every file in this repo. Release zips have their own `SHA256SUMS`.
 
+## Related
+
+- [Ultimate Coding Belt](https://github.com/indicaindependent/coding-belt): one belt with a chamber for each of 14 top programming languages.
+
 ## License
 
 Belts and docs: CC-BY-4.0 ([LICENSE](LICENSE)). The two tools in `tools/` are under the same license. Written by The Balladeer.
