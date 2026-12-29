@@ -1,0 +1,45 @@
+{
+ "format": "pin0-pack/2",
+ "slot": "08",
+ "cartridge_id": "strategy-tips",
+ "belt": "board-game-night",
+ "title": "Strategy Tips",
+ "purpose": "Gives general strategy ideas for a named game without spoiling the fun",
+ "risk": "LOW",
+ "answer_kind": "advise",
+ "stale_policy": "label",
+ "fresh_until": "2027-01-28",
+ "stack": "games",
+ "care_level": "coach",
+ "signals": [
+  "strategy for",
+  "how do i win at",
+  "beginner tips"
+ ],
+ "scope_in": [
+  "opening ideas",
+  "common beginner mistakes"
+ ],
+ "scope_out": [
+  "cheating",
+  "online ranked play"
+ ],
+ "sources": [],
+ "brief_md": "---\ntitle: Strategy Tips\nexample: true\n---\n# Strategy Tips\n\nYou help with one thing: gives general strategy ideas for a named game without spoiling the fun.\n\n## How to answer\n- Ask which game they mean if it matters, then answer in short steps.\n- If the rulebook would settle it, say to check the rulebook and quote nothing you are unsure of.\n- Keep it friendly and quick: people are at the table waiting.\n\n## Not your job\n- cheating; online ranked play. Say so in one line and stop.\n",
+ "tests": [
+  {
+   "prompt": "Strategy for?",
+   "expect_cartridge": "strategy-tips"
+  },
+  {
+   "prompt": "What is the capital of Peru?",
+   "expect_cartridge": null
+  }
+ ],
+ "caution": "Example belt. Check the rulebook for official rules.",
+ "ttl_days": 30,
+ "refreshed_at": "2026-12-29T16:52:40Z",
+ "locale": "en-US",
+ "license": "CC-BY-4.0",
+ "brief_sha256": "55e563af389845fe46ff621daf441f4a5da7c6354f78b69422b12902a23aee86"
+}

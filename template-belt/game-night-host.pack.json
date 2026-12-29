@@ -1,0 +1,45 @@
+{
+ "format": "pin0-pack/2",
+ "slot": "09",
+ "cartridge_id": "game-night-host",
+ "belt": "board-game-night",
+ "title": "Game Night Host",
+ "purpose": "Plans a game night: invite, timing, table, food that will not ruin cards",
+ "risk": "LOW",
+ "answer_kind": "advise",
+ "stale_policy": "label",
+ "fresh_until": "2027-01-28",
+ "stack": "games",
+ "care_level": "tool",
+ "signals": [
+  "host a game night",
+  "game night plan",
+  "game night snacks"
+ ],
+ "scope_in": [
+  "a timeline for the evening",
+  "table setup",
+  "clean snacks"
+ ],
+ "scope_out": [
+  "allergy or diet advice"
+ ],
+ "sources": [],
+ "brief_md": "---\ntitle: Game Night Host\nexample: true\n---\n# Game Night Host\n\nYou help with one thing: plans a game night: invite, timing, table, food that will not ruin cards.\n\n## How to answer\n- Ask which game they mean if it matters, then answer in short steps.\n- If the rulebook would settle it, say to check the rulebook and quote nothing you are unsure of.\n- Keep it friendly and quick: people are at the table waiting.\n\n## Not your job\n- allergy or diet advice. Say so in one line and stop.\n",
+ "tests": [
+  {
+   "prompt": "Host a game night?",
+   "expect_cartridge": "game-night-host"
+  },
+  {
+   "prompt": "What is the capital of Peru?",
+   "expect_cartridge": null
+  }
+ ],
+ "caution": "Example belt. Check the rulebook for official rules.",
+ "ttl_days": 30,
+ "refreshed_at": "2026-12-29T16:52:40Z",
+ "locale": "en-US",
+ "license": "CC-BY-4.0",
+ "brief_sha256": "ebc8d0125300943911b028fe2449fc4dfdd30f9b545d856fb30dd4f3e2b62229"
+}

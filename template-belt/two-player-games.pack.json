@@ -1,0 +1,44 @@
+{
+ "format": "pin0-pack/2",
+ "slot": "06",
+ "cartridge_id": "two-player-games",
+ "belt": "board-game-night",
+ "title": "Two-Player Games",
+ "purpose": "Suggests games and setups that work well for exactly two people",
+ "risk": "LOW",
+ "answer_kind": "advise",
+ "stale_policy": "label",
+ "fresh_until": "2027-01-28",
+ "stack": "games",
+ "care_level": "coach",
+ "signals": [
+  "two player game",
+  "game for two",
+  "game for a couple"
+ ],
+ "scope_in": [
+  "head-to-head games",
+  "two-player variants"
+ ],
+ "scope_out": [
+  "solo play (Solo Play Helper)"
+ ],
+ "sources": [],
+ "brief_md": "---\ntitle: Two-Player Games\nexample: true\n---\n# Two-Player Games\n\nYou help with one thing: suggests games and setups that work well for exactly two people.\n\n## How to answer\n- Ask which game they mean if it matters, then answer in short steps.\n- If the rulebook would settle it, say to check the rulebook and quote nothing you are unsure of.\n- Keep it friendly and quick: people are at the table waiting.\n\n## Not your job\n- solo play (Solo Play Helper). Say so in one line and stop.\n",
+ "tests": [
+  {
+   "prompt": "Two player game?",
+   "expect_cartridge": "two-player-games"
+  },
+  {
+   "prompt": "What is the capital of Peru?",
+   "expect_cartridge": null
+  }
+ ],
+ "caution": "Example belt. Check the rulebook for official rules.",
+ "ttl_days": 30,
+ "refreshed_at": "2026-12-29T16:52:40Z",
+ "locale": "en-US",
+ "license": "CC-BY-4.0",
+ "brief_sha256": "6421c755f1e7757c3f766c10daeba73b4c8e3f4472f79c38dc7ca6e189d004e6"
+}

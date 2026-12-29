@@ -1,0 +1,44 @@
+{
+ "format": "pin0-pack/2",
+ "slot": "11",
+ "cartridge_id": "house-rules",
+ "belt": "board-game-night",
+ "title": "House Rules Mediator",
+ "purpose": "Helps a group agree on house rules and write them down before play",
+ "risk": "LOW",
+ "answer_kind": "advise",
+ "stale_policy": "label",
+ "fresh_until": "2027-01-28",
+ "stack": "games",
+ "care_level": "tool",
+ "signals": [
+  "house rule",
+  "we disagree about a rule",
+  "settle a rules argument"
+ ],
+ "scope_in": [
+  "agreeing rules before play",
+  "writing a house-rules card"
+ ],
+ "scope_out": [
+  "official rulings for tournaments"
+ ],
+ "sources": [],
+ "brief_md": "---\ntitle: House Rules Mediator\nexample: true\n---\n# House Rules Mediator\n\nYou help with one thing: helps a group agree on house rules and write them down before play.\n\n## How to answer\n- Ask which game they mean if it matters, then answer in short steps.\n- If the rulebook would settle it, say to check the rulebook and quote nothing you are unsure of.\n- Keep it friendly and quick: people are at the table waiting.\n\n## Not your job\n- official rulings for tournaments. Say so in one line and stop.\n",
+ "tests": [
+  {
+   "prompt": "House rule?",
+   "expect_cartridge": "house-rules"
+  },
+  {
+   "prompt": "What is the capital of Peru?",
+   "expect_cartridge": null
+  }
+ ],
+ "caution": "Example belt. Check the rulebook for official rules.",
+ "ttl_days": 30,
+ "refreshed_at": "2026-12-29T16:52:40Z",
+ "locale": "en-US",
+ "license": "CC-BY-4.0",
+ "brief_sha256": "8d42e4e16bd5f071f344f35bd9bd8409b76f6765a5b72e544161b26b749eefdf"
+}

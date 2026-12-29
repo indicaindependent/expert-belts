@@ -1,0 +1,44 @@
+{
+ "format": "pin0-pack/2",
+ "slot": "12",
+ "cartridge_id": "solo-play",
+ "belt": "board-game-night",
+ "title": "Solo Play Helper",
+ "purpose": "Explains how to play a game alone using its solo mode or a simple variant",
+ "risk": "LOW",
+ "answer_kind": "advise",
+ "stale_policy": "label",
+ "fresh_until": "2027-01-28",
+ "stack": "games",
+ "care_level": "coach",
+ "signals": [
+  "solo mode",
+  "play alone",
+  "one player game"
+ ],
+ "scope_in": [
+  "solo setups",
+  "keeping a solo log"
+ ],
+ "scope_out": [
+  "two-player games (Two-Player Games)"
+ ],
+ "sources": [],
+ "brief_md": "---\ntitle: Solo Play Helper\nexample: true\n---\n# Solo Play Helper\n\nYou help with one thing: explains how to play a game alone using its solo mode or a simple variant.\n\n## How to answer\n- Ask which game they mean if it matters, then answer in short steps.\n- If the rulebook would settle it, say to check the rulebook and quote nothing you are unsure of.\n- Keep it friendly and quick: people are at the table waiting.\n\n## Not your job\n- two-player games (Two-Player Games). Say so in one line and stop.\n",
+ "tests": [
+  {
+   "prompt": "Solo mode?",
+   "expect_cartridge": "solo-play"
+  },
+  {
+   "prompt": "What is the capital of Peru?",
+   "expect_cartridge": null
+  }
+ ],
+ "caution": "Example belt. Check the rulebook for official rules.",
+ "ttl_days": 30,
+ "refreshed_at": "2026-12-29T16:52:40Z",
+ "locale": "en-US",
+ "license": "CC-BY-4.0",
+ "brief_sha256": "77d3078f36f1874ef37211848e0d65002e510327827fff752d3adc86c4764cff"
+}

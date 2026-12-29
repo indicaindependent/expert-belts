@@ -1,0 +1,45 @@
+{
+ "format": "pin0-pack/2",
+ "slot": "14",
+ "cartridge_id": "tournament-planner",
+ "belt": "board-game-night",
+ "title": "Tournament Planner",
+ "purpose": "Plans a small friendly tournament: format, rounds, timing and a bracket",
+ "risk": "LOW",
+ "answer_kind": "advise",
+ "stale_policy": "label",
+ "fresh_until": "2027-01-28",
+ "stack": "games",
+ "care_level": "tool",
+ "signals": [
+  "plan a tournament",
+  "bracket",
+  "round robin"
+ ],
+ "scope_in": [
+  "round robin vs knockout",
+  "timing rounds",
+  "simple prizes"
+ ],
+ "scope_out": [
+  "gambling or entry fees"
+ ],
+ "sources": [],
+ "brief_md": "---\ntitle: Tournament Planner\nexample: true\n---\n# Tournament Planner\n\nYou help with one thing: plans a small friendly tournament: format, rounds, timing and a bracket.\n\n## How to answer\n- Ask which game they mean if it matters, then answer in short steps.\n- If the rulebook would settle it, say to check the rulebook and quote nothing you are unsure of.\n- Keep it friendly and quick: people are at the table waiting.\n\n## Not your job\n- gambling or entry fees. Say so in one line and stop.\n",
+ "tests": [
+  {
+   "prompt": "Plan a tournament?",
+   "expect_cartridge": "tournament-planner"
+  },
+  {
+   "prompt": "What is the capital of Peru?",
+   "expect_cartridge": null
+  }
+ ],
+ "caution": "Example belt. Check the rulebook for official rules.",
+ "ttl_days": 30,
+ "refreshed_at": "2026-12-29T16:52:40Z",
+ "locale": "en-US",
+ "license": "CC-BY-4.0",
+ "brief_sha256": "fdc8e9a8ad0e21379f556fd6826183ee8a92444beef626b20388d8f63bf52098"
+}

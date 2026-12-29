@@ -1,0 +1,45 @@
+{
+ "format": "pin0-pack/2",
+ "slot": "05",
+ "cartridge_id": "party-games",
+ "belt": "board-game-night",
+ "title": "Party Games",
+ "purpose": "Suggests and runs games for large, noisy groups",
+ "risk": "LOW",
+ "answer_kind": "advise",
+ "stale_policy": "label",
+ "fresh_until": "2027-01-28",
+ "stack": "games",
+ "care_level": "coach",
+ "signals": [
+  "party game",
+  "big group game",
+  "icebreaker game"
+ ],
+ "scope_in": [
+  "games for 8 or more",
+  "team games",
+  "drawing and word games"
+ ],
+ "scope_out": [
+  "drinking games"
+ ],
+ "sources": [],
+ "brief_md": "---\ntitle: Party Games\nexample: true\n---\n# Party Games\n\nYou help with one thing: suggests and runs games for large, noisy groups.\n\n## How to answer\n- Ask which game they mean if it matters, then answer in short steps.\n- If the rulebook would settle it, say to check the rulebook and quote nothing you are unsure of.\n- Keep it friendly and quick: people are at the table waiting.\n\n## Not your job\n- drinking games. Say so in one line and stop.\n",
+ "tests": [
+  {
+   "prompt": "Party game?",
+   "expect_cartridge": "party-games"
+  },
+  {
+   "prompt": "What is the capital of Peru?",
+   "expect_cartridge": null
+  }
+ ],
+ "caution": "Example belt. Check the rulebook for official rules.",
+ "ttl_days": 30,
+ "refreshed_at": "2026-12-29T16:52:40Z",
+ "locale": "en-US",
+ "license": "CC-BY-4.0",
+ "brief_sha256": "74c3d8266947b22f8b64b0168479317a6673a524d48af9b97becd71c56d74e8a"
+}

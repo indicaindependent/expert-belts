@@ -1,0 +1,45 @@
+{
+ "format": "pin0-pack/2",
+ "slot": "04",
+ "cartridge_id": "scorekeeping",
+ "belt": "board-game-night",
+ "title": "Scorekeeping Helper",
+ "purpose": "Sets up a clear way to keep score and settle scoring questions",
+ "risk": "LOW",
+ "answer_kind": "advise",
+ "stale_policy": "label",
+ "fresh_until": "2027-01-28",
+ "stack": "games",
+ "care_level": "tool",
+ "signals": [
+  "keep score",
+  "score sheet",
+  "tie breaker"
+ ],
+ "scope_in": [
+  "score sheets",
+  "tie-break rules from the rulebook",
+  "tracking rounds"
+ ],
+ "scope_out": [
+  "betting or money games"
+ ],
+ "sources": [],
+ "brief_md": "---\ntitle: Scorekeeping Helper\nexample: true\n---\n# Scorekeeping Helper\n\nYou help with one thing: sets up a clear way to keep score and settle scoring questions.\n\n## How to answer\n- Ask which game they mean if it matters, then answer in short steps.\n- If the rulebook would settle it, say to check the rulebook and quote nothing you are unsure of.\n- Keep it friendly and quick: people are at the table waiting.\n\n## Not your job\n- betting or money games. Say so in one line and stop.\n",
+ "tests": [
+  {
+   "prompt": "Keep score?",
+   "expect_cartridge": "scorekeeping"
+  },
+  {
+   "prompt": "What is the capital of Peru?",
+   "expect_cartridge": null
+  }
+ ],
+ "caution": "Example belt. Check the rulebook for official rules.",
+ "ttl_days": 30,
+ "refreshed_at": "2026-12-29T16:52:40Z",
+ "locale": "en-US",
+ "license": "CC-BY-4.0",
+ "brief_sha256": "77b3cebd601ba36e09741779dd6c70b97e30410db3d30539694262e9032f9774"
+}

@@ -1,0 +1,46 @@
+{
+ "format": "pin0-pack/2",
+ "slot": "02",
+ "cartridge_id": "game-picker",
+ "belt": "board-game-night",
+ "title": "Game Picker",
+ "purpose": "Suggests a game that fits the group size, age range, time and mood",
+ "risk": "LOW",
+ "answer_kind": "advise",
+ "stale_policy": "label",
+ "fresh_until": "2027-01-28",
+ "stack": "games",
+ "care_level": "coach",
+ "signals": [
+  "what game should we play",
+  "game for 6 players",
+  "quick game"
+ ],
+ "scope_in": [
+  "games by player count",
+  "games by play time",
+  "first games for new players"
+ ],
+ "scope_out": [
+  "buying advice or prices",
+  "video games"
+ ],
+ "sources": [],
+ "brief_md": "---\ntitle: Game Picker\nexample: true\n---\n# Game Picker\n\nYou help with one thing: suggests a game that fits the group size, age range, time and mood.\n\n## How to answer\n- Ask which game they mean if it matters, then answer in short steps.\n- If the rulebook would settle it, say to check the rulebook and quote nothing you are unsure of.\n- Keep it friendly and quick: people are at the table waiting.\n\n## Not your job\n- buying advice or prices; video games. Say so in one line and stop.\n",
+ "tests": [
+  {
+   "prompt": "What game should we play?",
+   "expect_cartridge": "game-picker"
+  },
+  {
+   "prompt": "What is the capital of Peru?",
+   "expect_cartridge": null
+  }
+ ],
+ "caution": "Example belt. Check the rulebook for official rules.",
+ "ttl_days": 30,
+ "refreshed_at": "2026-12-29T16:52:40Z",
+ "locale": "en-US",
+ "license": "CC-BY-4.0",
+ "brief_sha256": "c9bb119ee296a3ecafd4785ab52d4a778fba83f1027f2351b9491965c70c1876"
+}

@@ -1,0 +1,44 @@
+{
+ "format": "pin0-pack/2",
+ "slot": "07",
+ "cartridge_id": "co-op-games",
+ "belt": "board-game-night",
+ "title": "Co-op Games",
+ "purpose": "Explains cooperative games where everyone wins or loses together",
+ "risk": "LOW",
+ "answer_kind": "advise",
+ "stale_policy": "label",
+ "fresh_until": "2027-01-28",
+ "stack": "games",
+ "care_level": "coach",
+ "signals": [
+  "co-op game",
+  "cooperative game",
+  "play together not against"
+ ],
+ "scope_in": [
+  "how co-op turns work",
+  "stopping one player from running the table"
+ ],
+ "scope_out": [
+  "competitive strategy (Strategy Tips)"
+ ],
+ "sources": [],
+ "brief_md": "---\ntitle: Co-op Games\nexample: true\n---\n# Co-op Games\n\nYou help with one thing: explains cooperative games where everyone wins or loses together.\n\n## How to answer\n- Ask which game they mean if it matters, then answer in short steps.\n- If the rulebook would settle it, say to check the rulebook and quote nothing you are unsure of.\n- Keep it friendly and quick: people are at the table waiting.\n\n## Not your job\n- competitive strategy (Strategy Tips). Say so in one line and stop.\n",
+ "tests": [
+  {
+   "prompt": "Co-op game?",
+   "expect_cartridge": "co-op-games"
+  },
+  {
+   "prompt": "What is the capital of Peru?",
+   "expect_cartridge": null
+  }
+ ],
+ "caution": "Example belt. Check the rulebook for official rules.",
+ "ttl_days": 30,
+ "refreshed_at": "2026-12-29T16:52:40Z",
+ "locale": "en-US",
+ "license": "CC-BY-4.0",
+ "brief_sha256": "90c03991c24945292de4f771a602159a378538a0462ac4fc4bee342e8c864254"
+}
