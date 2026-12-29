@@ -39,11 +39,13 @@ python3 tools/check_belt.py dist/my-belt.zip
 
 ## Add belts to PHD Gatlin
 
+You need PHD Gatlin itself: get the Windows installer from the [PHD Gatlin releases](https://github.com/indicaindependent/phd-gatlin/releases/latest).
+
 1. Open the [latest release](../../releases/latest) and download one belt's `.zip`, or `expert-belts-all.zip` for all five.
-2. In PHD Gatlin, open **Belts**, then **Add belts**, and choose the zip. You can pick several zips at once.
+2. In PHD Gatlin, click **Add belts** in the drum on the left, and choose the zip (or drop it on the drum). In 0.3.0, open **Belts**, then **Add belts**. You can pick several zips at once.
 3. **Don't unzip it.** PHD Gatlin checks the zip itself: every fingerprint, every required field, and every file name, before anything is added. If one check fails, nothing from that zip is added and you get a plain message saying why.
 
-Adding a belt whose ID is already loaded replaces the old copy. **If you build your own, give every expert a new ID:** in 0.3.0, two added belts that share an expert ID stop the app from starting ([how to recover](docs/BUILD-YOUR-OWN.md#step-by-step)). To check a download first, compare it with `SHA256SUMS` on the release.
+Adding a belt whose ID is already loaded replaces the old copy. **If you build your own, give every expert a new ID:** PHD Gatlin 0.4.0 refuses a belt that reuses an expert ID from a belt you already added, and adds nothing. In 0.3.0 the same mistake stops the app from starting ([how to recover](docs/BUILD-YOUR-OWN.md#step-by-step)). To check a download first, compare it with `SHA256SUMS` on the release.
 
 ### Home Repair
 
@@ -184,12 +186,14 @@ Try asking:
 
 <p align="center"><img src="assets/how-a-question-finds-an-expert.svg" alt="How a question finds an expert: 1 exact phrase, 2 closest meaning, 3 close call decided by the model; otherwise PHD Gatlin answers in general" width="100%"></p>
 
-This is read from PHD Gatlin's own router, so it is how it really works:
+This is read from PHD Gatlin 0.4.0's own router, so it is how it really works:
 
 1. **Exact phrase.** If the question contains one expert's `signals` or `scope_in` phrase as whole words, that expert answers.
-2. **Closest meaning.** Otherwise the question is compared by meaning with every expert's title, purpose, signals and scope_in. A clear winner scoring 0.20 or more answers.
-3. **Close call.** If the top two are within 0.035 of each other, or several experts' phrases matched, the local model reads the best four (including what each one does *not* cover, `scope_out`) and picks one, two, or none.
-4. **No fit.** Nothing scores 0.20 and the model doesn't pick one: PHD Gatlin answers in general, without an expert.
+2. **Closest meaning.** Otherwise the question is compared by meaning with every expert's title, purpose, signals and scope_in. A clear winner scoring 0.34 or more answers (0.20 in 0.3.0).
+3. **Close call.** If the best scores 0.34 or more but the top two are within 0.035 of each other, or several experts' phrases matched, the local model reads the best four (including what each one does *not* cover, `scope_out`) and picks one, two, or none.
+4. **No fit.** Nothing scores 0.34 and no phrase matched, or the model picks none: PHD Gatlin answers in general, without an expert.
+
+A short follow-up within 10 minutes stays with the same expert, unless another expert clearly fits it better.
 
 That's why the purpose line and signals matter so much when you write a belt. The guide shows how to write them well.
 
