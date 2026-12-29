@@ -4,9 +4,9 @@ f2873622858c9e7c6ef46774c49735e50c65f27ea49156d0c994ad34fbf64e88  ./.github/ISSU
 29d5b5136523b5d32ad17b3915e6cb0afbb5cee480f9aeb8632b8c17bf8dfd5a  ./.github/workflows/check.yml
 cdcf13c5b1f64f6067d6b83c721527976008ea50db9c5d6920a62c3e61c3ebdd  ./CONTRIBUTING.md
 f5b745ef98087f531e719ee8ca6a96809444573ecc7173c6fa68eaad39b3cc3f  ./LICENSE
-879f34d250f76fe4c82a9f3fc6e05c1b2fcbb62412f86e6013a84586ce55d52a  ./README.md
+e69568be676f63fea3f1d855a37711dcd91d4e8a31d56f561a72c8d7b77f435c  ./README.md
 a5cfa2da40617ccd20cbc769f38bc03e73ab73a0865e0281992164fee6334589  ./assets/banner.svg
-d0554a01003b0d2430203be79e60687244a98b41788554f235339decaae6c6ff  ./assets/how-a-question-finds-an-expert.svg
+fc046c57215d5f8c7b1f143357ddc619bf1225638097bf6d215afd91df20c512  ./assets/how-a-question-finds-an-expert.svg
 2f01da11edb0bcb88d9388daa7354ace32bdd688616f0bcd1b8add0aa6f1ed15  ./balladeer-workshop/ai-music-tools.pack.json
 f96212a24bf47c94bf0bcc6367889abb5c0a0971beb1191eb10b87d7f1d5856c  ./balladeer-workshop/ai-video-models.pack.json
 ae1582558cc3f04c6d7241b6e1025fe135494c48bbd1e74003a4ac6b764d8352  ./balladeer-workshop/asset-3d-pipeline.pack.json
@@ -37,7 +37,7 @@ be4ea258b2bed6fe1b28f083a50137e50e9e90c63531c5b9e2274714501c4c63  ./design-creat
 e9ed035549f0443b24adb2818c25375f26e405f50a29d6b6a1e3fbb702bd586e  ./design-create/ui-interface-design.pack.json
 4e0e563ae37c4645f39f1e9db44d3178c7f66e99468ec13eb4663bc79d8d00bb  ./design-create/video-editing.pack.json
 d583f36fb41eb87f343e80cf3b26b289643259cacf34dca46886350a95b96e54  ./design-create/video-prompt-writer.pack.json
-3b2f93f642e38d6b9a7a481c97c961187e31660ee8c805009c2e5a301b4c9d42  ./docs/BUILD-YOUR-OWN.md
+2fee2c9230abf939a3856db69eac164d0a4bbe59883944d403899661299dd3bb  ./docs/BUILD-YOUR-OWN.md
 7e43620d1935de5f6f184032f4f6ff85e15a7a2b7bd99bd922aa806ce6337c13  ./fix-the-car/belt.json
 bb6c117ef1dadf5ede7bdf016551553156f2e6ad25442a84c8c5ab01a37c9c66  ./fix-the-car/bodywork-rust-paint.pack.json
 086a9ec2ed226d6af2bce7ab354591665800046d8e20edf1077c7ec20536eb51  ./fix-the-car/brakes.pack.json
@@ -100,4 +100,4 @@ b63cd1065a05f83efe1d072f533b201017053d6e5325dc9f6ffb505d70efaffa  ./template-bel
 2ae234436a513c58309aec44b57a37fbbc131d78dfb1f4373bdbaf98a77b7f0d  ./template-belt/tournament-planner.pack.json
 dc21d7032dd7a5a72b04219ed16d4d65a93c8c1670c3d1fbb7601971a8e00fa3  ./template-belt/two-player-games.pack.json
 e4f9b0d7b90c2b78bc4adcbf7609a960b5beabafec831452306710c451a57722  ./tools/check_belt.py
-12476689c2def6858f2cdcbfbf92ffc7f6002955ba84f169b2956a023cd6b286  ./tools/make_belt.py
+c78d0fab759f6a908062bf7af753f1865f0d266d4f62f031a1c9469f32ed9b4a  ./tools/make_belt.py

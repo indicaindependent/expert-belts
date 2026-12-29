@@ -43,7 +43,7 @@ python3 tools/check_belt.py dist/my-belt.zip
 2. In PHD Gatlin, open **Belts**, then **Add belts**, and choose the zip. You can pick several zips at once.
 3. **Don't unzip it.** PHD Gatlin checks the zip itself: every fingerprint, every required field, and every file name, before anything is added. If one check fails, nothing from that zip is added and you get a plain message saying why.
 
-Adding a belt whose ID is already loaded replaces the old copy. To check a download first, compare it with `SHA256SUMS` on the release.
+Adding a belt whose ID is already loaded replaces the old copy. **If you build your own, give every expert a new ID:** in 0.3.0, two added belts that share an expert ID stop the app from starting ([how to recover](docs/BUILD-YOUR-OWN.md#step-by-step)). To check a download first, compare it with `SHA256SUMS` on the release.
 
 ### Home Repair
 

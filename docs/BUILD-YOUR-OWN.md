@@ -30,6 +30,8 @@ cp template-belt/*.pack.json my-belt/
 
 **2. Pick a subject and plan 14 experts.** One narrow job each. Write them down as a list of titles before you write any briefs. If two experts would answer the same question, merge them or split the subject differently: overlap is the main cause of the wrong expert answering.
 
+> **Give all 14 experts new IDs before you add your belt.** PHD Gatlin 0.3.0 accepts a belt that reuses an expert ID from another added belt (including the example), but then it cannot load belts and **will not start** again. To recover: close PHD Gatlin, delete your new belt's folder in `%LOCALAPPDATA%\PHD Gatlin\belts\`, and open it again. `make_belt.py` refuses IDs used by any belt in this repo. For belts from elsewhere, check them together first: `python3 tools/check_belt.py other-belt.zip dist/my-belt.zip`.
+
 **3. Rename each pack file to your expert's ID** and set the same ID inside it. IDs use lowercase letters, digits and dashes, like `leak-faucet-fixer`. The file `leak-faucet-fixer.pack.json` must contain `"cartridge_id": "leak-faucet-fixer"`.
 
 **4. Fill in each pack** (fields below). Number the slots `"01"` to `"14"`, as text in quotes.
@@ -175,7 +177,7 @@ Each line is the exact message from PHD Gatlin (the folder or file name in front
 | Wrong pack format | "unknown format 'pin0-pack/3'" |
 | Wrong belt format | "belt.json is not pin0-belt/1" |
 | Capitals or spaces in the belt ID | "belt id 'My Belt' is not a plain name" |
-| The same expert ID used twice, in one belt or across two loaded belts | "the same cartridge is loaded twice" |
+| The same expert ID used in two added belts | "the same cartridge is loaded twice". In 0.3.0 the app then will not start: see the warning above |
 | Zipped with a hidden file like `.DS_Store` | "The zip has an unsafe path, so nothing was added." |
 
 Two mistakes the app only notices later, which `check_belt.py` catches now: `signals`, `scope_in` or `scope_out` written as one string instead of a list (it breaks expert picking), and `belt.json` with non-ASCII characters (it can fail on Windows).
@@ -186,4 +188,4 @@ Two mistakes the app only notices later, which `check_belt.py` catches now: `sig
 python3 tools/check_belt.py fix-the-house fix-the-car my-belt/
 ```
 
-This also catches an expert ID used in two belts, which PHD Gatlin refuses when both are loaded.
+This also catches an expert ID used in two belts. PHD Gatlin 0.3.0 does not catch that when you add a belt, and will not start afterwards (see the warning above).

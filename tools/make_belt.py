@@ -79,6 +79,17 @@ def main():
     warns = []
     try: cb.check_folder(folder, os.path.basename(folder), lambda m: (warns.append(m), print(f"  warning: {m}")))
     except cb.Problem as e: sys.exit(f"FAIL: {e}")
+    here = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
+    mine = {f[: -len(".pack.json")] for f in os.listdir(folder) if f.endswith(".pack.json")}
+    for d in sorted(os.listdir(here)):
+        other = os.path.join(here, d)
+        if not os.path.isfile(os.path.join(other, "belt.json")) or os.path.samefile(other, folder): continue
+        try: other_id = json.load(open(os.path.join(other, "belt.json"), encoding="utf-8")).get("belt_id")
+        except ValueError: continue
+        same = sorted(mine & {f[: -len(".pack.json")] for f in os.listdir(other) if f.endswith(".pack.json")})
+        if other_id != belt_id and same:
+            sys.exit(f"FAIL: expert ID(s) {', '.join(same[:3])} are already used by the belt in {d}/. Give every expert a new ID: "
+                     "PHD Gatlin 0.3.0 will not start if two added belts share one.")
     out = build_zip(folder, belt_id, os.path.join(a.out, belt_id + ".zip"))
     try: cb.check_zip(out, lambda m: None)
     except cb.Problem as e: sys.exit(f"FAIL (zip): {e}")
